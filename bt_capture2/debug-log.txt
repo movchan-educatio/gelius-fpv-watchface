@@ -1,0 +1,25 @@
+MegaWiFi profile NOT installed
+20:11:31.754 [40621] BEGIN   CoreCapture Collect BT (24h)
+20:11:31.755 [A7635] BEGIN   CoreCapture Collect AMFM (24h)
+20:11:31.755 [40621] END     CoreCapture Collect BT (24h), took 0.000769s
+20:11:31.756 [3DE5A] BEGIN   Bluetooth Status
+20:11:31.756 [A7635] END     CoreCapture Collect AMFM (24h), took 0.000552s
+20:11:31.756 [D95A8] BEGIN   Bluetooth Logs
+20:11:31.757 [E0B61] BEGIN   CoreCapture Dump (BluetoothDebug~sysdiag[738D1])
+20:11:31.757 [D95A8] END     Bluetooth Logs, took 0.000175s
+20:11:31.758 [E0B61] END     CoreCapture Dump (BluetoothDebug~sysdiag[738D1]), took 0.000031s
+20:11:31.758 [D3271] BEGIN   CoreCapture Dump (BluetoothDebug~AMFM~sysdiag[738D1])
+20:11:31.759 [D3271] END     CoreCapture Dump (BluetoothDebug~AMFM~sysdiag[738D1]), took 0.000052s
+20:11:31.760 [D61CC] BEGIN   Delay
+20:11:32.606 [3DE5A] END     Bluetooth Status, took 0.849750s
+
+INCOMPLETE:
+[BDE5D] CoreCapture Collect (BluetoothDebug~AMFM~sysdiag[738D1])
+[50B51] CoreCapture Collect (BluetoothDebug~sysdiag[738D1])
+[D61CC] Delay
+
+PATHS:
+./CoreCapture
+./CoreCapture/BT
+./CoreCapture/MultiFunctionManager
+./bluetooth_status.txt

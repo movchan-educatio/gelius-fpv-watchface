@@ -1,0 +1,846 @@
+{
+ "0": {
+  "code": -2,
+  "message": "none"
+ },
+ "1": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/2fbbe4537f5623a7bbc8425f2512ec59.zip",
+   "id": 1,
+   "name": "Classic Neon",
+   "preview": "https://qn-hscdn2.moyoung.com/images/642ce0c07a374890826d268bab6a0b85.png",
+   "remark_cn": "这个是比较经典的数据表盘，搭配了霓虹的颜色。",
+   "remark_en": "This is a more classic data dial, with a neon color.",
+   "size": 262144
+  },
+  "message": "ok"
+ },
+ "2": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/f5ced99103ced67912675946ebf30a25.zip",
+   "id": 2,
+   "name": "Vitality Blue",
+   "preview": "https://qn-hscdn2.moyoung.com/images/e8abbecbc319742966aa573cf02f7f74.png",
+   "remark_cn": "这是一款比较有活力、简约大气的蓝色背景表盘。",
+   "remark_en": "This is a more dynamic, simple and elegant blue background dial.",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "3": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/84b9bc33c3273115958bea6da6be7f69.zip",
+   "id": 3,
+   "name": "Colorful Gradient",
+   "preview": "https://qn-hscdn2.moyoung.com/images/a7e1d47731bb0cfeb153a06cef447321.png",
+   "remark_cn": "这是一款高效简洁多彩渐变表盘，显示了步数、日期、星期数据。这是一款高效简洁多彩渐变表盘，显示了步数、日期、星期数据。",
+   "remark_en": "This is an efficient, concise and colorful gradient dial, which displays step count, date, and week data.",
+   "size": 262144
+  },
+  "message": "ok"
+ },
+ "4": {
+  "code": 0,
+  "data": {
+   "download": 6,
+   "file": "https://qn-hscdn2.moyoung.com/files/9ffc7b14dc013321cd71065d64228666.zip",
+   "id": 4,
+   "name": "staggered",
+   "preview": "https://qn-hscdn2.moyoung.com/images/5eb9368defad4ac5c96fdf764a1f694e.png",
+   "remark_cn": "Simple pointer dial",
+   "remark_en": "简约指针表盘",
+   "size": 172032
+  },
+  "message": "ok"
+ },
+ "5": {
+  "code": 0,
+  "data": {
+   "download": 12,
+   "file": "https://qn-hscdn2.moyoung.com/files/f17a8c981c8d8387577c59ff98341af5.zip",
+   "id": 5,
+   "name": "Track",
+   "preview": "https://qn-hscdn2.moyoung.com/images/e70cd441ca9fd0ff534f399a6f07329a.png",
+   "remark_cn": "从夜空中点点繁星连成线，那是我们生命历程中最华美的画卷。",
+   "remark_en": "From the dots of stars in the night sky to a line, that is the most beautiful picture scroll in our life.",
+   "size": 122880
+  },
+  "message": "ok"
+ },
+ "6": {
+  "code": 0,
+  "data": {
+   "download": 1,
+   "file": "https://qn-hscdn2.moyoung.com/files/58adf8fd460a55534638b44dbb966bb7.zip",
+   "id": 6,
+   "name": "Business Instrument",
+   "preview": "https://qn-hscdn2.moyoung.com/images/7be9a5a1ab143f0b6fe94889110e35df.png",
+   "remark_cn": "比较经典的表盘，记录每日健康数据。",
+   "remark_en": "More classic dial, record daily health data.",
+   "size": 180224
+  },
+  "message": "ok"
+ },
+ "7": {
+  "code": 0,
+  "data": {
+   "download": 16,
+   "file": "https://qn-hscdn2.moyoung.com/files/c42f722105d05f14f77f5412ebb8d410.zip",
+   "id": 7,
+   "name": "Gorgeous",
+   "preview": "https://qn-hscdn2.moyoung.com/images/25933b312d6a4b8edb4be51b8e9a0b10.png",
+   "remark_cn": "每个万花筒里的图案都是独一无二的，就像每个人的人生轨迹一样。",
+   "remark_en": "The patterns in each kaleidoscope are unique, just like the trajectory of each person's life.",
+   "size": 368640
+  },
+  "message": "ok"
+ },
+ "8": {
+  "code": 0,
+  "data": {
+   "download": 3,
+   "file": "https://qn-hscdn2.moyoung.com/files/7c43e58a683beca27bf88b7ae925bf2e.zip",
+   "id": 8,
+   "name": "Bloom Kaleidoscope",
+   "preview": "https://qn-hscdn2.moyoung.com/images/19a14f36ed43711a28dea4282995e840.png",
+   "remark_cn": "万花筒绽放时，世间所有美好都化为了一抹绚烂的颜色。",
+   "remark_en": "When the kaleidoscope blooms, all the beauty in the world turns into a brilliant color.",
+   "size": 344064
+  },
+  "message": "ok"
+ },
+ "9": {
+  "code": 0,
+  "data": {
+   "download": 3,
+   "file": "https://qn-hscdn2.moyoung.com/files/c207a33b60e99a3f6a00ae1912196611.zip",
+   "id": 9,
+   "name": "Ambilight",
+   "preview": "https://qn-hscdn2.moyoung.com/images/19b0b23220938cdef30f8179cdf6aded.png",
+   "remark_cn": "流光溢彩的光线，散发出绚丽多彩的视觉盛宴。",
+   "remark_en": "The radiant light exudes a colorful visual feast.",
+   "size": 352256
+  },
+  "message": "ok"
+ },
+ "10": {
+  "code": 0,
+  "data": {
+   "download": 19,
+   "file": "https://qn-hscdn2.moyoung.com/files/6f21e274bc9d50923658febf03457f41.zip",
+   "id": 10,
+   "name": "Blooming Rich",
+   "preview": "https://qn-hscdn2.moyoung.com/images/9898e11367bfbf16c28fedde51f4ac8e.png",
+   "remark_cn": "万花筒中的色彩，如同爱情中的悸动，让人心旷神怡。",
+   "remark_en": "The colors in the kaleidoscope are like the throbbing in love, making people feel refreshed.",
+   "size": 540672
+  },
+  "message": "ok"
+ },
+ "11": {
+  "code": 0,
+  "data": {
+   "download": 41,
+   "file": "https://qn-hscdn2.moyoung.com/files/c902bca19a3bd3255b3a00ed1744733b.zip",
+   "id": 11,
+   "name": "Floral Figures",
+   "preview": "https://qn-hscdn2.moyoung.com/images/cfdfb601b6a3d7daffe6a8d476179dec.png",
+   "remark_cn": "数字与花卉的碰撞来打造独特风格，发现美的另一种方式。",
+   "remark_en": "The collision of numbers and flowers creates a unique style, another way to discover beauty.",
+   "size": 630784
+  },
+  "message": "ok"
+ },
+ "12": {
+  "code": 0,
+  "data": {
+   "download": 17,
+   "file": "https://qn-hscdn2.moyoung.com/files/c1c184c98260fb2ee89d2b74b3b8ba78.zip",
+   "id": 12,
+   "name": "Data Meter·Powder",
+   "preview": "https://qn-hscdn2.moyoung.com/images/a74abbd3dc7d356c25e8a48b92924023.png",
+   "remark_cn": "高效简洁表盘设计，表盘上展示了每日的健康数据。",
+   "remark_en": "Efficient and concise dial design, daily health data is displayed on the dial.",
+   "size": 286720
+  },
+  "message": "ok"
+ },
+ "13": {
+  "code": 0,
+  "data": {
+   "download": 17,
+   "file": "https://qn-hscdn2.moyoung.com/files/d39ec1d02302f0aa0974a1af40368330.zip",
+   "id": 13,
+   "name": "Bubble",
+   "preview": "https://qn-hscdn2.moyoung.com/images/b52848c1d57886a26ac9122f87b1b12c.png",
+   "remark_cn": "气泡在空中跳跃，像是一群欢快的精灵在尽情玩耍。",
+   "remark_en": "Bubbles are jumping in the air, like a group of cheerful elves playing to their heart's content.",
+   "size": 327680
+  },
+  "message": "ok"
+ },
+ "14": {
+  "code": 0,
+  "data": {
+   "download": 23,
+   "file": "https://qn-hscdn2.moyoung.com/files/bfe9807ce4178aadcfe4fd01a8e1fe4e.zip",
+   "id": 14,
+   "name": "Cat Paw",
+   "preview": "https://qn-hscdn2.moyoung.com/images/f5de80c69584c64d6a2f423607f67da3.png",
+   "remark_cn": "猫咪的爪子真是萌萌哒，小巧玲珑又柔软，就像抓住了一团棉花糖一样可爱。",
+   "remark_en": "The cat's paws are really cute, small and soft, as cute as grabbing a ball of cotton candy.",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "15": {
+  "code": 0,
+  "data": {
+   "download": 22,
+   "file": "https://qn-hscdn2.moyoung.com/files/bbd30f618bb19838b24c3d561b4a8d16.zip",
+   "id": 15,
+   "name": "Vitality Meter·Green",
+   "preview": "https://qn-hscdn2.moyoung.com/images/9bc45caa06c6806195d72ca23bb4a65f.png",
+   "remark_cn": "经典表盘，表盘上展示了步数、消耗热量、心率、日期、星期的数据。",
+   "remark_en": "The classic dial shows the steps, calories burned, heart rate, date, and week data on the dial.",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "16": {
+  "code": 0,
+  "data": {
+   "download": 2,
+   "file": "https://qn-hscdn2.moyoung.com/files/5f1205bea6acf7f3ecc37654c8502165.zip",
+   "id": 16,
+   "name": "Quiet",
+   "preview": "https://qn-hscdn2.moyoung.com/images/d20a0846ad564923cb13f3d33649973c.png",
+   "remark_cn": "这是一款由圆点构成的一个图案表盘，给人一种静谧的感觉。",
+   "remark_en": "This is a patterned dial composed of dots, giving people a sense of tranquility.",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "17": {
+  "code": 0,
+  "data": {
+   "download": 1,
+   "file": "https://qn-hscdn2.moyoung.com/files/a990d853f91896b174dfc7d7f1058ccb.zip",
+   "id": 17,
+   "name": "Fashion Business",
+   "preview": "https://qn-hscdn2.moyoung.com/images/8f0e2387898ef65ee16b3a26e3c60b0f.png",
+   "remark_cn": "这是一款比较简约大气的时尚商务表盘，同时展示了日期信息。",
+   "remark_en": "This is a relatively simple and elegant fashion business dial, which also displays date information.",
+   "size": 229376
+  },
+  "message": "ok"
+ },
+ "18": {
+  "code": 0,
+  "data": {
+   "download": 6,
+   "file": "https://qn-hscdn2.moyoung.com/files/d70d0a2ec921fd44977407ac7769806a.zip",
+   "id": 18,
+   "name": "Elite Moment",
+   "preview": "https://qn-hscdn2.moyoung.com/images/37349079bace5480523c8e67dd51f09c.png",
+   "remark_cn": "简约优雅的表盘，展示了步数数据。",
+   "remark_en": "The simple and elegant dial shows the step data.",
+   "size": 188416
+  },
+  "message": "ok"
+ },
+ "19": {
+  "code": 0,
+  "data": {
+   "download": 7,
+   "file": "https://qn-hscdn2.moyoung.com/files/29b7b3f81704ddc86773dcd1ff5836f5.zip",
+   "id": 19,
+   "name": "Blue Classic",
+   "preview": "https://qn-hscdn2.moyoung.com/images/ed9755de423574ab1acc49ec73a661f5.png",
+   "remark_cn": "这是很商务的经典蓝色高效简洁表盘，同时显示了日期信息。",
+   "remark_en": "This is a very business-like classic blue efficient and simple dial, while displaying date information.",
+   "size": 262144
+  },
+  "message": "ok"
+ },
+ "20": {
+  "code": 0,
+  "data": {
+   "download": 9,
+   "file": "https://qn-hscdn2.moyoung.com/files/e4141bb7a84be2220418cb6082439778.zip",
+   "id": 20,
+   "name": "Hot Red",
+   "preview": "https://qn-hscdn2.moyoung.com/images/4878a3b3ce309cf1da4dfb03a77e3ec9.png",
+   "remark_cn": "比较经典的炽热红表盘，展示了步数、卡路里数据和星期、日期数据。",
+   "remark_en": "The more classic blazing red dial shows step count, calorie data, day of the week, and date data.",
+   "size": 180224
+  },
+  "message": "ok"
+ },
+ "21": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/179d3502ae9ad721cd8ab41220742ff0.zip",
+   "id": 21,
+   "name": "Classic Neon",
+   "preview": "https://qn-hscdn2.moyoung.com/images/30cb17105d2199855ed2cc3afab51708.png",
+   "remark_cn": "这个是比较经典的数据表盘，搭配了霓虹的颜色。",
+   "remark_en": "This is a more classic data dial, with a neon color.",
+   "size": 245760
+  },
+  "message": "ok"
+ },
+ "22": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/5dc96435ac3c7a9ef657de106168de4d.zip",
+   "id": 22,
+   "name": "Vitality Blue",
+   "preview": "https://qn-hscdn2.moyoung.com/images/4188cff222f46b5f738016fadd8edc8f.png",
+   "remark_cn": "这是一款比较有活力、简约大气的蓝色背景表盘。",
+   "remark_en": "This is a more dynamic, simple and elegant blue background dial.",
+   "size": 131072
+  },
+  "message": "ok"
+ },
+ "23": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/49db7446ef4a2ed4b25955803853e9bd.zip",
+   "id": 23,
+   "name": "Colorful Gradient",
+   "preview": "https://qn-hscdn2.moyoung.com/images/491a0d1bd3655ca0ef704397c0c943fd.png",
+   "remark_cn": "这是一款高效简洁多彩渐变表盘，显示了步数、日期、星期数据。这是一款高效简洁多彩渐变表盘，显示了步数、日期、星期数据。",
+   "remark_en": "This is an efficient, concise and colorful gradient dial, which displays step count, date, and week data.",
+   "size": 245760
+  },
+  "message": "ok"
+ },
+ "24": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/82212736fc6785ce71667ea271a56064.zip",
+   "id": 24,
+   "name": "staggered",
+   "preview": "https://qn-hscdn2.moyoung.com/images/d5aed31183ff4b71c3b72bd683e676d5.png",
+   "remark_cn": "Simple pointer dial",
+   "remark_en": "简约指针表盘",
+   "size": 147456
+  },
+  "message": "ok"
+ },
+ "25": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/32ce570c46e9b2d38d0c0bc5cf64a6a0.zip",
+   "id": 25,
+   "name": "Track",
+   "preview": "https://qn-hscdn2.moyoung.com/images/72c4e46991fe8cc2f597665f62deca5b.png",
+   "remark_cn": "从夜空中点点繁星连成线，那是我们生命历程中最华美的画卷。",
+   "remark_en": "From the dots of stars in the night sky to a line, that is the most beautiful picture scroll in our life.",
+   "size": 106496
+  },
+  "message": "ok"
+ },
+ "26": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/55e2ef61b3290dc27ba1283e062a76b7.zip",
+   "id": 26,
+   "name": "Business Instrument",
+   "preview": "https://qn-hscdn2.moyoung.com/images/3099f59298b748ae19a597f773a1ce8c.png",
+   "remark_cn": "比较经典的表盘，记录每日健康数据。",
+   "remark_en": "More classic dial, record daily health data.",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "27": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/e856fa1166317733c95f986e12c1894c.zip",
+   "id": 27,
+   "name": "Gorgeous",
+   "preview": "https://qn-hscdn2.moyoung.com/images/5e34fca27e0f1a182e463059a42266de.png",
+   "remark_cn": "每个万花筒里的图案都是独一无二的，就像每个人的人生轨迹一样。",
+   "remark_en": "The patterns in each kaleidoscope are unique, just like the trajectory of each person's life.",
+   "size": 319488
+  },
+  "message": "ok"
+ },
+ "28": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/b3e917551b70981d55b85ca7d3be72dc.zip",
+   "id": 28,
+   "name": "Bloom Kaleidoscope",
+   "preview": "https://qn-hscdn2.moyoung.com/images/29ab63009ded91c0e4f0402892239d55.png",
+   "remark_cn": "万花筒绽放时，世间所有美好都化为了一抹绚烂的颜色。",
+   "remark_en": "When the kaleidoscope blooms, all the beauty in the world turns into a brilliant color.",
+   "size": 335872
+  },
+  "message": "ok"
+ },
+ "29": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/376d090ab75fb846179a9e9d6da876c1.zip",
+   "id": 29,
+   "name": "Ambilight",
+   "preview": "https://qn-hscdn2.moyoung.com/images/f42680cf8062604b996c58ca765ae895.png",
+   "remark_cn": "流光溢彩的光线，散发出绚丽多彩的视觉盛宴。",
+   "remark_en": "The radiant light exudes a colorful visual feast.",
+   "size": 286720
+  },
+  "message": "ok"
+ },
+ "30": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/0b6d85a154668da56c6081cc29a7ca9c.zip",
+   "id": 30,
+   "name": "Blooming Rich",
+   "preview": "https://qn-hscdn2.moyoung.com/images/aba749efc67cd22ff4ca698d32789ed6.png",
+   "remark_cn": "万花筒中的色彩，如同爱情中的悸动，让人心旷神怡。",
+   "remark_en": "The colors in the kaleidoscope are like the throbbing in love, making people feel refreshed.",
+   "size": 442368
+  },
+  "message": "ok"
+ },
+ "31": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/3185efec73b420e14cd6eeb310b83846.zip",
+   "id": 31,
+   "name": "Floral Figures",
+   "preview": "https://qn-hscdn2.moyoung.com/images/6df0e7f5d3784214cbce7cfb0fd17154.png",
+   "remark_cn": "数字与花卉的碰撞来打造独特风格，发现美的另一种方式。",
+   "remark_en": "The collision of numbers and flowers creates a unique style, another way to discover beauty.",
+   "size": 614400
+  },
+  "message": "ok"
+ },
+ "32": {
+  "code": 0,
+  "data": {
+   "download": 2,
+   "file": "https://qn-hscdn2.moyoung.com/files/f1402eeb18261fbebe862a43abd8af68.zip",
+   "id": 32,
+   "name": "Data Meter·Powder",
+   "preview": "https://qn-hscdn2.moyoung.com/images/588a8230a53d4ee144c0d7fbcccf4d8d.png",
+   "remark_cn": "高效简洁表盘设计，表盘上展示了每日的健康数据。",
+   "remark_en": "Efficient and concise dial design, daily health data is displayed on the dial.",
+   "size": 253952
+  },
+  "message": "ok"
+ },
+ "33": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/dee5e88616cb1e7f1fc7070a75af5d3e.zip",
+   "id": 33,
+   "name": "Bubble",
+   "preview": "https://qn-hscdn2.moyoung.com/images/679365bb66e12cb9a3a263f0758eee0d.png",
+   "remark_cn": "气泡在空中跳跃，像是一群欢快的精灵在尽情玩耍。",
+   "remark_en": "Bubbles are jumping in the air, like a group of cheerful elves playing to their heart's content.",
+   "size": 278528
+  },
+  "message": "ok"
+ },
+ "34": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/a0ac5842a33ffd22b425c3d51c2f4620.zip",
+   "id": 34,
+   "name": "Cat Paw",
+   "preview": "https://qn-hscdn2.moyoung.com/images/da46efb3af0139eff897694daf5302d3.png",
+   "remark_cn": "猫咪的爪子真是萌萌哒，小巧玲珑又柔软，就像抓住了一团棉花糖一样可爱。",
+   "remark_en": "The cat's paws are really cute, small and soft, as cute as grabbing a ball of cotton candy.",
+   "size": 147456
+  },
+  "message": "ok"
+ },
+ "35": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/5bae31e855203a16590e43190e994c26.zip",
+   "id": 35,
+   "name": "Vitality Meter·Green",
+   "preview": "https://qn-hscdn2.moyoung.com/images/b20eba4fa726bd97e9a5cff8e066b67a.png",
+   "remark_cn": "经典表盘，表盘上展示了步数、消耗热量、心率、日期、星期的数据。",
+   "remark_en": "The classic dial shows the steps, calories burned, heart rate, date, and week data on the dial.",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "36": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/cc6a557d2f4d919c4eaad49e5b43f9e5.zip",
+   "id": 36,
+   "name": "Quiet",
+   "preview": "https://qn-hscdn2.moyoung.com/images/9c90c78588b4d77a2e35ab4c44b14026.png",
+   "remark_cn": "这是一款由圆点构成的一个图案表盘，给人一种静谧的感觉。",
+   "remark_en": "This is a patterned dial composed of dots, giving people a sense of tranquility.",
+   "size": 147456
+  },
+  "message": "ok"
+ },
+ "37": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/f77ffcdbd0ce97d292cbb830e4bfb803.zip",
+   "id": 37,
+   "name": "Fashion Business",
+   "preview": "https://qn-hscdn2.moyoung.com/images/ca1f4e4c044dcaa801c899aea09b885b.png",
+   "remark_cn": "这是一款比较简约大气的时尚商务表盘，同时展示了日期信息。",
+   "remark_en": "This is a relatively simple and elegant fashion business dial, which also displays date information.",
+   "size": 196608
+  },
+  "message": "ok"
+ },
+ "38": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/0a8d0965529c2bf9f5ff36e73a5d9ed4.zip",
+   "id": 38,
+   "name": "Elite Moment",
+   "preview": "https://qn-hscdn2.moyoung.com/images/d79ccc1b7553976f9119b4abc430f1f3.png",
+   "remark_cn": "简约优雅的表盘，展示了步数数据。",
+   "remark_en": "The simple and elegant dial shows the step data.",
+   "size": 155648
+  },
+  "message": "ok"
+ },
+ "39": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/176813a40d34652311119227b0a4a2c6.zip",
+   "id": 39,
+   "name": "Blue Classic",
+   "preview": "https://qn-hscdn2.moyoung.com/images/984bb7afc3460e2687343a89a4f6b02d.png",
+   "remark_cn": "这是很商务的经典蓝色高效简洁表盘，同时显示了日期信息。",
+   "remark_en": "This is a very business-like classic blue efficient and simple dial, while displaying date information.",
+   "size": 245760
+  },
+  "message": "ok"
+ },
+ "40": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/3a73dd2db6cc3a5d9701ba3dac82a4ab.zip",
+   "id": 40,
+   "name": "Hot Red",
+   "preview": "https://qn-hscdn2.moyoung.com/images/2387a166c97e5611c1b7cbfc0d8e8cff.png",
+   "remark_cn": "比较经典的炽热红表盘，展示了步数、卡路里数据和星期、日期数据。",
+   "remark_en": "The more classic blazing red dial shows step count, calorie data, day of the week, and date data.",
+   "size": 147456
+  },
+  "message": "ok"
+ },
+ "41": {
+  "code": 0,
+  "data": {
+   "download": 335,
+   "file": "https://qn-hscdn2.moyoung.com/files/1c5803670c157a7bb8a20452dc149542.zip",
+   "id": 41,
+   "name": "Sparkling",
+   "preview": "https://qn-hscdn2.moyoung.com/images/9ddd88ffa206f503fca2284addbbb3b4.png",
+   "remark_cn": "鹅婉约地在波光粼粼的湖面上漫步，轻盈的脚步掀起涟漪，像是在为湖面添上一笔优美的符号。",
+   "remark_en": "The geese strolled gracefully on the sparkling lake, and their light footsteps caused ripples, as if they were adding a beautiful symbol to the lake.",
+   "size": 294912
+  },
+  "message": "ok"
+ },
+ "42": {
+  "code": 0,
+  "data": {
+   "download": 29,
+   "file": "https://qn-hscdn2.moyoung.com/files/f3c84eb3cb86c6a76cf9740180b8fc4a.zip",
+   "id": 42,
+   "name": "Mountain Shadows",
+   "preview": "https://qn-hscdn2.moyoung.com/images/7f30a20624f22912c5c2e356e61b6eb5.png",
+   "remark_cn": "山峰在黄昏的余晖中变得更加苍劲挺拔，仿佛意味着一天的奋斗与坚韧。",
+   "remark_en": "The mountain peak becomes more vigorous and straight in the afterglow of dusk, as if it means a day of struggle and tenacity.",
+   "size": 245760
+  },
+  "message": "ok"
+ },
+ "43": {
+  "code": 0,
+  "data": {
+   "download": 998,
+   "file": "https://qn-hscdn2.moyoung.com/files/30164652860514f45c98b8b76cd9a99f.zip",
+   "id": 43,
+   "name": "Line Art",
+   "preview": "https://qn-hscdn2.moyoung.com/images/1c006160f9ce915e014e199e39809d0e.png",
+   "remark_cn": "线条如同音符，在艺术的交响乐中奏响了悦耳动听的旋律。",
+   "remark_en": "Lines are like musical notes, playing a melodious melody in the symphony of art.",
+   "size": 286720
+  },
+  "message": "ok"
+ },
+ "44": {
+  "code": 0,
+  "data": {
+   "download": 2282,
+   "file": "https://qn-hscdn2.moyoung.com/files/ce230591c838ac5e4d6b1df8472bc3b1.zip",
+   "id": 44,
+   "name": "Classic Neon",
+   "preview": "https://qn-hscdn2.moyoung.com/images/77dc6c26e413d3218183e7f36d843ce8.png",
+   "remark_cn": "这个是比较经典的数据表盘，搭配了霓虹的颜色。",
+   "remark_en": "This is a more classic data dial, with a neon color.",
+   "size": 434176
+  },
+  "message": "ok"
+ },
+ "45": {
+  "code": 0,
+  "data": {
+   "download": 287,
+   "file": "https://qn-hscdn2.moyoung.com/files/0579b61a52da015f72eb305d899cfbe7.zip",
+   "id": 45,
+   "name": "Elite Moment",
+   "preview": "https://qn-hscdn2.moyoung.com/images/8ba2a930f8cbc005a72ed29ad907a54d.png",
+   "remark_cn": "简约优雅的表盘，展示了步数数据。",
+   "remark_en": "The simple and elegant dial shows the step data.",
+   "size": 278528
+  },
+  "message": "ok"
+ },
+ "46": {
+  "code": 0,
+  "data": {
+   "download": 3,
+   "file": "https://qn-hscdn2.moyoung.com/files/96998faf24081f1047e584418c55ccf2.zip",
+   "id": 46,
+   "name": "Classic Neon",
+   "preview": "https://qn-hscdn2.moyoung.com/images/df334b954035fd3a1a0a59a58ab7bc83.png",
+   "remark_cn": "这个是比较经典的数据表盘，搭配了霓虹的颜色。",
+   "remark_en": "This is a more classic data dial, with a neon color.",
+   "size": 245760
+  },
+  "message": "ok"
+ },
+ "47": {
+  "code": 0,
+  "data": {
+   "download": 8,
+   "file": "https://qn-hscdn2.moyoung.com/files/d60f12271c5142bde1ba9e392be17630.zip",
+   "id": 47,
+   "name": "Vitality Blue",
+   "preview": "https://qn-hscdn2.moyoung.com/images/6746361966ece7591db7a540b8b4b014.png",
+   "remark_cn": "这是一款比较有活力、简约大气的蓝色背景表盘。",
+   "remark_en": "This is a more dynamic, simple and elegant blue background dial.",
+   "size": 131072
+  },
+  "message": "ok"
+ },
+ "48": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/befc680077d2efa645feb70a67e7c4ce.zip",
+   "id": 48,
+   "name": "Colorful Gradient",
+   "preview": "https://qn-hscdn2.moyoung.com/images/32776b08744148652be053c1271d61d5.png",
+   "remark_cn": "这是一款高效简洁多彩渐变表盘，显示了步数、日期、星期数据。这是一款高效简洁多彩渐变表盘，显示了步数、日期、星期数据。",
+   "remark_en": "This is an efficient, concise and colorful gradient dial, which displays step count, date, and week data.",
+   "size": 245760
+  },
+  "message": "ok"
+ },
+ "49": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/2b098e107166f3dd1c6526111773b18f.zip",
+   "id": 49,
+   "name": "staggered",
+   "preview": "https://qn-hscdn2.moyoung.com/images/ee6bf0831d3c064a083b9cc8146f505b.png",
+   "remark_cn": "Simple pointer dial",
+   "remark_en": "简约指针表盘",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "50": {
+  "code": 0,
+  "data": {
+   "download": 7,
+   "file": "https://qn-hscdn2.moyoung.com/files/bd1f9d736da5d031453c9cf16a7a9bc3.zip",
+   "id": 50,
+   "name": "Track",
+   "preview": "https://qn-hscdn2.moyoung.com/images/26d8a06dbb80b242f07e0c1e3397497c.png",
+   "remark_cn": "从夜空中点点繁星连成线，那是我们生命历程中最华美的画卷。",
+   "remark_en": "From the dots of stars in the night sky to a line, that is the most beautiful picture scroll in our life.",
+   "size": 106496
+  },
+  "message": "ok"
+ },
+ "51": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/d51f1917e2ef58119b0b9822d2b511f1.zip",
+   "id": 51,
+   "name": "Business Instrument",
+   "preview": "https://qn-hscdn2.moyoung.com/images/652f6b8cb4fbebf40044bd1315da0ffb.png",
+   "remark_cn": "比较经典的表盘，记录每日健康数据。",
+   "remark_en": "More classic dial, record daily health data.",
+   "size": 163840
+  },
+  "message": "ok"
+ },
+ "52": {
+  "code": 0,
+  "data": {
+   "download": 4,
+   "file": "https://qn-hscdn2.moyoung.com/files/e3d17f0aab71a7b2cb6eff9a59776003.zip",
+   "id": 52,
+   "name": "Gorgeous",
+   "preview": "https://qn-hscdn2.moyoung.com/images/0f8d5e16dd0414cbf7dff9dbf8ac31e1.png",
+   "remark_cn": "每个万花筒里的图案都是独一无二的，就像每个人的人生轨迹一样。",
+   "remark_en": "The patterns in each kaleidoscope are unique, just like the trajectory of each person's life.",
+   "size": 335872
+  },
+  "message": "ok"
+ },
+ "53": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/99cbede1a0667301801bb2440f0f1c67.zip",
+   "id": 53,
+   "name": "Bloom Kaleidoscope",
+   "preview": "https://qn-hscdn2.moyoung.com/images/9afea6533047f7acae6a37407e9d75b0.png",
+   "remark_cn": "万花筒绽放时，世间所有美好都化为了一抹绚烂的颜色。",
+   "remark_en": "When the kaleidoscope blooms, all the beauty in the world turns into a brilliant color.",
+   "size": 352256
+  },
+  "message": "ok"
+ },
+ "54": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/aaf2a40c4e807aa726f04f3d7527c95f.zip",
+   "id": 54,
+   "name": "Ambilight",
+   "preview": "https://qn-hscdn2.moyoung.com/images/5c318950080357a5bc328c709229e672.png",
+   "remark_cn": "流光溢彩的光线，散发出绚丽多彩的视觉盛宴。",
+   "remark_en": "The radiant light exudes a colorful visual feast.",
+   "size": 286720
+  },
+  "message": "ok"
+ },
+ "55": {
+  "code": 0,
+  "data": {
+   "download": 5,
+   "file": "https://qn-hscdn2.moyoung.com/files/dbd8dfbc6d0f24247a8837da1bb4d737.zip",
+   "id": 55,
+   "name": "Blooming Rich",
+   "preview": "https://qn-hscdn2.moyoung.com/images/b0f9161eb376263128470944cde9e817.png",
+   "remark_cn": "万花筒中的色彩，如同爱情中的悸动，让人心旷神怡。",
+   "remark_en": "The colors in the kaleidoscope are like the throbbing in love, making people feel refreshed.",
+   "size": 442368
+  },
+  "message": "ok"
+ },
+ "56": {
+  "code": 0,
+  "data": {
+   "download": 5,
+   "file": "https://qn-hscdn2.moyoung.com/files/d0e7389c6adcce3a6bfa3463815f715b.zip",
+   "id": 56,
+   "name": "Floral Figures",
+   "preview": "https://qn-hscdn2.moyoung.com/images/6555a362e4fcc31fcbad2cfa864894b3.png",
+   "remark_cn": "数字与花卉的碰撞来打造独特风格，发现美的另一种方式。",
+   "remark_en": "The collision of numbers and flowers creates a unique style, another way to discover beauty.",
+   "size": 614400
+  },
+  "message": "ok"
+ },
+ "57": {
+  "code": 0,
+  "data": {
+   "download": 0,
+   "file": "https://qn-hscdn2.moyoung.com/files/eb0b889ed9c974caab2ef056bd576526.zip",
+   "id": 57,
+   "name": "Data Meter·Powder",
+   "preview": "https://qn-hscdn2.moyoung.com/images/79b2cf253513f796aac2ffc739d146c6.png",
+   "remark_cn": "高效简洁表盘设计，表盘上展示了每日的健康数据。",
+   "remark_en": "Efficient and concise dial design, daily health data is displayed on the dial.",
+   "size": 253952
+  },
+  "message": "ok"
+ },
+ "58": {
+  "code": 0,
+  "data": {
+   "download": 13,
+   "file": "https://qn-hscdn2.moyoung.com/files/e8f015029f6fa3d956d82fc677c60890.zip",
+   "id": 58,
+   "name": "Bubble",
+   "preview": "https://qn-hscdn2.moyoung.com/images/c411beb27363000e03aaf6334aa63957.png",
+   "remark_cn": "气泡在空中跳跃，像是一群欢快的精灵在尽情玩耍。",
+   "remark_en": "Bubbles are jumping in the air, like a group of cheerful elves playing to their heart's content.",
+   "size": 278528
+  },
+  "message": "ok"
+ },
+ "59": {
+  "code": 0,
+  "data": {
+   "download": 4,
+   "file": "https://qn-hscdn2.moyoung.com/files/43f19db5e4b6c8b0f6d32c2bea42caf3.zip",
+   "id": 59,
+   "name": "Cat Paw",
+   "preview": "https://qn-hscdn2.moyoung.com/images/121dfccae38ce55facc9a2021b3eda75.png",
+   "remark_cn": "猫咪的爪子真是萌萌哒，小巧玲珑又柔软，就像抓住了一团棉花糖一样可爱。",
+   "remark_en": "The cat's paws are really cute, small and soft, as cute as grabbing a ball of cotton candy.",
+   "size": 147456
+  },
+  "message": "ok"
+ },
+ "60": {
+  "code": 0,
+  "data": {
+   "download": 6,
+   "file": "https://qn-hscdn2.moyoung.com/files/7f3cf96ebc07b5f27e2ef5e5743a23c7.zip",
+   "id": 60,
+   "name": "Vitality Meter·Green",
+   "preview": "https://qn-hscdn2.moyoung.com/images/e1787b2843079d9afccdd1633f6282e8.png",
+   "remark_cn": "经典表盘，表盘上展示了步数、消耗热量、心率、日期、星期的数据。",
+   "remark_en": "The classic dial shows the steps, calories burned, heart rate, date, and week data on the dial.",
+   "size": 172032
+  },
+  "message": "ok"
+ }
+}

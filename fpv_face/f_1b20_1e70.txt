@@ -1,0 +1,373 @@
+1b22: 4846       mov      r0, sb
+1b24: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b26: 624b       ldr      r3, [pc, #0x188]   ; lit@1cb0=0x64
+1b28: c0f85ca0   str.w    sl, [r0, #0x5c]
+1b2c: f358       ldr      r3, [r6, r3]   ; imm=0x64
+1b2e: 1120       movs     r0, #0x11
+1b30: 9847       blx      r3   ; CALL ('gotentry', 100, 'app_db_get_device_status')
+1b32: 604b       ldr      r3, [pc, #0x180]   ; lit@1cb4=0xc8
+1b34: 8146       mov      sb, r0   ; -> 'ex00712'
+1b36: f658       ldr      r6, [r6, r3]
+1b38: 0028       cmp      r0, #0
+1b3a: 40f06381   bne.w    #0x1e04
+1b3e: 0146       mov      r1, r0
+1b40: 4046       mov      r0, r8
+1b42: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+1b44: 4946       mov      r1, sb
+1b46: 5046       mov      r0, sl
+1b48: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+1b4a: 0121       movs     r1, #1
+1b4c: 3846       mov      r0, r7
+1b4e: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+1b50: 594e       ldr      r6, [pc, #0x164]   ; lit@1cb8=0x1a46; GOT[0xc8]=lv_obj_set_hidden
+1b52: 9821       movs     r1, #0x98
+1b54: 7e44       add      r6, pc
+1b56: 3046       mov      r0, r6
+1b58: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b5a: 069b       ldr      r3, [sp, #0x18]
+1b5c: 4765       str      r7, [r0, #0x54]
+1b5e: 0021       movs     r1, #0
+1b60: 2846       mov      r0, r5
+1b62: 9847       blx      r3
+1b64: 059b       ldr      r3, [sp, #0x14]
+1b66: 0746       mov      r7, r0
+1b68: 1988       ldrh     r1, [r3]
+1b6a: 544b       ldr      r3, [pc, #0x150]   ; lit@1cbc=0xfffffaa5
+1b6c: 7b44       add      r3, pc
+1b6e: 9847       blx      r3   ; CALL sub_1615
+1b70: 40f25913   movw     r3, #0x159
+1b74: 0122       movs     r2, #1
+1b76: 0093       str      r3, [sp]
+1b78: 2946       mov      r1, r5
+1b7a: 8123       movs     r3, #0x81
+1b7c: 3846       mov      r0, r7
+1b7e: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1b80: 9821       movs     r1, #0x98
+1b82: 3046       mov      r0, r6
+1b84: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b86: 9821       movs     r1, #0x98
+1b88: c0f88470   str.w    r7, [r0, #0x84]
+1b8c: 3046       mov      r0, r6
+1b8e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b90: 9821       movs     r1, #0x98
+1b92: 0568       ldr      r5, [r0]
+1b94: 3046       mov      r0, r6
+1b96: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b98: 049b       ldr      r3, [sp, #0x10]
+1b9a: 0746       mov      r7, r0
+1b9c: 0021       movs     r1, #0
+1b9e: 2846       mov      r0, r5
+1ba0: 9847       blx      r3
+1ba2: 9821       movs     r1, #0x98
+1ba4: 7862       str      r0, [r7, #0x24]
+1ba6: 3046       mov      r0, r6
+1ba8: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1baa: 049b       ldr      r3, [sp, #0x10]
+1bac: 0746       mov      r7, r0
+1bae: 0021       movs     r1, #0
+1bb0: 2846       mov      r0, r5
+1bb2: 9847       blx      r3
+1bb4: 9821       movs     r1, #0x98
+1bb6: b862       str      r0, [r7, #0x28]
+1bb8: 3046       mov      r0, r6
+1bba: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bbc: 049b       ldr      r3, [sp, #0x10]
+1bbe: 0746       mov      r7, r0
+1bc0: 0021       movs     r1, #0
+1bc2: 2846       mov      r0, r5
+1bc4: 9847       blx      r3
+1bc6: 9821       movs     r1, #0x98
+1bc8: f862       str      r0, [r7, #0x2c]
+1bca: 3046       mov      r0, r6
+1bcc: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bce: 3c49       ldr      r1, [pc, #0xf0]   ; lit@1cc0=0x1913
+1bd0: 039b       ldr      r3, [sp, #0xc]
+1bd2: 7944       add      r1, pc
+1bd4: 406a       ldr      r0, [r0, #0x24]
+1bd6: 9847       blx      r3
+1bd8: 9821       movs     r1, #0x98
+1bda: 3046       mov      r0, r6
+1bdc: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bde: 3949       ldr      r1, [pc, #0xe4]   ; lit@1cc4=0x1940
+1be0: 039b       ldr      r3, [sp, #0xc]
+1be2: 7944       add      r1, pc
+1be4: 806a       ldr      r0, [r0, #0x28]
+1be6: 9847       blx      r3
+1be8: 9821       movs     r1, #0x98
+1bea: 3046       mov      r0, r6
+1bec: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bee: 3649       ldr      r1, [pc, #0xd8]   ; lit@1cc8=0x196c
+1bf0: 039b       ldr      r3, [sp, #0xc]
+1bf2: 7944       add      r1, pc
+1bf4: c06a       ldr      r0, [r0, #0x2c]
+1bf6: 9847       blx      r3
+1bf8: 049b       ldr      r3, [sp, #0x10]
+1bfa: 0021       movs     r1, #0
+1bfc: 2846       mov      r0, r5
+1bfe: 9847       blx      r3
+1c00: 0024       movs     r4, #0
+1c02: 0646       mov      r6, r0   ; -> 'ex00712'
+1c04: 3149       ldr      r1, [pc, #0xc4]   ; lit@1ccc=0x18a1
+1c06: 039b       ldr      r3, [sp, #0xc]
+1c08: 7944       add      r1, pc
+1c0a: 9847       blx      r3
+1c0c: 3046       mov      r0, r6
+1c0e: 2246       mov      r2, r4
+1c10: 2946       mov      r1, r5
+1c12: 2346       mov      r3, r4
+1c14: 0094       str      r4, [sp]
+1c16: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1c18: 2d4b       ldr      r3, [pc, #0xb4]   ; lit@1cd0=0xfffff3cb
+1c1a: 7b44       add      r3, pc
+1c1c: 9847       blx      r3   ; CALL sub_0fe9
+1c1e: 2d4b       ldr      r3, [pc, #0xb4]   ; lit@1cd4=0xfffff259
+1c20: 7b44       add      r3, pc
+1c22: 9847       blx      r3   ; CALL sub_0e7d
+1c24: 2046       mov      r0, r4
+1c26: 0bb0       add      sp, #0x2c
+1c28: bde8f08f   pop.w    {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+1c2c: 9f86       strh     r7, [r3, #0x34]
+1c2e: 0100       movs     r1, r0
+1c30: 4a1f       subs     r2, r1, #5
+1c32: 0000       movs     r0, r0
+1c34: ba1e       subs     r2, r7, #2
+1c36: 0000       movs     r0, r0
+1c38: a400       lsls     r4, r4, #2
+1c3a: 0000       movs     r0, r0
+1c3c: 8400       lsls     r4, r0, #2
+1c3e: 0000       movs     r0, r0
+1c40: c400       lsls     r4, r0, #3
+1c42: 0000       movs     r0, r0
+1c44: b800       lsls     r0, r7, #2
+1c46: 0000       movs     r0, r0
+1c48: 491d       adds     r1, r1, #5
+1c4a: 0000       movs     r0, r0
+1c4c: 1c00       movs     r4, r3
+1c4e: 0000       movs     r0, r0
+1c50: a800       lsls     r0, r5, #2
+1c52: 0000       movs     r0, r0
+1c54: 9000       lsls     r0, r2, #2
+1c56: 0000       movs     r0, r0
+1c58: 1400       movs     r4, r2
+1c5a: 0000       movs     r0, r0
+1c5c: 7000       lsls     r0, r6, #1
+1c5e: 0000       movs     r0, r0
+1c60: 2bf4ffff   bl       #0xffc2dc62   ; CALL sub_-3d239e
+1c64: c01d       adds     r0, r0, #7
+1c66: 0000       movs     r0, r0
+1c68: 21f4ffff   bl       #0xffc23c6a   ; CALL sub_-3dc396
+1c6c: cbf3ffff   bl       #0x3cdc6e   ; CALL sub_3cdc6e
+1c70: 341d       adds     r4, r6, #4
+1c72: 0000       movs     r0, r0
+1c74: 77f2ffff   bl       #0x279c76   ; CALL sub_279c76
+1c78: 2df4ffff   bl       #0xffc2fc7a   ; CALL sub_-3d0386
+1c7c: 53f4ffff   bl       #0xffc55c7e   ; CALL sub_-3aa382
+1c80: bc00       lsls     r4, r7, #2
+1c82: 0000       movs     r0, r0
+1c84: 5000       lsls     r0, r2, #1
+1c86: 0000       movs     r0, r0
+1c88: 8ffcffff   stc2     p15, c15, [pc], {0xff}
+1c8c: 0c00       movs     r4, r1
+1c8e: 0000       movs     r0, r0
+1c90: 4800       lsls     r0, r1, #1
+1c92: 0000       movs     r0, r0
+1c94: 6bf2ffff   bl       #0x26dc96   ; CALL sub_26dc96
+1c98: 8c00       lsls     r4, r1, #2
+1c9a: 0000       movs     r0, r0
+1c9c: 9df3ffff   bl       #0x39fc9e   ; CALL sub_39fc9e
+1ca0: cc00       lsls     r4, r1, #3
+1ca2: 0000       movs     r0, r0
+1ca4: 2414       asrs     r4, r4, #0x10
+1ca6: 0000       movs     r0, r0
+1ca8: f21a       subs     r2, r6, r3
+1caa: 0000       movs     r0, r0
+1cac: 2209       lsrs     r2, r4, #4
+1cae: 0000       movs     r0, r0
+1cb0: 6400       lsls     r4, r4, #1
+1cb2: 0000       movs     r0, r0
+1cb4: c800       lsls     r0, r1, #3
+1cb6: 0000       movs     r0, r0
+1cb8: 461a       subs     r6, r0, r1
+1cba: 0000       movs     r0, r0
+1cc0: 1319       adds     r3, r2, r4
+1cc2: 0000       movs     r0, r0
+1cc4: 4019       adds     r0, r0, r5
+1cc6: 0000       movs     r0, r0
+1cc8: 6c19       adds     r4, r5, r5
+1cca: 0000       movs     r0, r0
+1ccc: a118       adds     r1, r4, r2
+1cce: 0000       movs     r0, r0
+1cd0: cbf3ffff   bl       #0x3cdcd2   ; CALL sub_3cdcd2
+1cd4: 59f2ffff   bl       #0x25bcd6   ; CALL sub_25bcd6
+1cd8: 5748       ldr      r0, [pc, #0x15c]   ; lit@1e38=0x18b2
+1cda: b8f10c0f   cmp.w    r8, #0xc
+1cde: 88bf       it       hi
+1ce0: a8f10c08   subhi.w  r8, r8, #0xc
+1ce4: 4ff09801   mov.w    r1, #0x98
+1ce8: 7844       add      r0, pc
+1cea: 88bf       it       hi
+1cec: 5ffa88f8   uxtbhi.w r8, r8
+1cf0: a047       blx      r4
+1cf2: 80f89080   strb.w   r8, [r0, #0x90]
+1cf6: 66e5       b        #0x17c6
+1cf8: 2846       mov      r0, r5
+1cfa: a047       blx      r4
+1cfc: 9821       movs     r1, #0x98
+1cfe: d0f80480   ldr.w    r8, [r0, #4]
+1d02: 2846       mov      r0, r5
+1d04: a047       blx      r4
+1d06: 0a23       movs     r3, #0xa
+1d08: 90f89000   ldrb.w   r0, [r0, #0x90]
+1d0c: b0fbf3f0   udiv     r0, r0, r3
+1d10: 4a4b       ldr      r3, [pc, #0x128]   ; lit@1e3c=0xffffeeeb; imm=0xa
+1d12: 7b44       add      r3, pc
+1d14: 9847       blx      r3   ; CALL sub_0c01
+1d16: 0146       mov      r1, r0
+1d18: 4046       mov      r0, r8
+1d1a: 8fe5       b        #0x183c
+1d1c: 9847       blx      r3
+1d1e: 9821       movs     r1, #0x98
+1d20: e0b1       cbz      r0, #0x1d5c
+1d22: 2846       mov      r0, r5
+1d24: a047       blx      r4
+1d26: 0a22       movs     r2, #0xa
+1d28: 3979       ldrb     r1, [r7, #4]
+1d2a: 0990       str      r0, [sp, #0x24]
+1d2c: b1fbf2f0   udiv     r0, r1, r2
+1d30: 02fb1010   mls      r0, r2, r0, r1
+1d34: 424a       ldr      r2, [pc, #0x108]   ; lit@1e40=0xffffeec5; imm=0xa
+1d36: c0b2       uxtb     r0, r0
+1d38: 7a44       add      r2, pc
+1d3a: 9047       blx      r2   ; CALL sub_0c01
+1d3c: 099b       ldr      r3, [sp, #0x24]
+1d3e: 0146       mov      r1, r0
+1d40: 9868       ldr      r0, [r3, #8]
+1d42: 039b       ldr      r3, [sp, #0xc]
+1d44: 9847       blx      r3
+1d46: 9821       movs     r1, #0x98
+1d48: 2846       mov      r0, r5
+1d4a: a047       blx      r4
+1d4c: da23       movs     r3, #0xda
+1d4e: 0093       str      r3, [sp]
+1d50: 4246       mov      r2, r8
+1d52: 40f23513   movw     r3, #0x135
+1d56: 4946       mov      r1, sb
+1d58: 8068       ldr      r0, [r0, #8]
+1d5a: 7be5       b        #0x1854
+1d5c: 2846       mov      r0, r5
+1d5e: a047       blx      r4
+1d60: 8368       ldr      r3, [r0, #8]
+1d62: 9821       movs     r1, #0x98
+1d64: 2846       mov      r0, r5
+1d66: 0993       str      r3, [sp, #0x24]
+1d68: a047       blx      r4
+1d6a: 0a22       movs     r2, #0xa
+1d6c: 90f89010   ldrb.w   r1, [r0, #0x90]
+1d70: b1fbf2f0   udiv     r0, r1, r2
+1d74: 02fb1010   mls      r0, r2, r0, r1
+1d78: 324a       ldr      r2, [pc, #0xc8]   ; lit@1e44=0xffffee81; imm=0xa
+1d7a: c0b2       uxtb     r0, r0
+1d7c: 7a44       add      r2, pc
+1d7e: 9047       blx      r2   ; CALL sub_0c01
+1d80: 099b       ldr      r3, [sp, #0x24]
+1d82: 0146       mov      r1, r0
+1d84: 1846       mov      r0, r3
+1d86: dce7       b        #0x1d42
+1d88: 9821       movs     r1, #0x98
+1d8a: 2846       mov      r0, r5
+1d8c: a047       blx      r4
+1d8e: 0a23       movs     r3, #0xa
+1d90: 8046       mov      r8, r0
+1d92: 7879       ldrb     r0, [r7, #5]
+1d94: b0fbf3f0   udiv     r0, r0, r3
+1d98: 079b       ldr      r3, [sp, #0x1c]   ; imm=0xa
+1d9a: 9847       blx      r3
+1d9c: 039b       ldr      r3, [sp, #0xc]
+1d9e: 0146       mov      r1, r0
+1da0: d8f80c00   ldr.w    r0, [r8, #0xc]
+1da4: 9847       blx      r3
+1da6: 9821       movs     r1, #0x98
+1da8: 2846       mov      r0, r5
+1daa: a047       blx      r4
+1dac: da23       movs     r3, #0xda
+1dae: 0093       str      r3, [sp]
+1db0: 0122       movs     r2, #1
+1db2: 4ff4af73   mov.w    r3, #0x15e
+1db6: 4946       mov      r1, sb
+1db8: c068       ldr      r0, [r0, #0xc]
+1dba: 4be5       b        #0x1854
+1dbc: 9821       movs     r1, #0x98
+1dbe: 2846       mov      r0, r5
+1dc0: a047       blx      r4
+1dc2: 0a23       movs     r3, #0xa
+1dc4: 7a79       ldrb     r2, [r7, #5]
+1dc6: 8046       mov      r8, r0
+1dc8: b2fbf3f0   udiv     r0, r2, r3
+1dcc: 03fb1020   mls      r0, r3, r0, r2
+1dd0: 089b       ldr      r3, [sp, #0x20]   ; imm=0xa
+1dd2: c0b2       uxtb     r0, r0
+1dd4: 9847       blx      r3
+1dd6: 039b       ldr      r3, [sp, #0xc]
+1dd8: 0146       mov      r1, r0
+1dda: d8f81000   ldr.w    r0, [r8, #0x10]
+1dde: 9847       blx      r3
+1de0: 9821       movs     r1, #0x98
+1de2: 2846       mov      r0, r5
+1de4: a047       blx      r4
+1de6: da23       movs     r3, #0xda
+1de8: 0093       str      r3, [sp]
+1dea: 0122       movs     r2, #1
+1dec: 40f27513   movw     r3, #0x175
+1df0: 4946       mov      r1, sb
+1df2: 0069       ldr      r0, [r0, #0x10]
+1df4: 2ee5       b        #0x1854
+1df6: 144b       ldr      r3, [pc, #0x50]   ; lit@1e48=0xffffeec9; imm=0x175
+1df8: 98f80000   ldrb.w   r0, [r8]
+1dfc: 7b44       add      r3, pc
+1dfe: 9847       blx      r3   ; CALL sub_0cc9
+1e00: 0146       mov      r1, r0
+1e02: 49e6       b        #0x1a98
+1e04: 4046       mov      r0, r8
+1e06: 0121       movs     r1, #1
+1e08: b047       blx      r6
+1e0a: 5046       mov      r0, sl
+1e0c: 0121       movs     r1, #1
+1e0e: b047       blx      r6
+1e10: 3846       mov      r0, r7
+1e12: 0021       movs     r1, #0
+1e14: b047       blx      r6
+1e16: 089b       ldr      r3, [sp, #0x20]
+1e18: 3846       mov      r0, r7
+1e1a: 93f91710   ldrsb.w  r1, [r3, #0x17]
+1e1e: 0b4b       ldr      r3, [pc, #0x2c]   ; lit@1e4c=0xfffff539
+1e20: 7b44       add      r3, pc
+1e22: 9847       blx      r3   ; CALL sub_135d
+1e24: 40f25913   movw     r3, #0x159
+1e28: 0122       movs     r2, #1
+1e2a: 0093       str      r3, [sp]
+1e2c: 2946       mov      r1, r5
+1e2e: 4ff49173   mov.w    r3, #0x122
+1e32: 3846       mov      r0, r7
+1e34: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1e36: 8be6       b        #0x1b50
+1e38: b218       adds     r2, r6, r2
+1e3a: 0000       movs     r0, r0
+1e3c: ebeeffff   mcr      p15, #7, pc, c11, c15, #7
+1e40: c5eeffff   mcr      p15, #6, pc, c5, c15, #7
+1e44: 81eeffff   mcr      p15, #4, pc, c1, c15, #7
+1e48: c9eeffff   mcr      p15, #6, pc, c9, c15, #7
+1e4c: 39f5ffff   bl       #0xffd3be4e   ; CALL sub_-2c41b2
+1e50: 2de9f04f   push.w   {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+1e54: fe4e       ldr      r6, [pc, #0x3f8]   ; lit@2250=0x17d0
+1e56: ff4b       ldr      r3, [pc, #0x3fc]   ; lit@2254=0x14
+1e58: 7e44       add      r6, pc
+1e5a: 87b0       sub      sp, #0x1c
+1e5c: 56f80380   ldr.w    r8, [r6, r3]
+1e60: 0020       movs     r0, #0
+1e62: c047       blx      r8   ; CALL ('gotentry', 20, 'service_get_current_time')
+1e64: fc4b       ldr      r3, [pc, #0x3f0]   ; lit@2258=0x70
+1e66: 0746       mov      r7, r0
+1e68: 56f80390   ldr.w    sb, [r6, r3]
+1e6c: c847       blx      sb   ; CALL ('gotentry', 112, 'app_get_time_mode')
+1e6e: 3d79       ldrb     r5, [r7, #4]
+1e70: 30b9       cbnz     r0, #0x1e80

@@ -1,0 +1,62 @@
+# --- Bluetooth Status
+
+    Power                : On
+    MAC Address          : 9c:fa:76:e0:71:2c
+    Discoverable         : No
+    Connectable          : Yes
+    Scanning             : No
+    Devices              : 8 (paired=5 cloud=0 connected=1)
+
+    DESKTOP-DK4KD1C
+    Address          : ac:50:de:90:b5:6a
+    Paired           : No
+    CloudPaired      : No
+    Connected        : No
+
+    HAVIT H632BT
+    Address          : 69:4e:51:97:ea:44
+    Paired           : Yes
+    CloudPaired      : No
+    Connected        : No
+
+    GP-SW010
+    Address          : f3:09:05:07:f2:ad
+    Paired           : No
+    CloudPaired      : No
+    Connected        : Yes
+    Type             : Misc - 0x0
+    LE               : No
+    Apple            : No
+
+    JBL Go Essential 2
+    Address          : 20:18:5b:f7:28:c2
+    Paired           : Yes
+    CloudPaired      : No
+    Connected        : No
+
+    DES89
+    Address          : 82:4d:89:e2:c1:d7
+    Paired           : Yes
+    CloudPaired      : No
+    Connected        : No
+
+    ELRS Joystick
+    Address          : 38:18:2b:a9:53:1a
+    Paired           : No
+    CloudPaired      : No
+    Connected        : No
+
+    Gelius Aura
+    Address          : 41:42:93:8a:8c:9a
+    Paired           : Yes
+    CloudPaired      : No
+    Connected        : No
+
+    BT
+    Address          : 41:42:44:87:25:dd
+    Paired           : Yes
+    CloudPaired      : No
+    Connected        : No
+
+
+

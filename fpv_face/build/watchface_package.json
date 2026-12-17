@@ -1,0 +1,558 @@
+{
+ "file_count": 78,
+ "total_raw": 406110,
+ "total_wrapped": 406520,
+ "total_flash_blocks": 155,
+ "flash_block_size": 4096,
+ "flash_bytes_equivalent": 634880,
+ "total_data_messages": 433,
+ "block_payload_size": 1024,
+ "files": [
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_bg.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_bg.bin",
+   "raw_len": 122514,
+   "wrapped_len": 122520,
+   "blocks": 30
+  },
+  {
+   "path": "/dynamic_app/watchface/installer/ex00712_tn.bin",
+   "source": "capture_analysis\\wf_ex00712\\installer\\ex00712_tn.bin",
+   "raw_len": 90948,
+   "wrapped_len": 90952,
+   "blocks": 23
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_prop.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_prop.bin",
+   "raw_len": 18416,
+   "wrapped_len": 18420,
+   "blocks": 5
+  },
+  {
+   "path": "/dynamic_app/watchface/installer/ex00712.so",
+   "source": "fpv_face\\build\\ex00712.so",
+   "raw_len": 15428,
+   "wrapped_len": 15432,
+   "blocks": 4
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_min.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_time_min.bin",
+   "raw_len": 13204,
+   "wrapped_len": 13208,
+   "blocks": 4
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_hour.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_time_hour.bin",
+   "raw_len": 9004,
+   "wrapped_len": 9008,
+   "blocks": 3
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_sce.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_time_sce.bin",
+   "raw_len": 6970,
+   "wrapped_len": 6976,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_3.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_a_3.bin",
+   "raw_len": 6788,
+   "wrapped_len": 6792,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_4.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_a_4.bin",
+   "raw_len": 6784,
+   "wrapped_len": 6788,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_2.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_a_2.bin",
+   "raw_len": 6772,
+   "wrapped_len": 6776,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_5.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_a_5.bin",
+   "raw_len": 6748,
+   "wrapped_len": 6752,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_7.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_a_7.bin",
+   "raw_len": 6748,
+   "wrapped_len": 6752,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_6.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_a_6.bin",
+   "raw_len": 6728,
+   "wrapped_len": 6732,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_a_1.bin",
+   "raw_len": 6708,
+   "wrapped_len": 6712,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_2.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_hr_2.bin",
+   "raw_len": 5761,
+   "wrapped_len": 5768,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_3.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_hr_3.bin",
+   "raw_len": 5763,
+   "wrapped_len": 5768,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_1.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_hr_1.bin",
+   "raw_len": 5742,
+   "wrapped_len": 5748,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_4.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_hr_4.bin",
+   "raw_len": 5723,
+   "wrapped_len": 5728,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_0.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_hr_0.bin",
+   "raw_len": 5707,
+   "wrapped_len": 5712,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_5.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_hr_5.bin",
+   "raw_len": 5687,
+   "wrapped_len": 5692,
+   "blocks": 2
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_04.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_04.bin",
+   "raw_len": 1665,
+   "wrapped_len": 1672,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_1.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_battery_1.bin",
+   "raw_len": 1629,
+   "wrapped_len": 1636,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_2.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_battery_2.bin",
+   "raw_len": 1629,
+   "wrapped_len": 1636,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_02.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_02.bin",
+   "raw_len": 1620,
+   "wrapped_len": 1624,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_4.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_battery_4.bin",
+   "raw_len": 1594,
+   "wrapped_len": 1600,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_07.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_07.bin",
+   "raw_len": 1589,
+   "wrapped_len": 1596,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_0.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_battery_0.bin",
+   "raw_len": 1580,
+   "wrapped_len": 1584,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_3.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_battery_3.bin",
+   "raw_len": 1574,
+   "wrapped_len": 1580,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_01.bin",
+   "raw_len": 1570,
+   "wrapped_len": 1576,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_5.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_battery_5.bin",
+   "raw_len": 1546,
+   "wrapped_len": 1552,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_05.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_05.bin",
+   "raw_len": 1241,
+   "wrapped_len": 1248,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/installer/ex00712_res.so",
+   "source": "capture_analysis\\wf_ex00712\\installer\\ex00712_res.so",
+   "raw_len": 1204,
+   "wrapped_len": 1208,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_06.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_06.bin",
+   "raw_len": 1194,
+   "wrapped_len": 1200,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_03.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_week_03.bin",
+   "raw_len": 1176,
+   "wrapped_len": 1180,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_6.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_6.bin",
+   "raw_len": 1071,
+   "wrapped_len": 1076,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_9.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_9.bin",
+   "raw_len": 1071,
+   "wrapped_len": 1076,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_8.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_8.bin",
+   "raw_len": 1062,
+   "wrapped_len": 1068,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_3.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_3.bin",
+   "raw_len": 1053,
+   "wrapped_len": 1060,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_2.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_2.bin",
+   "raw_len": 1003,
+   "wrapped_len": 1008,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_5.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_5.bin",
+   "raw_len": 1001,
+   "wrapped_len": 1008,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_0.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_0.bin",
+   "raw_len": 947,
+   "wrapped_len": 952,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_4.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_4.bin",
+   "raw_len": 831,
+   "wrapped_len": 836,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_7.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_7.bin",
+   "raw_len": 795,
+   "wrapped_len": 800,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_8.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_8.bin",
+   "raw_len": 705,
+   "wrapped_len": 712,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_6.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_6.bin",
+   "raw_len": 695,
+   "wrapped_len": 700,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_9.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_9.bin",
+   "raw_len": 687,
+   "wrapped_len": 692,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_3.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_3.bin",
+   "raw_len": 674,
+   "wrapped_len": 680,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_5.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_5.bin",
+   "raw_len": 667,
+   "wrapped_len": 672,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_8_noweather.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_8_noweather.bin",
+   "raw_len": 649,
+   "wrapped_len": 656,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_2.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_2.bin",
+   "raw_len": 649,
+   "wrapped_len": 656,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_0_cloudy.bin",
+   "raw_len": 639,
+   "wrapped_len": 644,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_4_snow.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_4_snow.bin",
+   "raw_len": 626,
+   "wrapped_len": 632,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_5_sunny.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_5_sunny.bin",
+   "raw_len": 628,
+   "wrapped_len": 632,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_0.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_0.bin",
+   "raw_len": 625,
+   "wrapped_len": 632,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_7_haze.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_7_haze.bin",
+   "raw_len": 619,
+   "wrapped_len": 624,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_1_fog.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_1_fog.bin",
+   "raw_len": 597,
+   "wrapped_len": 604,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_3_rain.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_3_rain.bin",
+   "raw_len": 598,
+   "wrapped_len": 604,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_4.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_4.bin",
+   "raw_len": 588,
+   "wrapped_len": 592,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_2_overcast.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_2_overcast.bin",
+   "raw_len": 584,
+   "wrapped_len": 588,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_1.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num19x33_1.bin",
+   "raw_len": 563,
+   "wrapped_len": 568,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_7.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_7.bin",
+   "raw_len": 532,
+   "wrapped_len": 536,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_6_dust.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_ic_weather_6_dust.bin",
+   "raw_len": 522,
+   "wrapped_len": 528,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_6.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_6.bin",
+   "raw_len": 499,
+   "wrapped_len": 504,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_8.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_8.bin",
+   "raw_len": 497,
+   "wrapped_len": 504,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_9.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_9.bin",
+   "raw_len": 499,
+   "wrapped_len": 504,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_3.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_3.bin",
+   "raw_len": 489,
+   "wrapped_len": 496,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_5.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_5.bin",
+   "raw_len": 487,
+   "wrapped_len": 492,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_2.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_2.bin",
+   "raw_len": 466,
+   "wrapped_len": 472,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_1.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num15x25_1.bin",
+   "raw_len": 450,
+   "wrapped_len": 456,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_4.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_4.bin",
+   "raw_len": 442,
+   "wrapped_len": 448,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_c.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_c.bin",
+   "raw_len": 436,
+   "wrapped_len": 440,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_0.bin",
+   "raw_len": 420,
+   "wrapped_len": 424,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_7.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_7.bin",
+   "raw_len": 420,
+   "wrapped_len": 424,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_b.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_b.bin",
+   "raw_len": 416,
+   "wrapped_len": 420,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_1.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_1.bin",
+   "raw_len": 338,
+   "wrapped_len": 344,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_dot.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_time_dot.bin",
+   "raw_len": 328,
+   "wrapped_len": 332,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_a.bin",
+   "source": "fpv_face\\build\\ezip\\ex00712_c7_num12x20_a.bin",
+   "raw_len": 220,
+   "wrapped_len": 224,
+   "blocks": 1
+  },
+  {
+   "path": "/dynamic_app/watchface/installer/ex00712.dsc",
+   "source": "capture_analysis\\wf_ex00712\\installer\\ex00712.dsc",
+   "raw_len": 68,
+   "wrapped_len": 72,
+   "blocks": 1
+  }
+ ]
+}

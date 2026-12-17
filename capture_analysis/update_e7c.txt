@@ -1,0 +1,159 @@
+0e7c: 2de9f347 push.w   {r0, r1, r4, r5, r6, r7, r8, sb, sl, lr} 
+0e80: 524f     ldr      r7, [pc, #0x148]                       pcoff=0x27a0
+0e82: 534c     ldr      r4, [pc, #0x14c]                       pcoff=0x2714
+0e84: 534b     ldr      r3, [pc, #0x14c]                       GOT+0xa4=dlmodule_get_user_data
+0e86: 7c44     add      r4, pc                                 0x359e "ex00712"
+0e88: 7f44     add      r7, pc                                 0x362c; GOTBASE
+0e8a: fd58     ldr      r5, [r7, r3]                           GOT=dlmodule_get_user_data
+0e8c: 9821     movs     r1, #0x98                              
+0e8e: 2046     mov      r0, r4                                 
+0e90: a847     blx      r5                                     CALL dlmodule_get_user_data
+0e92: 9821     movs     r1, #0x98                              
+0e94: d0f82480 ldr.w    r8, [r0, #0x24]                        
+0e98: 2046     mov      r0, r4                                 
+0e9a: a847     blx      r5                                     CALL dlmodule_get_user_data
+0e9c: 9821     movs     r1, #0x98                              
+0e9e: d0f80090 ldr.w    sb, [r0]                               
+0ea2: 2046     mov      r0, r4                                 
+0ea4: a847     blx      r5                                     CALL dlmodule_get_user_data
+0ea6: 4c4b     ldr      r3, [pc, #0x130]                       GOT+0x98=lv_obj_get_height
+0ea8: 406a     ldr      r0, [r0, #0x24]                        
+0eaa: fe58     ldr      r6, [r7, r3]                           GOT=lv_obj_get_height
+0eac: b047     blx      r6                                     CALL lv_obj_get_height
+0eae: 0023     movs     r3, #0                                 
+0eb0: 4010     asrs     r0, r0, #1                             
+0eb2: c0f11500 rsb.w    r0, r0, #0x15                          
+0eb6: dff824c1 ldr.w    ip, [pc, #0x124]                       GOT+0x1c=lv_obj_align
+0eba: 00b2     sxth     r0, r0                                 
+0ebc: 0090     str      r0, [sp]                               
+0ebe: 1a46     mov      r2, r3                                 
+0ec0: 4946     mov      r1, sb                                 
+0ec2: 4046     mov      r0, r8                                 
+0ec4: 57f80c80 ldr.w    r8, [r7, ip]                           GOT=lv_obj_align
+0ec8: c047     blx      r8                                     CALL lv_obj_align
+0eca: 9821     movs     r1, #0x98                              
+0ecc: 2046     mov      r0, r4                                 
+0ece: a847     blx      r5                                     CALL dlmodule_get_user_data
+0ed0: 9821     movs     r1, #0x98                              
+0ed2: d0f82890 ldr.w    sb, [r0, #0x28]                        
+0ed6: 2046     mov      r0, r4                                 
+0ed8: a847     blx      r5                                     CALL dlmodule_get_user_data
+0eda: 9821     movs     r1, #0x98                              
+0edc: d0f800a0 ldr.w    sl, [r0]                               
+0ee0: 2046     mov      r0, r4                                 
+0ee2: a847     blx      r5                                     CALL dlmodule_get_user_data
+0ee4: 806a     ldr      r0, [r0, #0x28]                        
+0ee6: b047     blx      r6                                     CALL lv_obj_get_height
+0ee8: 0023     movs     r3, #0                                 
+0eea: 4010     asrs     r0, r0, #1                             
+0eec: c0f11500 rsb.w    r0, r0, #0x15                          
+0ef0: 00b2     sxth     r0, r0                                 
+0ef2: 1a46     mov      r2, r3                                 
+0ef4: 0090     str      r0, [sp]                               
+0ef6: 5146     mov      r1, sl                                 
+0ef8: 4846     mov      r0, sb                                 
+0efa: c047     blx      r8                                     CALL lv_obj_align
+0efc: 9821     movs     r1, #0x98                              
+0efe: 2046     mov      r0, r4                                 
+0f00: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f02: 9821     movs     r1, #0x98                              
+0f04: d0f82c90 ldr.w    sb, [r0, #0x2c]                        
+0f08: 2046     mov      r0, r4                                 
+0f0a: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f0c: 9821     movs     r1, #0x98                              
+0f0e: d0f800a0 ldr.w    sl, [r0]                               
+0f12: 2046     mov      r0, r4                                 
+0f14: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f16: c06a     ldr      r0, [r0, #0x2c]                        
+0f18: b047     blx      r6                                     CALL lv_obj_get_height
+0f1a: 0023     movs     r3, #0                                 
+0f1c: 4010     asrs     r0, r0, #1                             
+0f1e: c0f13400 rsb.w    r0, r0, #0x34                          
+0f22: 00b2     sxth     r0, r0                                 
+0f24: 1a46     mov      r2, r3                                 
+0f26: 0090     str      r0, [sp]                               
+0f28: 5146     mov      r1, sl                                 
+0f2a: 4846     mov      r0, sb                                 
+0f2c: c047     blx      r8                                     CALL lv_obj_align
+0f2e: 9821     movs     r1, #0x98                              
+0f30: 2046     mov      r0, r4                                 
+0f32: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f34: 9821     movs     r1, #0x98                              
+0f36: d0f82490 ldr.w    sb, [r0, #0x24]                        
+0f3a: 2046     mov      r0, r4                                 
+0f3c: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f3e: 284b     ldr      r3, [pc, #0xa0]                        GOT+0x78=lv_obj_get_width
+0f40: 406a     ldr      r0, [r0, #0x24]                        
+0f42: 57f80380 ldr.w    r8, [r7, r3]                           GOT=lv_obj_get_width
+0f46: c047     blx      r8                                     CALL lv_obj_get_width
+0f48: 9821     movs     r1, #0x98                              
+0f4a: 8246     mov      sl, r0                                 
+0f4c: 2046     mov      r0, r4                                 
+0f4e: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f50: 406a     ldr      r0, [r0, #0x24]                        
+0f52: b047     blx      r6                                     CALL lv_obj_get_height
+0f54: 234b     ldr      r3, [pc, #0x8c]                        GOT+0x6c=lv_img_set_pivot
+0f56: a0f11502 sub.w    r2, r0, #0x15                          
+0f5a: ff58     ldr      r7, [r7, r3]                           GOT=lv_img_set_pivot
+0f5c: 12b2     sxth     r2, r2                                 
+0f5e: 4af34f01 sbfx     r1, sl, #1, #0x10                      
+0f62: 4846     mov      r0, sb                                 
+0f64: b847     blx      r7                                     CALL lv_img_set_pivot
+0f66: 9821     movs     r1, #0x98                              
+0f68: 2046     mov      r0, r4                                 
+0f6a: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f6c: 9821     movs     r1, #0x98                              
+0f6e: d0f82890 ldr.w    sb, [r0, #0x28]                        
+0f72: 2046     mov      r0, r4                                 
+0f74: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f76: 806a     ldr      r0, [r0, #0x28]                        
+0f78: c047     blx      r8                                     CALL lv_obj_get_width
+0f7a: 9821     movs     r1, #0x98                              
+0f7c: 8246     mov      sl, r0                                 
+0f7e: 2046     mov      r0, r4                                 
+0f80: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f82: 806a     ldr      r0, [r0, #0x28]                        
+0f84: b047     blx      r6                                     CALL lv_obj_get_height
+0f86: a0f11502 sub.w    r2, r0, #0x15                          
+0f8a: 12b2     sxth     r2, r2                                 
+0f8c: 4af34f01 sbfx     r1, sl, #1, #0x10                      
+0f90: 4846     mov      r0, sb                                 
+0f92: b847     blx      r7                                     CALL lv_img_set_pivot
+0f94: 9821     movs     r1, #0x98                              
+0f96: 2046     mov      r0, r4                                 
+0f98: a847     blx      r5                                     CALL dlmodule_get_user_data
+0f9a: 9821     movs     r1, #0x98                              
+0f9c: d0f82c90 ldr.w    sb, [r0, #0x2c]                        
+0fa0: 2046     mov      r0, r4                                 
+0fa2: a847     blx      r5                                     CALL dlmodule_get_user_data
+0fa4: c06a     ldr      r0, [r0, #0x2c]                        
+0fa6: c047     blx      r8                                     CALL lv_obj_get_width
+0fa8: 9821     movs     r1, #0x98                              
+0faa: 8046     mov      r8, r0                                 
+0fac: 2046     mov      r0, r4                                 
+0fae: a847     blx      r5                                     CALL dlmodule_get_user_data
+0fb0: c06a     ldr      r0, [r0, #0x2c]                        
+0fb2: b047     blx      r6                                     CALL lv_obj_get_height
+0fb4: 3b46     mov      r3, r7                                 
+0fb6: a0f13402 sub.w    r2, r0, #0x34                          
+0fba: 4846     mov      r0, sb                                 
+0fbc: 12b2     sxth     r2, r2                                 
+0fbe: 48f34f01 sbfx     r1, r8, #1, #0x10                      
+0fc2: 02b0     add      sp, #8                                 
+0fc4: bde8f047 pop.w    {r4, r5, r6, r7, r8, sb, sl, lr}       
+0fc8: 1847     bx       r3                                     
+0fca: 00bf     nop                                             
+0fcc: a027     movs     r7, #0xa0                              
+0fce: 0000     movs     r0, r0                                 
+0fd0: 1427     movs     r7, #0x14                              
+0fd2: 0000     movs     r0, r0                                 
+0fd4: a400     lsls     r4, r4, #2                             
+0fd6: 0000     movs     r0, r0                                 
+0fd8: 9800     lsls     r0, r3, #2                             
+0fda: 0000     movs     r0, r0                                 
+0fdc: 1c00     movs     r4, r3                                 
+0fde: 0000     movs     r0, r0                                 
+0fe0: 7800     lsls     r0, r7, #1                             
+0fe2: 0000     movs     r0, r0                                 
+0fe4: 6c00     lsls     r4, r5, #1                             
+0fe6: 0000     movs     r0, r0                                 

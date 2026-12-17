@@ -1,0 +1,604 @@
+16cc: 2de9f04f push.w   {r4, r5, r6, r7, r8, sb, sl, fp, lr}   
+16d0: 0746     mov      r7, r0                                 
+16d2: dff85c65 ldr.w    r6, [pc, #0x55c]                       pcoff=0x1f4a
+16d6: dff85c55 ldr.w    r5, [pc, #0x55c]                       pcoff=0x1eba
+16da: dff85c35 ldr.w    r3, [pc, #0x55c]                       GOT+0xa4=dlmodule_get_user_data
+16de: 7e44     add      r6, pc                                 0x362c; GOTBASE
+16e0: 7d44     add      r5, pc                                 0x359e "ex00712"
+16e2: 8bb0     sub      sp, #0x2c                              
+16e4: f458     ldr      r4, [r6, r3]                           GOT=dlmodule_get_user_data
+16e6: 9821     movs     r1, #0x98                              
+16e8: 2846     mov      r0, r5                                 
+16ea: a047     blx      r4                                     CALL dlmodule_get_user_data
+16ec: 9821     movs     r1, #0x98                              
+16ee: 2846     mov      r0, r5                                 
+16f0: a047     blx      r4                                     CALL dlmodule_get_user_data
+16f2: dff84835 ldr.w    r3, [pc, #0x548]                       GOT+0x84=memset
+16f6: 9822     movs     r2, #0x98                              
+16f8: f358     ldr      r3, [r6, r3]                           GOT=memset
+16fa: 0021     movs     r1, #0                                 
+16fc: 9847     blx      r3                                     CALL memset
+16fe: 9821     movs     r1, #0x98                              
+1700: 2846     mov      r0, r5                                 
+1702: d7f80080 ldr.w    r8, [r7]                               
+1706: a047     blx      r4                                     CALL dlmodule_get_user_data
+1708: dff83435 ldr.w    r3, [pc, #0x534]                       GOT+0xc4=lv_img_create
+170c: 0746     mov      r7, r0                                 
+170e: f358     ldr      r3, [r6, r3]                           GOT=lv_img_create
+1710: 0021     movs     r1, #0                                 
+1712: 4046     mov      r0, r8                                 
+1714: 0493     str      r3, [sp, #0x10]                        
+1716: 9847     blx      r3                                     CALL lv_img_create
+1718: 9821     movs     r1, #0x98                              
+171a: 3860     str      r0, [r7]                               
+171c: 2846     mov      r0, r5                                 
+171e: a047     blx      r4                                     CALL dlmodule_get_user_data
+1720: dff82035 ldr.w    r3, [pc, #0x520]                       GOT+0xb8=lv_img_set_src
+1724: dff82015 ldr.w    r1, [pc, #0x520]                       pcoff=0x1d49
+1728: f358     ldr      r3, [r6, r3]                           GOT=lv_img_set_src
+172a: 7944     add      r1, pc                                 0x3477 "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_bg.bin"
+172c: 0068     ldr      r0, [r0]                               
+172e: 0027     movs     r7, #0                                 
+1730: 0393     str      r3, [sp, #0xc]                         
+1732: 9847     blx      r3                                     CALL lv_img_set_src
+1734: 9821     movs     r1, #0x98                              
+1736: 2846     mov      r0, r5                                 
+1738: a047     blx      r4                                     CALL dlmodule_get_user_data
+173a: dff810c5 ldr.w    ip, [pc, #0x510]                       GOT+0x1c=lv_obj_align
+173e: 0097     str      r7, [sp]                               
+1740: 3a46     mov      r2, r7                                 
+1742: 56f80cb0 ldr.w    fp, [r6, ip]                           GOT=lv_obj_align
+1746: 3b46     mov      r3, r7                                 
+1748: 3946     mov      r1, r7                                 
+174a: 0068     ldr      r0, [r0]                               
+174c: d847     blx      fp                                     CALL lv_obj_align
+174e: 9821     movs     r1, #0x98                              
+1750: 2846     mov      r0, r5                                 
+1752: a047     blx      r4                                     CALL dlmodule_get_user_data
+1754: dff8f834 ldr.w    r3, [pc, #0x4f8]                       GOT+0xa8=lv_page_glue_obj
+1758: 0121     movs     r1, #1                                 
+175a: f358     ldr      r3, [r6, r3]                           GOT=lv_page_glue_obj
+175c: 0068     ldr      r0, [r0]                               
+175e: 9847     blx      r3                                     CALL lv_page_glue_obj
+1760: 9821     movs     r1, #0x98                              
+1762: 2846     mov      r0, r5                                 
+1764: a047     blx      r4                                     CALL dlmodule_get_user_data
+1766: dff8ec34 ldr.w    r3, [pc, #0x4ec]                       GOT+0x90=lv_obj_set_parent_event
+176a: 0121     movs     r1, #1                                 
+176c: f358     ldr      r3, [r6, r3]                           GOT=lv_obj_set_parent_event
+176e: 0068     ldr      r0, [r0]                               
+1770: 9847     blx      r3                                     CALL lv_obj_set_parent_event
+1772: 9821     movs     r1, #0x98                              
+1774: 2846     mov      r0, r5                                 
+1776: a047     blx      r4                                     CALL dlmodule_get_user_data
+1778: dff8dc34 ldr.w    r3, [pc, #0x4dc]                       GOT+0x14=service_get_current_time
+177c: d0f80090 ldr.w    sb, [r0]                               
+1780: f358     ldr      r3, [r6, r3]                           GOT=service_get_current_time
+1782: 3846     mov      r0, r7                                 
+1784: 0693     str      r3, [sp, #0x18]                        
+1786: 9847     blx      r3                                     CALL service_get_current_time
+1788: 0746     mov      r7, r0                                 
+178a: 9821     movs     r1, #0x98                              
+178c: 2846     mov      r0, r5                                 
+178e: a047     blx      r4                                     CALL dlmodule_get_user_data
+1790: 3b68     ldr      r3, [r7]                               
+1792: c0f88c30 str.w    r3, [r0, #0x8c]                        
+1796: 7b68     ldr      r3, [r7, #4]                           
+1798: c0f89030 str.w    r3, [r0, #0x90]                        
+179c: bb68     ldr      r3, [r7, #8]                           
+179e: c0f89430 str.w    r3, [r0, #0x94]                        
+17a2: dff8b834 ldr.w    r3, [pc, #0x4b8]                       GOT+0x70=app_get_time_mode
+17a6: f358     ldr      r3, [r6, r3]                           GOT=app_get_time_mode
+17a8: 0593     str      r3, [sp, #0x14]                        
+17aa: 9847     blx      r3                                     CALL app_get_time_mode
+17ac: 58b9     cbnz     r0, #0x17c6                            
+17ae: 97f80480 ldrb.w   r8, [r7, #4]                           
+17b2: b8f1000f cmp.w    r8, #0                                 
+17b6: 40f08f82 bne.w    #0x1cd8                                
+17ba: 9821     movs     r1, #0x98                              
+17bc: 2846     mov      r0, r5                                 
+17be: a047     blx      r4                                     CALL dlmodule_get_user_data
+17c0: 0c23     movs     r3, #0xc                               
+17c2: 80f89030 strb.w   r3, [r0, #0x90]                        
+17c6: 4ff0000a mov.w    sl, #0                                 
+17ca: dff89434 ldr.w    r3, [pc, #0x494]                       neg=-0xbd5
+17ce: dff89454 ldr.w    r5, [pc, #0x494]                       pcoff=0x1dc0
+17d2: 7b44     add      r3, pc                                 0xc01
+17d4: 0793     str      r3, [sp, #0x1c]                        
+17d6: dff89034 ldr.w    r3, [pc, #0x490]                       neg=-0xbdf
+17da: 7d44     add      r5, pc                                 0x359e "ex00712"
+17dc: 7b44     add      r3, pc                                 0xc01
+17de: 0893     str      r3, [sp, #0x20]                        
+17e0: 9821     movs     r1, #0x98                              
+17e2: 2846     mov      r0, r5                                 
+17e4: a047     blx      r4                                     CALL dlmodule_get_user_data
+17e6: 049b     ldr      r3, [sp, #0x10]                        
+17e8: 0990     str      r0, [sp, #0x24]                        
+17ea: 0021     movs     r1, #0                                 
+17ec: 4846     mov      r0, sb                                 
+17ee: 9847     blx      r3                                     
+17f0: 099b     ldr      r3, [sp, #0x24]                        
+17f2: 5ffa8af8 uxtb.w   r8, sl                                 
+17f6: 03eb8a03 add.w    r3, r3, sl, lsl #2                     
+17fa: b8f1020f cmp.w    r8, #2                                 
+17fe: 5860     str      r0, [r3, #4]                           
+1800: 00f0c282 beq.w    #0x1d88                                
+1804: b8f1030f cmp.w    r8, #3                                 
+1808: 00f0d882 beq.w    #0x1dbc                                
+180c: b8f1010f cmp.w    r8, #1                                 
+1810: 059b     ldr      r3, [sp, #0x14]                        
+1812: 00f08382 beq.w    #0x1d1c                                
+1816: 9847     blx      r3                                     
+1818: 9821     movs     r1, #0x98                              
+181a: 0028     cmp      r0, #0                                 
+181c: 00f06c82 beq.w    #0x1cf8                                
+1820: 2846     mov      r0, r5                                 
+1822: a047     blx      r4                                     CALL dlmodule_get_user_data
+1824: 0a23     movs     r3, #0xa                               
+1826: 8046     mov      r8, r0                                 
+1828: 3879     ldrb     r0, [r7, #4]                           
+182a: b0fbf3f0 udiv     r0, r0, r3                             
+182e: dff83c34 ldr.w    r3, [pc, #0x43c]                       neg=-0xc35
+1832: 7b44     add      r3, pc                                 0xc01
+1834: 9847     blx      r3                                     
+1836: 0146     mov      r1, r0                                 
+1838: d8f80400 ldr.w    r0, [r8, #4]                           
+183c: 039b     ldr      r3, [sp, #0xc]                         
+183e: 9847     blx      r3                                     
+1840: 9821     movs     r1, #0x98                              
+1842: 2846     mov      r0, r5                                 
+1844: a047     blx      r4                                     CALL dlmodule_get_user_data
+1846: da23     movs     r3, #0xda                              
+1848: 0122     movs     r2, #1                                 
+184a: 0093     str      r3, [sp]                               
+184c: 4946     mov      r1, sb                                 
+184e: 4ff48f73 mov.w    r3, #0x11e                             
+1852: 4068     ldr      r0, [r0, #4]                           
+1854: 0af1010a add.w    sl, sl, #1                             
+1858: d847     blx      fp                                     CALL lv_obj_align
+185a: baf1040f cmp.w    sl, #4                                 
+185e: bfd1     bne      #0x17e0                                
+1860: dff80c74 ldr.w    r7, [pc, #0x40c]                       pcoff=0x1d34
+1864: 9821     movs     r1, #0x98                              
+1866: 7f44     add      r7, pc                                 0x359e "ex00712"
+1868: 3846     mov      r0, r7                                 
+186a: a047     blx      r4                                     CALL dlmodule_get_user_data
+186c: 069b     ldr      r3, [sp, #0x18]                        
+186e: 0568     ldr      r5, [r0]                               
+1870: 0020     movs     r0, #0                                 
+1872: 9847     blx      r3                                     
+1874: 0021     movs     r1, #0                                 
+1876: 0590     str      r0, [sp, #0x14]                        
+1878: 049b     ldr      r3, [sp, #0x10]                        
+187a: 2846     mov      r0, r5                                 
+187c: 9847     blx      r3                                     
+187e: 4ff00a09 mov.w    sb, #0xa                               
+1882: 059b     ldr      r3, [sp, #0x14]                        
+1884: 8046     mov      r8, r0                                 
+1886: d878     ldrb     r0, [r3, #3]                           
+1888: fa4b     ldr      r3, [pc, #0x3e8]                       neg=-0xd89
+188a: b0fbf9f0 udiv     r0, r0, sb                             
+188e: 7b44     add      r3, pc                                 0xb09
+1890: 0693     str      r3, [sp, #0x18]                        
+1892: 9847     blx      r3                                     
+1894: 4ff0e00a mov.w    sl, #0xe0                              
+1898: 0146     mov      r1, r0                                 
+189a: 039b     ldr      r3, [sp, #0xc]                         
+189c: 4046     mov      r0, r8                                 
+189e: 9847     blx      r3                                     
+18a0: 0122     movs     r2, #1                                 
+18a2: 7123     movs     r3, #0x71                              
+18a4: 4046     mov      r0, r8                                 
+18a6: cdf800a0 str.w    sl, [sp]                               
+18aa: 2946     mov      r1, r5                                 
+18ac: d847     blx      fp                                     CALL lv_obj_align
+18ae: 9821     movs     r1, #0x98                              
+18b0: 3846     mov      r0, r7                                 
+18b2: a047     blx      r4                                     CALL dlmodule_get_user_data
+18b4: 0021     movs     r1, #0                                 
+18b6: c0f83880 str.w    r8, [r0, #0x38]                        
+18ba: 049b     ldr      r3, [sp, #0x10]                        
+18bc: 2846     mov      r0, r5                                 
+18be: 9847     blx      r3                                     
+18c0: 059b     ldr      r3, [sp, #0x14]                        
+18c2: 8046     mov      r8, r0                                 
+18c4: db78     ldrb     r3, [r3, #3]                           
+18c6: b3fbf9f0 udiv     r0, r3, sb                             
+18ca: 09fb1030 mls      r0, sb, r0, r3                         
+18ce: 069b     ldr      r3, [sp, #0x18]                        
+18d0: c0b2     uxtb     r0, r0                                 
+18d2: 9847     blx      r3                                     
+18d4: 039b     ldr      r3, [sp, #0xc]                         
+18d6: 0146     mov      r1, r0                                 
+18d8: 4046     mov      r0, r8                                 
+18da: 9847     blx      r3                                     
+18dc: 0122     movs     r2, #1                                 
+18de: 8223     movs     r3, #0x82                              
+18e0: 4046     mov      r0, r8                                 
+18e2: cdf800a0 str.w    sl, [sp]                               
+18e6: 2946     mov      r1, r5                                 
+18e8: d847     blx      fp                                     CALL lv_obj_align
+18ea: 9821     movs     r1, #0x98                              
+18ec: 3846     mov      r0, r7                                 
+18ee: a047     blx      r4                                     CALL dlmodule_get_user_data
+18f0: 0021     movs     r1, #0                                 
+18f2: c0f83c80 str.w    r8, [r0, #0x3c]                        
+18f6: 049b     ldr      r3, [sp, #0x10]                        
+18f8: 2846     mov      r0, r5                                 
+18fa: 9847     blx      r3                                     
+18fc: 059b     ldr      r3, [sp, #0x14]                        
+18fe: 8046     mov      r8, r0                                 
+1900: 987a     ldrb     r0, [r3, #0xa]                         
+1902: dd4b     ldr      r3, [pc, #0x374]                       neg=-0xbd3
+1904: 7b44     add      r3, pc                                 0xd35
+1906: 9847     blx      r3                                     
+1908: 039b     ldr      r3, [sp, #0xc]                         
+190a: 0146     mov      r1, r0                                 
+190c: 4046     mov      r0, r8                                 
+190e: 9847     blx      r3                                     
+1910: 40f28313 movw     r3, #0x183                             
+1914: 0122     movs     r2, #1                                 
+1916: 4046     mov      r0, r8                                 
+1918: 0093     str      r3, [sp]                               
+191a: 2946     mov      r1, r5                                 
+191c: c623     movs     r3, #0xc6                              
+191e: d847     blx      fp                                     CALL lv_obj_align
+1920: 9821     movs     r1, #0x98                              
+1922: 3846     mov      r0, r7                                 
+1924: a047     blx      r4                                     CALL dlmodule_get_user_data
+1926: 0021     movs     r1, #0                                 
+1928: c0f83080 str.w    r8, [r0, #0x30]                        
+192c: 049b     ldr      r3, [sp, #0x10]                        
+192e: 2846     mov      r0, r5                                 
+1930: 9847     blx      r3                                     
+1932: 059b     ldr      r3, [sp, #0x14]                        
+1934: 8046     mov      r8, r0                                 
+1936: 987a     ldrb     r0, [r3, #0xa]                         
+1938: d04b     ldr      r3, [pc, #0x340]                       neg=-0xbad
+193a: 7b44     add      r3, pc                                 0xd91
+193c: 9847     blx      r3                                     
+193e: 039b     ldr      r3, [sp, #0xc]                         
+1940: 0146     mov      r1, r0                                 
+1942: 4046     mov      r0, r8                                 
+1944: 9847     blx      r3                                     
+1946: ac23     movs     r3, #0xac                              
+1948: 0122     movs     r2, #1                                 
+194a: 4046     mov      r0, r8                                 
+194c: 0093     str      r3, [sp]                               
+194e: 2946     mov      r1, r5                                 
+1950: 3f23     movs     r3, #0x3f                              
+1952: d847     blx      fp                                     CALL lv_obj_align
+1954: 9821     movs     r1, #0x98                              
+1956: 3846     mov      r0, r7                                 
+1958: a047     blx      r4                                     CALL dlmodule_get_user_data
+195a: c94b     ldr      r3, [pc, #0x324]                       GOT+0xbc=app_get_today_sport
+195c: c0f83480 str.w    r8, [r0, #0x34]                        
+1960: f358     ldr      r3, [r6, r3]                           GOT=app_get_today_sport
+1962: 9847     blx      r3                                     CALL app_get_today_sport
+1964: c74b     ldr      r3, [pc, #0x31c]                       GOT+0x50=lv_cont_create
+1966: d0f80090 ldr.w    sb, [r0]                               
+196a: f358     ldr      r3, [r6, r3]                           GOT=lv_cont_create
+196c: 0021     movs     r1, #0                                 
+196e: 2846     mov      r0, r5                                 
+1970: 0693     str      r3, [sp, #0x18]                        
+1972: 9847     blx      r3                                     CALL lv_cont_create
+1974: ad49     ldr      r1, [pc, #0x2b4]                       lit=0x1869f
+1976: 8046     mov      r8, r0                                 
+1978: 4945     cmp      r1, sb                                 
+197a: 28bf     it       hs                                     
+197c: 4946     movhs    r1, sb                                 
+197e: dff80893 ldr.w    sb, [pc, #0x308]                       neg=-0x371
+1982: f944     add      sb, pc                                 0x1615
+1984: c847     blx      sb                                     
+1986: 40f22713 movw     r3, #0x127                             
+198a: 0122     movs     r2, #1                                 
+198c: 4046     mov      r0, r8                                 
+198e: 0093     str      r3, [sp]                               
+1990: 2946     mov      r1, r5                                 
+1992: 40f21713 movw     r3, #0x117                             
+1996: d847     blx      fp                                     CALL lv_obj_align
+1998: 9821     movs     r1, #0x98                              
+199a: 3846     mov      r0, r7                                 
+199c: a047     blx      r4                                     CALL dlmodule_get_user_data
+199e: bb4b     ldr      r3, [pc, #0x2ec]                       GOT+0xc=app_db_get_rt_data
+19a0: c0f84480 str.w    r8, [r0, #0x44]                        
+19a4: f358     ldr      r3, [r6, r3]                           GOT=app_db_get_rt_data
+19a6: 0320     movs     r0, #3                                 
+19a8: 9847     blx      r3                                     CALL app_db_get_rt_data
+19aa: b94b     ldr      r3, [pc, #0x2e4]                       GOT+0x48=app_db_get_setting_data
+19ac: 8046     mov      r8, r0                                 
+19ae: f358     ldr      r3, [r6, r3]                           GOT=app_db_get_setting_data
+19b0: 48f21500 movw     r0, #0x8015                            
+19b4: 0793     str      r3, [sp, #0x1c]                        
+19b6: 9847     blx      r3                                     CALL app_db_get_setting_data
+19b8: 0021     movs     r1, #0                                 
+19ba: 0890     str      r0, [sp, #0x20]                        
+19bc: 069b     ldr      r3, [sp, #0x18]                        
+19be: 2846     mov      r0, r5                                 
+19c0: 98f80280 ldrb.w   r8, [r8, #2]                           
+19c4: 9847     blx      r3                                     
+19c6: 089b     ldr      r3, [sp, #0x20]                        
+19c8: 8246     mov      sl, r0                                 
+19ca: 9979     ldrb     r1, [r3, #6]                           
+19cc: 4145     cmp      r1, r8                                 
+19ce: 28bf     it       hs                                     
+19d0: 4146     movhs    r1, r8                                 
+19d2: c847     blx      sb                                     
+19d4: 4ff09809 mov.w    sb, #0x98                              
+19d8: 0222     movs     r2, #2                                 
+19da: 3623     movs     r3, #0x36                              
+19dc: 5046     mov      r0, sl                                 
+19de: 2946     mov      r1, r5                                 
+19e0: cdf80090 str.w    sb, [sp]                               
+19e4: d847     blx      fp                                     CALL lv_obj_align
+19e6: 4946     mov      r1, sb                                 
+19e8: 3846     mov      r0, r7                                 
+19ea: a047     blx      r4                                     CALL dlmodule_get_user_data
+19ec: 0021     movs     r1, #0                                 
+19ee: c0f848a0 str.w    sl, [r0, #0x48]                        
+19f2: 049b     ldr      r3, [sp, #0x10]                        
+19f4: 2846     mov      r0, r5                                 
+19f6: 9847     blx      r3                                     
+19f8: 089b     ldr      r3, [sp, #0x20]                        
+19fa: 8246     mov      sl, r0                                 
+19fc: 9879     ldrb     r0, [r3, #6]                           
+19fe: 08eb8808 add.w    r8, r8, r8, lsl #2                     
+1a02: b8fbf0f0 udiv     r0, r8, r0                             
+1a06: a34b     ldr      r3, [pc, #0x28c]                       neg=-0xd95
+1a08: 0528     cmp      r0, #5                                 
+1a0a: a8bf     it       ge                                     
+1a0c: 0520     movge    r0, #5                                 
+1a0e: 7b44     add      r3, pc                                 0xc7d
+1a10: 9847     blx      r3                                     
+1a12: 039b     ldr      r3, [sp, #0xc]                         
+1a14: 0146     mov      r1, r0                                 
+1a16: 5046     mov      r0, sl                                 
+1a18: 9847     blx      r3                                     
+1a1a: 4e23     movs     r3, #0x4e                              
+1a1c: 0122     movs     r2, #1                                 
+1a1e: 0093     str      r3, [sp]                               
+1a20: 2946     mov      r1, r5                                 
+1a22: e823     movs     r3, #0xe8                              
+1a24: 5046     mov      r0, sl                                 
+1a26: d847     blx      fp                                     CALL lv_obj_align
+1a28: 4946     mov      r1, sb                                 
+1a2a: 3846     mov      r0, r7                                 
+1a2c: a047     blx      r4                                     CALL dlmodule_get_user_data
+1a2e: 0021     movs     r1, #0                                 
+1a30: c0f84ca0 str.w    sl, [r0, #0x4c]                        
+1a34: 049b     ldr      r3, [sp, #0x10]                        
+1a36: 2846     mov      r0, r5                                 
+1a38: 9847     blx      r3                                     
+1a3a: 974b     ldr      r3, [pc, #0x25c]                       GOT+0x8c=app_get_battery
+1a3c: 8046     mov      r8, r0                                 
+1a3e: f358     ldr      r3, [r6, r3]                           GOT=app_get_battery
+1a40: 9847     blx      r3                                     CALL app_get_battery
+1a42: 1423     movs     r3, #0x14                              
+1a44: b0fbf3f0 udiv     r0, r0, r3                             
+1a48: 944b     ldr      r3, [pc, #0x250]                       neg=-0xc63
+1a4a: c0b2     uxtb     r0, r0                                 
+1a4c: 7b44     add      r3, pc                                 0xded
+1a4e: 9847     blx      r3                                     
+1a50: 039b     ldr      r3, [sp, #0xc]                         
+1a52: 0146     mov      r1, r0                                 
+1a54: 4046     mov      r0, r8                                 
+1a56: 9847     blx      r3                                     
+1a58: 4423     movs     r3, #0x44                              
+1a5a: 0122     movs     r2, #1                                 
+1a5c: 4046     mov      r0, r8                                 
+1a5e: 0093     str      r3, [sp]                               
+1a60: 2946     mov      r1, r5                                 
+1a62: 8a23     movs     r3, #0x8a                              
+1a64: d847     blx      fp                                     CALL lv_obj_align
+1a66: 4946     mov      r1, sb                                 
+1a68: 3846     mov      r0, r7                                 
+1a6a: a047     blx      r4                                     CALL dlmodule_get_user_data
+1a6c: 079b     ldr      r3, [sp, #0x1c]                        
+1a6e: c0f84080 str.w    r8, [r0, #0x40]                        
+1a72: 48f21600 movw     r0, #0x8016                            
+1a76: 9847     blx      r3                                     
+1a78: 0021     movs     r1, #0                                 
+1a7a: 049b     ldr      r3, [sp, #0x10]                        
+1a7c: 8046     mov      r8, r0                                 
+1a7e: 2846     mov      r0, r5                                 
+1a80: 9847     blx      r3                                     
+1a82: 874b     ldr      r3, [pc, #0x21c]                       GOT+0xcc=app_get_weather
+1a84: 0746     mov      r7, r0                                 
+1a86: f358     ldr      r3, [r6, r3]                           GOT=app_get_weather
+1a88: 9847     blx      r3                                     CALL app_get_weather
+1a8a: 90f91530 ldrsb.w  r3, [r0, #0x15]                        
+1a8e: 002b     cmp      r3, #0                                 
+1a90: 00f3b181 bgt.w    #0x1df6                                
+1a94: 8349     ldr      r1, [pc, #0x20c]                       pcoff=0x1424
+1a96: 7944     add      r1, pc                                 0x2ebe "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_8_noweather.bin"
+1a98: 3846     mov      r0, r7                                 
+1a9a: 039b     ldr      r3, [sp, #0xc]                         
+1a9c: 9847     blx      r3                                     
+1a9e: 40f25913 movw     r3, #0x159                             
+1aa2: dff80492 ldr.w    sb, [pc, #0x204]                       pcoff=0x1af2
+1aa6: 0122     movs     r2, #1                                 
+1aa8: f944     add      sb, pc                                 0x359e "ex00712"
+1aaa: 3846     mov      r0, r7                                 
+1aac: 0093     str      r3, [sp]                               
+1aae: 2946     mov      r1, r5                                 
+1ab0: fb23     movs     r3, #0xfb                              
+1ab2: d847     blx      fp                                     CALL lv_obj_align
+1ab4: 9821     movs     r1, #0x98                              
+1ab6: 4846     mov      r0, sb                                 
+1ab8: a047     blx      r4                                     CALL dlmodule_get_user_data
+1aba: 079b     ldr      r3, [sp, #0x1c]                        
+1abc: 0765     str      r7, [r0, #0x50]                        
+1abe: 48f21600 movw     r0, #0x8016                            
+1ac2: 9847     blx      r3                                     
+1ac4: 0021     movs     r1, #0                                 
+1ac6: 0890     str      r0, [sp, #0x20]                        
+1ac8: 069b     ldr      r3, [sp, #0x18]                        
+1aca: 2846     mov      r0, r5                                 
+1acc: 9847     blx      r3                                     
+1ace: 0021     movs     r1, #0                                 
+1ad0: 049b     ldr      r3, [sp, #0x10]                        
+1ad2: 0746     mov      r7, r0                                 
+1ad4: 2846     mov      r0, r5                                 
+1ad6: 9847     blx      r3                                     
+1ad8: 744b     ldr      r3, [pc, #0x1d0]                       lit=0x922
+1ada: 8046     mov      r8, r0                                 
+1adc: 7b44     add      r3, pc                                 
+1ade: 1946     mov      r1, r3                                 
+1ae0: 0793     str      r3, [sp, #0x1c]                        
+1ae2: 039b     ldr      r3, [sp, #0xc]                         
+1ae4: 9847     blx      r3                                     
+1ae6: 40f25913 movw     r3, #0x159                             
+1aea: 0122     movs     r2, #1                                 
+1aec: 0093     str      r3, [sp]                               
+1aee: 2946     mov      r1, r5                                 
+1af0: 4ff49173 mov.w    r3, #0x122                             
+1af4: 4046     mov      r0, r8                                 
+1af6: d847     blx      fp                                     CALL lv_obj_align
+1af8: 0021     movs     r1, #0                                 
+1afa: 049b     ldr      r3, [sp, #0x10]                        
+1afc: 2846     mov      r0, r5                                 
+1afe: 9847     blx      r3                                     
+1b00: 0799     ldr      r1, [sp, #0x1c]                        
+1b02: 039b     ldr      r3, [sp, #0xc]                         
+1b04: 8246     mov      sl, r0                                 
+1b06: 9847     blx      r3                                     
+1b08: 0023     movs     r3, #0                                 
+1b0a: 1322     movs     r2, #0x13                              
+1b0c: 0093     str      r3, [sp]                               
+1b0e: 4146     mov      r1, r8                                 
+1b10: 0223     movs     r3, #2                                 
+1b12: 5046     mov      r0, sl                                 
+1b14: d847     blx      fp                                     CALL lv_obj_align
+1b16: 9821     movs     r1, #0x98                              
+1b18: 4846     mov      r0, sb                                 
+1b1a: a047     blx      r4                                     CALL dlmodule_get_user_data
+1b1c: 9821     movs     r1, #0x98                              
+1b1e: c0f85880 str.w    r8, [r0, #0x58]                        
+1b22: 4846     mov      r0, sb                                 
+1b24: a047     blx      r4                                     CALL dlmodule_get_user_data
+1b26: 624b     ldr      r3, [pc, #0x188]                       GOT+0x64=app_db_get_device_status
+1b28: c0f85ca0 str.w    sl, [r0, #0x5c]                        
+1b2c: f358     ldr      r3, [r6, r3]                           GOT=app_db_get_device_status
+1b2e: 1120     movs     r0, #0x11                              
+1b30: 9847     blx      r3                                     CALL app_db_get_device_status
+1b32: 604b     ldr      r3, [pc, #0x180]                       GOT+0xc8=lv_obj_set_hidden
+1b34: 8146     mov      sb, r0                                 
+1b36: f658     ldr      r6, [r6, r3]                           GOT=lv_obj_set_hidden
+1b38: 0028     cmp      r0, #0                                 
+1b3a: 40f06381 bne.w    #0x1e04                                
+1b3e: 0146     mov      r1, r0                                 
+1b40: 4046     mov      r0, r8                                 
+1b42: b047     blx      r6                                     CALL lv_obj_set_hidden
+1b44: 4946     mov      r1, sb                                 
+1b46: 5046     mov      r0, sl                                 
+1b48: b047     blx      r6                                     CALL lv_obj_set_hidden
+1b4a: 0121     movs     r1, #1                                 
+1b4c: 3846     mov      r0, r7                                 
+1b4e: b047     blx      r6                                     CALL lv_obj_set_hidden
+1b50: 594e     ldr      r6, [pc, #0x164]                       pcoff=0x1a46
+1b52: 9821     movs     r1, #0x98                              
+1b54: 7e44     add      r6, pc                                 0x359e "ex00712"
+1b56: 3046     mov      r0, r6                                 
+1b58: a047     blx      r4                                     CALL dlmodule_get_user_data
+1b5a: 069b     ldr      r3, [sp, #0x18]                        
+1b5c: 4765     str      r7, [r0, #0x54]                        
+1b5e: 0021     movs     r1, #0                                 
+1b60: 2846     mov      r0, r5                                 
+1b62: 9847     blx      r3                                     
+1b64: 059b     ldr      r3, [sp, #0x14]                        
+1b66: 0746     mov      r7, r0                                 
+1b68: 1988     ldrh     r1, [r3]                               
+1b6a: 544b     ldr      r3, [pc, #0x150]                       neg=-0x55b
+1b6c: 7b44     add      r3, pc                                 0x1615
+1b6e: 9847     blx      r3                                     
+1b70: 40f25913 movw     r3, #0x159                             
+1b74: 0122     movs     r2, #1                                 
+1b76: 0093     str      r3, [sp]                               
+1b78: 2946     mov      r1, r5                                 
+1b7a: 8123     movs     r3, #0x81                              
+1b7c: 3846     mov      r0, r7                                 
+1b7e: d847     blx      fp                                     CALL lv_obj_align
+1b80: 9821     movs     r1, #0x98                              
+1b82: 3046     mov      r0, r6                                 
+1b84: a047     blx      r4                                     CALL dlmodule_get_user_data
+1b86: 9821     movs     r1, #0x98                              
+1b88: c0f88470 str.w    r7, [r0, #0x84]                        
+1b8c: 3046     mov      r0, r6                                 
+1b8e: a047     blx      r4                                     CALL dlmodule_get_user_data
+1b90: 9821     movs     r1, #0x98                              
+1b92: 0568     ldr      r5, [r0]                               
+1b94: 3046     mov      r0, r6                                 
+1b96: a047     blx      r4                                     CALL dlmodule_get_user_data
+1b98: 049b     ldr      r3, [sp, #0x10]                        
+1b9a: 0746     mov      r7, r0                                 
+1b9c: 0021     movs     r1, #0                                 
+1b9e: 2846     mov      r0, r5                                 
+1ba0: 9847     blx      r3                                     
+1ba2: 9821     movs     r1, #0x98                              
+1ba4: 7862     str      r0, [r7, #0x24]                        
+1ba6: 3046     mov      r0, r6                                 
+1ba8: a047     blx      r4                                     CALL dlmodule_get_user_data
+1baa: 049b     ldr      r3, [sp, #0x10]                        
+1bac: 0746     mov      r7, r0                                 
+1bae: 0021     movs     r1, #0                                 
+1bb0: 2846     mov      r0, r5                                 
+1bb2: 9847     blx      r3                                     
+1bb4: 9821     movs     r1, #0x98                              
+1bb6: b862     str      r0, [r7, #0x28]                        
+1bb8: 3046     mov      r0, r6                                 
+1bba: a047     blx      r4                                     CALL dlmodule_get_user_data
+1bbc: 049b     ldr      r3, [sp, #0x10]                        
+1bbe: 0746     mov      r7, r0                                 
+1bc0: 0021     movs     r1, #0                                 
+1bc2: 2846     mov      r0, r5                                 
+1bc4: 9847     blx      r3                                     
+1bc6: 9821     movs     r1, #0x98                              
+1bc8: f862     str      r0, [r7, #0x2c]                        
+1bca: 3046     mov      r0, r6                                 
+1bcc: a047     blx      r4                                     CALL dlmodule_get_user_data
+1bce: 3c49     ldr      r1, [pc, #0xf0]                        pcoff=0x1913
+1bd0: 039b     ldr      r3, [sp, #0xc]                         
+1bd2: 7944     add      r1, pc                                 0x34e9 "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_hour.bin"
+1bd4: 406a     ldr      r0, [r0, #0x24]                        
+1bd6: 9847     blx      r3                                     
+1bd8: 9821     movs     r1, #0x98                              
+1bda: 3046     mov      r0, r6                                 
+1bdc: a047     blx      r4                                     CALL dlmodule_get_user_data
+1bde: 3949     ldr      r1, [pc, #0xe4]                        pcoff=0x1940
+1be0: 039b     ldr      r3, [sp, #0xc]                         
+1be2: 7944     add      r1, pc                                 0x3526 "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_min.bin"
+1be4: 806a     ldr      r0, [r0, #0x28]                        
+1be6: 9847     blx      r3                                     
+1be8: 9821     movs     r1, #0x98                              
+1bea: 3046     mov      r0, r6                                 
+1bec: a047     blx      r4                                     CALL dlmodule_get_user_data
+1bee: 3649     ldr      r1, [pc, #0xd8]                        pcoff=0x196c
+1bf0: 039b     ldr      r3, [sp, #0xc]                         
+1bf2: 7944     add      r1, pc                                 0x3562 "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_sce.bin"
+1bf4: c06a     ldr      r0, [r0, #0x2c]                        
+1bf6: 9847     blx      r3                                     
+1bf8: 049b     ldr      r3, [sp, #0x10]                        
+1bfa: 0021     movs     r1, #0                                 
+1bfc: 2846     mov      r0, r5                                 
+1bfe: 9847     blx      r3                                     
+1c00: 0024     movs     r4, #0                                 
+1c02: 0646     mov      r6, r0                                 
+1c04: 3149     ldr      r1, [pc, #0xc4]                        pcoff=0x18a1
+1c06: 039b     ldr      r3, [sp, #0xc]                         
+1c08: 7944     add      r1, pc                                 0x34ad "/dynamic_app/watchface/ex00712/ezip/ex00712_c7_time_dot.bin"
+1c0a: 9847     blx      r3                                     
+1c0c: 3046     mov      r0, r6                                 
+1c0e: 2246     mov      r2, r4                                 
+1c10: 2946     mov      r1, r5                                 
+1c12: 2346     mov      r3, r4                                 
+1c14: 0094     str      r4, [sp]                               
+1c16: d847     blx      fp                                     CALL lv_obj_align
+1c18: 2d4b     ldr      r3, [pc, #0xb4]                        neg=-0xc35
+1c1a: 7b44     add      r3, pc                                 0xfe9
+1c1c: 9847     blx      r3                                     
+1c1e: 2d4b     ldr      r3, [pc, #0xb4]                        neg=-0xda7
+1c20: 7b44     add      r3, pc                                 0xe7d
+1c22: 9847     blx      r3                                     
+1c24: 2046     mov      r0, r4                                 
+1c26: 0bb0     add      sp, #0x2c                              
+1c28: bde8f08f pop.w    {r4, r5, r6, r7, r8, sb, sl, fp, pc}   

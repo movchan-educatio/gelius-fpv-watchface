@@ -1,0 +1,22 @@
+# Heavy / temporary analysis folders (excluded per user request)
+jadx/
+dafit_src/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Binaries / packages
+*.apk
+*.jar
+
+# Logs
+*.log
+
+# Large binary archives (not part of watchface project)
+sysdiagnose_*.tar.gz
+jadx_with_jre.zip
+
+# OS
+.DS_Store
+Thumbs.db

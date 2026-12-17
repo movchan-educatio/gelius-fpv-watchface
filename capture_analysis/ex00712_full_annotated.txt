@@ -1,0 +1,2855 @@
+0b08: 0928       cmp      r0, #9
+0b0a: 21d8       bhi      #0xb50
+0b0c: dfe800f0   tbb      [pc, r0]
+0b10: 2205       lsls     r2, r4, #0x14
+0b12: 080b       lsrs     r0, r1, #0xc
+0b14: 0e11       asrs     r6, r1, #4
+0b16: 1417       asrs     r4, r2, #0x1c
+0b18: 1a1d       adds     r2, r3, #4
+0b1a: 1048       ldr      r0, [pc, #0x40]   ; lit@0b5c=0x20f4
+0b1c: 7844       add      r0, pc
+0b1e: 7047       bx       lr
+0b20: 0f48       ldr      r0, [pc, #0x3c]   ; lit@0b60=0x1efe; -> 2c14 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_1.bin'
+0b22: 7844       add      r0, pc
+0b24: 7047       bx       lr
+0b26: 0f48       ldr      r0, [pc, #0x3c]   ; lit@0b64=0x1f36; -> 2a24 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_2.bin'
+0b28: 7844       add      r0, pc
+0b2a: 7047       bx       lr
+0b2c: 0e48       ldr      r0, [pc, #0x38]   ; lit@0b68=0x1f6e; -> 2a62 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_3.bin'
+0b2e: 7844       add      r0, pc
+0b30: 7047       bx       lr
+0b32: 0e48       ldr      r0, [pc, #0x38]   ; lit@0b6c=0x1fa6; -> 2aa0 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_4.bin'
+0b34: 7844       add      r0, pc
+0b36: 7047       bx       lr
+0b38: 0d48       ldr      r0, [pc, #0x34]   ; lit@0b70=0x1fde; -> 2ade '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_5.bin'
+0b3a: 7844       add      r0, pc
+0b3c: 7047       bx       lr
+0b3e: 0d48       ldr      r0, [pc, #0x34]   ; lit@0b74=0x2016; -> 2b1c '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_6.bin'
+0b40: 7844       add      r0, pc
+0b42: 7047       bx       lr
+0b44: 0c48       ldr      r0, [pc, #0x30]   ; lit@0b78=0x204e; -> 2b5a '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_7.bin'
+0b46: 7844       add      r0, pc
+0b48: 7047       bx       lr
+0b4a: 0c48       ldr      r0, [pc, #0x30]   ; lit@0b7c=0x2086; -> 2b98 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num15x25_8.bin'
+0b4c: 7844       add      r0, pc
+0b4e: 7047       bx       lr
+0b50: 0020       movs     r0, #0
+0b52: 7047       bx       lr
+0b54: 0a48       ldr      r0, [pc, #0x28]   ; lit@0b80=0x1e8c; imm=0x0
+0b56: 7844       add      r0, pc
+0b58: 7047       bx       lr
+0b5a: 00bf       nop      
+0b5c: f420       movs     r0, #0xf4
+0b5e: 0000       movs     r0, r0
+0b60: fe1e       subs     r6, r7, #3
+0b62: 0000       movs     r0, r0
+0b64: 361f       subs     r6, r6, #4
+0b66: 0000       movs     r0, r0
+0b68: 6e1f       subs     r6, r5, #5
+0b6a: 0000       movs     r0, r0
+0b6c: a61f       subs     r6, r4, #6
+0b6e: 0000       movs     r0, r0
+0b70: de1f       subs     r6, r3, #7
+0b72: 0000       movs     r0, r0
+0b74: 1620       movs     r0, #0x16
+0b76: 0000       movs     r0, r0
+0b78: 4e20       movs     r0, #0x4e
+0b7a: 0000       movs     r0, r0
+0b7c: 8620       movs     r0, #0x86
+0b7e: 0000       movs     r0, r0
+0b80: 8c1e       subs     r4, r1, #2
+0b82: 0000       movs     r0, r0
+0b84: 0928       cmp      r0, #9
+0b86: 21d8       bhi      #0xbcc
+0b88: dfe800f0   tbb      [pc, r0]
+0b8c: 2205       lsls     r2, r4, #0x14
+0b8e: 080b       lsrs     r0, r1, #0xc
+0b90: 0e11       asrs     r6, r1, #4
+0b92: 1417       asrs     r4, r2, #0x1c
+0b94: 1a1d       adds     r2, r3, #4
+0b96: 1048       ldr      r0, [pc, #0x40]   ; lit@0bd8=0x1e0c
+0b98: 7844       add      r0, pc
+0b9a: 7047       bx       lr
+0b9c: 0f48       ldr      r0, [pc, #0x3c]   ; lit@0bdc=0x1c16; -> 29a8 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_1.bin'
+0b9e: 7844       add      r0, pc
+0ba0: 7047       bx       lr
+0ba2: 0f48       ldr      r0, [pc, #0x3c]   ; lit@0be0=0x1c4e; -> 27b8 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_2.bin'
+0ba4: 7844       add      r0, pc
+0ba6: 7047       bx       lr
+0ba8: 0e48       ldr      r0, [pc, #0x38]   ; lit@0be4=0x1c86; -> 27f6 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_3.bin'
+0baa: 7844       add      r0, pc
+0bac: 7047       bx       lr
+0bae: 0e48       ldr      r0, [pc, #0x38]   ; lit@0be8=0x1cbe; -> 2834 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_4.bin'
+0bb0: 7844       add      r0, pc
+0bb2: 7047       bx       lr
+0bb4: 0d48       ldr      r0, [pc, #0x34]   ; lit@0bec=0x1cf6; -> 2872 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_5.bin'
+0bb6: 7844       add      r0, pc
+0bb8: 7047       bx       lr
+0bba: 0d48       ldr      r0, [pc, #0x34]   ; lit@0bf0=0x1d2e; -> 28b0 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_6.bin'
+0bbc: 7844       add      r0, pc
+0bbe: 7047       bx       lr
+0bc0: 0c48       ldr      r0, [pc, #0x30]   ; lit@0bf4=0x1d66; -> 28ee '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_7.bin'
+0bc2: 7844       add      r0, pc
+0bc4: 7047       bx       lr
+0bc6: 0c48       ldr      r0, [pc, #0x30]   ; lit@0bf8=0x1d9e; -> 292c '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_8.bin'
+0bc8: 7844       add      r0, pc
+0bca: 7047       bx       lr
+0bcc: 0020       movs     r0, #0
+0bce: 7047       bx       lr
+0bd0: 0a48       ldr      r0, [pc, #0x28]   ; lit@0bfc=0x1ba4; imm=0x0
+0bd2: 7844       add      r0, pc
+0bd4: 7047       bx       lr
+0bd6: 00bf       nop      
+0bd8: 0c1e       subs     r4, r1, #0
+0bda: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0bdc: 161c       adds     r6, r2, #0
+0bde: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0be0: 4e1c       adds     r6, r1, #1
+0be2: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0be4: 861c       adds     r6, r0, #2
+0be6: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0be8: be1c       adds     r6, r7, #2
+0bea: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0bec: f61c       adds     r6, r6, #3
+0bee: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0bf0: 2e1d       adds     r6, r5, #4
+0bf2: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0bf4: 661d       adds     r6, r4, #5
+0bf6: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0bf8: 9e1d       adds     r6, r3, #6
+0bfa: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0bfc: a41b       subs     r4, r4, r6
+0bfe: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_0.bin'
+0c00: 0928       cmp      r0, #9
+0c02: 21d8       bhi      #0xc48
+0c04: dfe800f0   tbb      [pc, r0]
+0c08: 2205       lsls     r2, r4, #0x14
+0c0a: 080b       lsrs     r0, r1, #0xc
+0c0c: 0e11       asrs     r6, r1, #4
+0c0e: 1417       asrs     r4, r2, #0x1c
+0c10: 1a1d       adds     r2, r3, #4
+0c12: 1048       ldr      r0, [pc, #0x40]   ; lit@0c54=0x2268
+0c14: 7844       add      r0, pc
+0c16: 7047       bx       lr
+0c18: 0f48       ldr      r0, [pc, #0x3c]   ; lit@0c58=0x2072; -> 2e80 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_1.bin'
+0c1a: 7844       add      r0, pc
+0c1c: 7047       bx       lr
+0c1e: 0f48       ldr      r0, [pc, #0x3c]   ; lit@0c5c=0x20aa; -> 2c90 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_2.bin'
+0c20: 7844       add      r0, pc
+0c22: 7047       bx       lr
+0c24: 0e48       ldr      r0, [pc, #0x38]   ; lit@0c60=0x20e2; -> 2cce '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_3.bin'
+0c26: 7844       add      r0, pc
+0c28: 7047       bx       lr
+0c2a: 0e48       ldr      r0, [pc, #0x38]   ; lit@0c64=0x211a; -> 2d0c '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_4.bin'
+0c2c: 7844       add      r0, pc
+0c2e: 7047       bx       lr
+0c30: 0d48       ldr      r0, [pc, #0x34]   ; lit@0c68=0x2152; -> 2d4a '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_5.bin'
+0c32: 7844       add      r0, pc
+0c34: 7047       bx       lr
+0c36: 0d48       ldr      r0, [pc, #0x34]   ; lit@0c6c=0x218a; -> 2d88 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_6.bin'
+0c38: 7844       add      r0, pc
+0c3a: 7047       bx       lr
+0c3c: 0c48       ldr      r0, [pc, #0x30]   ; lit@0c70=0x21c2; -> 2dc6 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_7.bin'
+0c3e: 7844       add      r0, pc
+0c40: 7047       bx       lr
+0c42: 0c48       ldr      r0, [pc, #0x30]   ; lit@0c74=0x21fa; -> 2e04 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_8.bin'
+0c44: 7844       add      r0, pc
+0c46: 7047       bx       lr
+0c48: 0020       movs     r0, #0
+0c4a: 7047       bx       lr
+0c4c: 0a48       ldr      r0, [pc, #0x28]   ; lit@0c78=0x2000; imm=0x0
+0c4e: 7844       add      r0, pc
+0c50: 7047       bx       lr
+0c52: 00bf       nop      
+0c54: 6822       movs     r2, #0x68
+0c56: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num19x33_0.bin'
+0c58: 7220       movs     r0, #0x72
+0c5a: 0000       movs     r0, r0
+0c5c: aa20       movs     r0, #0xaa
+0c5e: 0000       movs     r0, r0
+0c60: e220       movs     r0, #0xe2
+0c62: 0000       movs     r0, r0
+0c64: 1a21       movs     r1, #0x1a
+0c66: 0000       movs     r0, r0
+0c68: 5221       movs     r1, #0x52
+0c6a: 0000       movs     r0, r0
+0c6c: 8a21       movs     r1, #0x8a
+0c6e: 0000       movs     r0, r0
+0c70: c221       movs     r1, #0xc2
+0c72: 0000       movs     r0, r0
+0c74: fa21       movs     r1, #0xfa
+0c76: 0000       movs     r0, r0
+0c78: 0020       movs     r0, #0
+0c7a: 0000       movs     r0, r0
+0c7c: 0138       subs     r0, #1
+0c7e: 0428       cmp      r0, #4
+0c80: 13d8       bhi      #0xcaa
+0c82: dfe800f0   tbb      [pc, r0]
+0c86: 0306       lsls     r3, r0, #0x18
+0c88: 090c       lsrs     r1, r1, #0x10
+0c8a: 0f00       movs     r7, r1
+0c8c: 0848       ldr      r0, [pc, #0x20]   ; lit@0cb0=0x1ab0
+0c8e: 7844       add      r0, pc
+0c90: 7047       bx       lr
+0c92: 0848       ldr      r0, [pc, #0x20]   ; lit@0cb4=0x1a02; -> 2742 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_1.bin'
+0c94: 7844       add      r0, pc
+0c96: 7047       bx       lr
+0c98: 0748       ldr      r0, [pc, #0x1c]   ; lit@0cb8=0x1a34; -> 269a '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_2.bin'
+0c9a: 7844       add      r0, pc
+0c9c: 7047       bx       lr
+0c9e: 0748       ldr      r0, [pc, #0x1c]   ; lit@0cbc=0x1a66; -> 26d2 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_3.bin'
+0ca0: 7844       add      r0, pc
+0ca2: 7047       bx       lr
+0ca4: 0648       ldr      r0, [pc, #0x18]   ; lit@0cc0=0x1980; -> 270a '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_4.bin'
+0ca6: 7844       add      r0, pc
+0ca8: 7047       bx       lr
+0caa: 0648       ldr      r0, [pc, #0x18]   ; lit@0cc4=0x19b2; -> 262a '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_hr_5.bin'
+0cac: 7844       add      r0, pc
+0cae: 7047       bx       lr
+0cb0: b01a       subs     r0, r6, r2
+0cb2: 0000       movs     r0, r0
+0cb4: 021a       subs     r2, r0, r0
+0cb6: 0000       movs     r0, r0
+0cb8: 341a       subs     r4, r6, r0
+0cba: 0000       movs     r0, r0
+0cbc: 661a       subs     r6, r4, r1
+0cbe: 0000       movs     r0, r0
+0cc0: 8019       adds     r0, r0, r6
+0cc2: 0000       movs     r0, r0
+0cc4: b219       adds     r2, r6, r6
+0cc6: 0000       movs     r0, r0
+0cc8: 0728       cmp      r0, #7
+0cca: 1ad8       bhi      #0xd02
+0ccc: dfe800f0   tbb      [pc, r0]
+0cd0: 1c04       lsls     r4, r3, #0x10
+0cd2: 070a       lsrs     r7, r0, #8
+0cd4: 0d10       asrs     r5, r1, #0x20
+0cd6: 1316       asrs     r3, r2, #0x18
+0cd8: 0d48       ldr      r0, [pc, #0x34]   ; lit@0d10=0x2414
+0cda: 7844       add      r0, pc
+0cdc: 7047       bx       lr
+0cde: 0d48       ldr      r0, [pc, #0x34]   ; lit@0d14=0x226b; -> 30f2 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_1_fog.bin'
+0ce0: 7844       add      r0, pc
+0ce2: 7047       bx       lr
+0ce4: 0c48       ldr      r0, [pc, #0x30]   ; lit@0d18=0x22ae; -> 2f4f '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_2_overcast.bin'
+0ce6: 7844       add      r0, pc
+0ce8: 7047       bx       lr
+0cea: 0c48       ldr      r0, [pc, #0x30]   ; lit@0d1c=0x22ed; -> 2f98 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_3_rain.bin'
+0cec: 7844       add      r0, pc
+0cee: 7047       bx       lr
+0cf0: 0b48       ldr      r0, [pc, #0x2c]   ; lit@0d20=0x232c; -> 2fdd '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_4_snow.bin'
+0cf2: 7844       add      r0, pc
+0cf4: 7047       bx       lr
+0cf6: 0b48       ldr      r0, [pc, #0x2c]   ; lit@0d24=0x236c; -> 3022 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_5_sunny.bin'
+0cf8: 7844       add      r0, pc
+0cfa: 7047       bx       lr
+0cfc: 0a48       ldr      r0, [pc, #0x28]   ; lit@0d28=0x23ab; -> 3068 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_6_dust.bin'
+0cfe: 7844       add      r0, pc
+0d00: 7047       bx       lr
+0d02: 0a48       ldr      r0, [pc, #0x28]   ; lit@0d2c=0x21b6; -> 30ad '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_7_haze.bin'
+0d04: 7844       add      r0, pc
+0d06: 7047       bx       lr
+0d08: 0948       ldr      r0, [pc, #0x24]   ; lit@0d30=0x21fa; -> 2ebe '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_8_noweather.bin'
+0d0a: 7844       add      r0, pc
+0d0c: 7047       bx       lr
+0d0e: 00bf       nop      
+0d10: 1424       movs     r4, #0x14
+0d12: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d14: 6b22       movs     r2, #0x6b
+0d16: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d18: ae22       movs     r2, #0xae
+0d1a: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d1c: ed22       movs     r2, #0xed
+0d1e: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d20: 2c23       movs     r3, #0x2c
+0d22: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d24: 6c23       movs     r3, #0x6c
+0d26: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d28: ab23       movs     r3, #0xab
+0d2a: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d2c: b621       movs     r1, #0xb6
+0d2e: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d30: fa21       movs     r1, #0xfa
+0d32: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_ic_weather_0_cloudy.bin'
+0d34: 0628       cmp      r0, #6
+0d36: 17d8       bhi      #0xd68
+0d38: dfe800f0   tbb      [pc, r0]
+0d3c: 1804       lsls     r0, r3, #0x10
+0d3e: 070a       lsrs     r7, r0, #8
+0d40: 0d10       asrs     r5, r1, #0x20
+0d42: 1300       movs     r3, r2
+0d44: 0b48       ldr      r0, [pc, #0x2c]   ; lit@0d74=0x26f2; imm=0xab0000
+0d46: 7844       add      r0, pc
+0d48: 7047       bx       lr
+0d4a: 0b48       ldr      r0, [pc, #0x2c]   ; lit@0d78=0x25c5; -> 343c '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_02.bin'
+0d4c: 7844       add      r0, pc
+0d4e: 7047       bx       lr
+0d50: 0a48       ldr      r0, [pc, #0x28]   ; lit@0d7c=0x25fa; -> 3315 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_03.bin'
+0d52: 7844       add      r0, pc
+0d54: 7047       bx       lr
+0d56: 0a48       ldr      r0, [pc, #0x28]   ; lit@0d80=0x262f; -> 3350 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_04.bin'
+0d58: 7844       add      r0, pc
+0d5a: 7047       bx       lr
+0d5c: 0948       ldr      r0, [pc, #0x24]   ; lit@0d84=0x2664; -> 338b '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_05.bin'
+0d5e: 7844       add      r0, pc
+0d60: 7047       bx       lr
+0d62: 0948       ldr      r0, [pc, #0x24]   ; lit@0d88=0x2699; -> 33c6 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_06.bin'
+0d64: 7844       add      r0, pc
+0d66: 7047       bx       lr
+0d68: 0020       movs     r0, #0
+0d6a: 7047       bx       lr
+0d6c: 0748       ldr      r0, [pc, #0x1c]   ; lit@0d8c=0x2568; imm=0x0
+0d6e: 7844       add      r0, pc
+0d70: 7047       bx       lr
+0d72: 00bf       nop      
+0d74: f226       movs     r6, #0xf2
+0d76: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin'
+0d78: c525       movs     r5, #0xc5
+0d7a: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin'
+0d7c: fa25       movs     r5, #0xfa
+0d7e: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin'
+0d80: 2f26       movs     r6, #0x2f
+0d82: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin'
+0d84: 6426       movs     r6, #0x64
+0d86: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin'
+0d88: 9926       movs     r6, #0x99
+0d8a: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin'
+0d8c: 6825       movs     r5, #0x68
+0d8e: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_01.bin'
+0d90: 0628       cmp      r0, #6
+0d92: 17d8       bhi      #0xdc4
+0d94: dfe800f0   tbb      [pc, r0]
+0d98: 1804       lsls     r0, r3, #0x10
+0d9a: 070a       lsrs     r7, r0, #8
+0d9c: 0d10       asrs     r5, r1, #0x20
+0d9e: 1300       movs     r3, r2
+0da0: 0b48       ldr      r0, [pc, #0x2c]   ; lit@0dd0=0x24f8; imm=0xed0000
+0da2: 7844       add      r0, pc
+0da4: 7047       bx       lr
+0da6: 0b48       ldr      r0, [pc, #0x2c]   ; lit@0dd4=0x23c6; -> 329e '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_2.bin'
+0da8: 7844       add      r0, pc
+0daa: 7047       bx       lr
+0dac: 0a48       ldr      r0, [pc, #0x28]   ; lit@0dd8=0x23fc; -> 3172 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_3.bin'
+0dae: 7844       add      r0, pc
+0db0: 7047       bx       lr
+0db2: 0a48       ldr      r0, [pc, #0x28]   ; lit@0ddc=0x2432; -> 31ae '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_4.bin'
+0db4: 7844       add      r0, pc
+0db6: 7047       bx       lr
+0db8: 0948       ldr      r0, [pc, #0x24]   ; lit@0de0=0x2468; -> 31ea '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_5.bin'
+0dba: 7844       add      r0, pc
+0dbc: 7047       bx       lr
+0dbe: 0948       ldr      r0, [pc, #0x24]   ; lit@0de4=0x249e; -> 3226 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_6.bin'
+0dc0: 7844       add      r0, pc
+0dc2: 7047       bx       lr
+0dc4: 0020       movs     r0, #0
+0dc6: 7047       bx       lr
+0dc8: 0748       ldr      r0, [pc, #0x1c]   ; lit@0de8=0x2368; imm=0x0
+0dca: 7844       add      r0, pc
+0dcc: 7047       bx       lr
+0dce: 00bf       nop      
+0dd0: f824       movs     r4, #0xf8
+0dd2: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0dd4: c623       movs     r3, #0xc6
+0dd6: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0dd8: fc23       movs     r3, #0xfc
+0dda: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0ddc: 3224       movs     r4, #0x32
+0dde: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0de0: 6824       movs     r4, #0x68
+0de2: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0de4: 9e24       movs     r4, #0x9e
+0de6: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0de8: 6823       movs     r3, #0x68
+0dea: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0dec: 0528       cmp      r0, #5
+0dee: 13d8       bhi      #0xe18
+0df0: dfe800f0   tbb      [pc, r0]
+0df4: 1403       lsls     r4, r2, #0xc
+0df6: 0609       lsrs     r6, r0, #4
+0df8: 0c0f       lsrs     r4, r1, #0x1c
+0dfa: 0a48       ldr      r0, [pc, #0x28]   ; lit@0e24=0x17ed; -> 3136 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_week_a_1.bin'
+0dfc: 7844       add      r0, pc
+0dfe: 7047       bx       lr
+0e00: 0948       ldr      r0, [pc, #0x24]   ; lit@0e28=0x16f3; -> 25ed '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_1.bin'
+0e02: 7844       add      r0, pc
+0e04: 7047       bx       lr
+0e06: 0948       ldr      r0, [pc, #0x24]   ; lit@0e2c=0x172a; -> 24f9 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_2.bin'
+0e08: 7844       add      r0, pc
+0e0a: 7047       bx       lr
+0e0c: 0848       ldr      r0, [pc, #0x20]   ; lit@0e30=0x1761; -> 2536 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_3.bin'
+0e0e: 7844       add      r0, pc
+0e10: 7047       bx       lr
+0e12: 0848       ldr      r0, [pc, #0x20]   ; lit@0e34=0x1798; -> 2573 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_4.bin'
+0e14: 7844       add      r0, pc
+0e16: 7047       bx       lr
+0e18: 0020       movs     r0, #0
+0e1a: 7047       bx       lr
+0e1c: 0648       ldr      r0, [pc, #0x18]   ; lit@0e38=0x169a; imm=0x0
+0e1e: 7844       add      r0, pc
+0e20: 7047       bx       lr
+0e22: 00bf       nop      
+0e24: ed17       asrs     r5, r5, #0x1f
+0e26: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_0.bin'
+0e28: f316       asrs     r3, r6, #0x1b
+0e2a: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_0.bin'
+0e2c: 2a17       asrs     r2, r5, #0x1c
+0e2e: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_0.bin'
+0e30: 6117       asrs     r1, r4, #0x1d
+0e32: 0000       movs     r0, r0   ; -> '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_battery_0.bin'
+0e34: 9817       asrs     r0, r3, #0x1e
+0e36: 0000       movs     r0, r0
+0e38: 9a16       asrs     r2, r3, #0x1a
+0e3a: 0000       movs     r0, r0
+0e3c: 33b4       push     {r0, r1, r4, r5}
+0e3e: 064c       ldr      r4, [pc, #0x18]   ; lit@0e58=0x27e6
+0e40: 064d       ldr      r5, [pc, #0x18]   ; lit@0e5c=0x38
+0e42: 7c44       add      r4, pc
+0e44: 6459       ldr      r4, [r4, r5]
+0e46: cbb2       uxtb     r3, r1
+0e48: 48f2ac02   movw     r2, #0x80ac
+0e4c: 0021       movs     r1, #0
+0e4e: a446       mov      ip, r4
+0e50: 0194       str      r4, [sp, #4]
+0e52: 02b0       add      sp, #8
+0e54: 30bc       pop      {r4, r5}
+0e56: 6047       bx       ip
+0e58: e627       movs     r7, #0xe6
+0e5a: 0000       movs     r0, r0
+0e5c: 3800       movs     r0, r7
+0e5e: 0000       movs     r0, r0
+0e60: 044b       ldr      r3, [pc, #0x10]   ; lit@0e74=0x27c4
+0e62: 054a       ldr      r2, [pc, #0x14]   ; lit@0e78=0x4c; imm=0x80ac
+0e64: 7b44       add      r3, pc
+0e66: 0068       ldr      r0, [r0]   ; imm=0xe6
+0e68: 9b58       ldr      r3, [r3, r2]
+0e6a: 82b0       sub      sp, #8
+0e6c: 0193       str      r3, [sp, #4]
+0e6e: 02b0       add      sp, #8
+0e70: 1847       bx       r3
+0e72: 00bf       nop      
+0e74: c427       movs     r7, #0xc4
+0e76: 0000       movs     r0, r0
+0e78: 4c00       lsls     r4, r1, #1
+0e7a: 0000       movs     r0, r0
+0e7c: 2de9f347   push.w   {r0, r1, r4, r5, r6, r7, r8, sb, sl, lr}
+0e80: 524f       ldr      r7, [pc, #0x148]   ; lit@0fcc=0x27a0; imm=0xc4
+0e82: 534c       ldr      r4, [pc, #0x14c]   ; lit@0fd0=0x2714; imm=0x0
+0e84: 534b       ldr      r3, [pc, #0x14c]   ; lit@0fd4=0xa4; GOT[0x4c]=lv_obj_del
+0e86: 7c44       add      r4, pc
+0e88: 7f44       add      r7, pc
+0e8a: fd58       ldr      r5, [r7, r3]   ; imm=0x38
+0e8c: 9821       movs     r1, #0x98
+0e8e: 2046       mov      r0, r4
+0e90: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0e92: 9821       movs     r1, #0x98
+0e94: d0f82480   ldr.w    r8, [r0, #0x24]
+0e98: 2046       mov      r0, r4
+0e9a: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0e9c: 9821       movs     r1, #0x98
+0e9e: d0f80090   ldr.w    sb, [r0]
+0ea2: 2046       mov      r0, r4
+0ea4: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0ea6: 4c4b       ldr      r3, [pc, #0x130]   ; lit@0fd8=0x98
+0ea8: 406a       ldr      r0, [r0, #0x24]
+0eaa: fe58       ldr      r6, [r7, r3]
+0eac: b047       blx      r6   ; CALL ('gotentry', 152, 'lv_obj_get_height')
+0eae: 0023       movs     r3, #0
+0eb0: 4010       asrs     r0, r0, #1
+0eb2: c0f11500   rsb.w    r0, r0, #0x15
+0eb6: dff824c1   ldr.w    ip, [pc, #0x124]   ; lit@0fdc=0x1c
+0eba: 00b2       sxth     r0, r0
+0ebc: 0090       str      r0, [sp]
+0ebe: 1a46       mov      r2, r3
+0ec0: 4946       mov      r1, sb
+0ec2: 4046       mov      r0, r8
+0ec4: 57f80c80   ldr.w    r8, [r7, ip]
+0ec8: c047       blx      r8   ; CALL ('gotentry', 28, 'lv_obj_align')
+0eca: 9821       movs     r1, #0x98
+0ecc: 2046       mov      r0, r4
+0ece: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0ed0: 9821       movs     r1, #0x98
+0ed2: d0f82890   ldr.w    sb, [r0, #0x28]
+0ed6: 2046       mov      r0, r4
+0ed8: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0eda: 9821       movs     r1, #0x98
+0edc: d0f800a0   ldr.w    sl, [r0]
+0ee0: 2046       mov      r0, r4
+0ee2: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0ee4: 806a       ldr      r0, [r0, #0x28]
+0ee6: b047       blx      r6   ; CALL ('gotentry', 152, 'lv_obj_get_height')
+0ee8: 0023       movs     r3, #0
+0eea: 4010       asrs     r0, r0, #1
+0eec: c0f11500   rsb.w    r0, r0, #0x15
+0ef0: 00b2       sxth     r0, r0
+0ef2: 1a46       mov      r2, r3
+0ef4: 0090       str      r0, [sp]
+0ef6: 5146       mov      r1, sl
+0ef8: 4846       mov      r0, sb
+0efa: c047       blx      r8   ; CALL ('gotentry', 28, 'lv_obj_align')
+0efc: 9821       movs     r1, #0x98
+0efe: 2046       mov      r0, r4
+0f00: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f02: 9821       movs     r1, #0x98
+0f04: d0f82c90   ldr.w    sb, [r0, #0x2c]
+0f08: 2046       mov      r0, r4
+0f0a: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f0c: 9821       movs     r1, #0x98
+0f0e: d0f800a0   ldr.w    sl, [r0]
+0f12: 2046       mov      r0, r4
+0f14: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f16: c06a       ldr      r0, [r0, #0x2c]
+0f18: b047       blx      r6   ; CALL ('gotentry', 152, 'lv_obj_get_height')
+0f1a: 0023       movs     r3, #0
+0f1c: 4010       asrs     r0, r0, #1
+0f1e: c0f13400   rsb.w    r0, r0, #0x34
+0f22: 00b2       sxth     r0, r0
+0f24: 1a46       mov      r2, r3
+0f26: 0090       str      r0, [sp]
+0f28: 5146       mov      r1, sl
+0f2a: 4846       mov      r0, sb
+0f2c: c047       blx      r8   ; CALL ('gotentry', 28, 'lv_obj_align')
+0f2e: 9821       movs     r1, #0x98
+0f30: 2046       mov      r0, r4
+0f32: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f34: 9821       movs     r1, #0x98
+0f36: d0f82490   ldr.w    sb, [r0, #0x24]
+0f3a: 2046       mov      r0, r4
+0f3c: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f3e: 284b       ldr      r3, [pc, #0xa0]   ; lit@0fe0=0x78
+0f40: 406a       ldr      r0, [r0, #0x24]
+0f42: 57f80380   ldr.w    r8, [r7, r3]   ; GOT[0x1c]=lv_obj_align
+0f46: c047       blx      r8   ; CALL ('gotentry', 120, 'lv_obj_get_width')
+0f48: 9821       movs     r1, #0x98
+0f4a: 8246       mov      sl, r0
+0f4c: 2046       mov      r0, r4
+0f4e: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f50: 406a       ldr      r0, [r0, #0x24]
+0f52: b047       blx      r6   ; CALL ('gotentry', 152, 'lv_obj_get_height')
+0f54: 234b       ldr      r3, [pc, #0x8c]   ; lit@0fe4=0x6c
+0f56: a0f11502   sub.w    r2, r0, #0x15
+0f5a: ff58       ldr      r7, [r7, r3]
+0f5c: 12b2       sxth     r2, r2
+0f5e: 4af34f01   sbfx     r1, sl, #1, #0x10
+0f62: 4846       mov      r0, sb
+0f64: b847       blx      r7   ; CALL ('gotentry', 108, 'lv_img_set_pivot')
+0f66: 9821       movs     r1, #0x98
+0f68: 2046       mov      r0, r4
+0f6a: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f6c: 9821       movs     r1, #0x98
+0f6e: d0f82890   ldr.w    sb, [r0, #0x28]
+0f72: 2046       mov      r0, r4
+0f74: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f76: 806a       ldr      r0, [r0, #0x28]
+0f78: c047       blx      r8   ; CALL ('gotentry', 120, 'lv_obj_get_width')
+0f7a: 9821       movs     r1, #0x98
+0f7c: 8246       mov      sl, r0
+0f7e: 2046       mov      r0, r4
+0f80: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f82: 806a       ldr      r0, [r0, #0x28]
+0f84: b047       blx      r6   ; CALL ('gotentry', 152, 'lv_obj_get_height')
+0f86: a0f11502   sub.w    r2, r0, #0x15
+0f8a: 12b2       sxth     r2, r2
+0f8c: 4af34f01   sbfx     r1, sl, #1, #0x10
+0f90: 4846       mov      r0, sb
+0f92: b847       blx      r7   ; CALL ('gotentry', 108, 'lv_img_set_pivot')
+0f94: 9821       movs     r1, #0x98
+0f96: 2046       mov      r0, r4
+0f98: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0f9a: 9821       movs     r1, #0x98
+0f9c: d0f82c90   ldr.w    sb, [r0, #0x2c]
+0fa0: 2046       mov      r0, r4
+0fa2: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0fa4: c06a       ldr      r0, [r0, #0x2c]
+0fa6: c047       blx      r8   ; CALL ('gotentry', 120, 'lv_obj_get_width')
+0fa8: 9821       movs     r1, #0x98
+0faa: 8046       mov      r8, r0
+0fac: 2046       mov      r0, r4
+0fae: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+0fb0: c06a       ldr      r0, [r0, #0x2c]
+0fb2: b047       blx      r6   ; CALL ('gotentry', 152, 'lv_obj_get_height')
+0fb4: 3b46       mov      r3, r7
+0fb6: a0f13402   sub.w    r2, r0, #0x34
+0fba: 4846       mov      r0, sb
+0fbc: 12b2       sxth     r2, r2
+0fbe: 48f34f01   sbfx     r1, r8, #1, #0x10
+0fc2: 02b0       add      sp, #8
+0fc4: bde8f047   pop.w    {r4, r5, r6, r7, r8, sb, sl, lr}
+0fc8: 1847       bx       r3
+0fca: 00bf       nop      
+0fcc: a027       movs     r7, #0xa0
+0fce: 0000       movs     r0, r0
+0fd0: 1427       movs     r7, #0x14
+0fd2: 0000       movs     r0, r0
+0fd4: a400       lsls     r4, r4, #2
+0fd6: 0000       movs     r0, r0
+0fd8: 9800       lsls     r0, r3, #2
+0fda: 0000       movs     r0, r0
+0fdc: 1c00       movs     r4, r3
+0fde: 0000       movs     r0, r0
+0fe0: 7800       lsls     r0, r7, #1
+0fe2: 0000       movs     r0, r0
+0fe4: 6c00       lsls     r4, r5, #1
+0fe6: 0000       movs     r0, r0
+0fe8: 2de9f047   push.w   {r4, r5, r6, r7, r8, sb, sl, lr}
+0fec: dff89c80   ldr.w    r8, [pc, #0x9c]   ; lit@108c=0x2636
+0ff0: 274b       ldr      r3, [pc, #0x9c]   ; lit@1090=0x14
+0ff2: f844       add      r8, pc
+0ff4: 58f80330   ldr.w    r3, [r8, r3]   ; imm=0x14
+0ff8: 0120       movs     r0, #1
+0ffa: 9847       blx      r3   ; CALL ('gotentry', 20, 'service_get_current_time')
+0ffc: 4ff46164   mov.w    r4, #0xe10
+1000: 0779       ldrb     r7, [r0, #4]
+1002: 4379       ldrb     r3, [r0, #5]
+1004: 07eb8707   add.w    r7, r7, r7, lsl #2
+1008: 03eb8302   add.w    r2, r3, r3, lsl #2
+100c: c7eb0717   rsb      r7, r7, r7, lsl #4
+1010: 02eb8707   add.w    r7, r2, r7, lsl #2
+1014: 8279       ldrb     r2, [r0, #6]
+1016: c3eb0313   rsb      r3, r3, r3, lsl #4
+101a: 02eb8305   add.w    r5, r2, r3, lsl #2
+101e: 0389       ldrh     r3, [r0, #8]
+1020: dff87090   ldr.w    sb, [pc, #0x70]   ; lit@1094=0x256a
+1024: 5c43       muls     r4, r3, r4
+1026: 4ef66023   movw     r3, #0xea60
+102a: b4fbf3f4   udiv     r4, r4, r3
+102e: 1a4b       ldr      r3, [pc, #0x68]   ; lit@1098=0xa4; imm=0xea60
+1030: f944       add      sb, pc
+1032: c2eb0212   rsb      r2, r2, r2, lsl #4
+1036: 58f803a0   ldr.w    sl, [r8, r3]
+103a: 0646       mov      r6, r0
+103c: 9821       movs     r1, #0x98
+103e: 4846       mov      r0, sb
+1040: 04eb8204   add.w    r4, r4, r2, lsl #2
+1044: d047       blx      sl   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1046: 154b       ldr      r3, [pc, #0x54]   ; lit@109c=0x30
+1048: a4b2       uxth     r4, r4
+104a: 21b2       sxth     r1, r4
+104c: c06a       ldr      r0, [r0, #0x2c]
+104e: 58f80340   ldr.w    r4, [r8, r3]
+1052: a047       blx      r4   ; CALL ('gotentry', 48, 'lv_img_set_angle')
+1054: 9821       movs     r1, #0x98
+1056: 4846       mov      r0, sb
+1058: d047       blx      sl   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+105a: adb2       uxth     r5, r5
+105c: 29b2       sxth     r1, r5
+105e: 806a       ldr      r0, [r0, #0x28]
+1060: a047       blx      r4   ; CALL ('gotentry', 48, 'lv_img_set_angle')
+1062: 9821       movs     r1, #0x98
+1064: 4846       mov      r0, sb
+1066: d047       blx      sl   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1068: bfb2       uxth     r7, r7
+106a: 39b2       sxth     r1, r7
+106c: 406a       ldr      r0, [r0, #0x24]
+106e: a047       blx      r4   ; CALL ('gotentry', 48, 'lv_img_set_angle')
+1070: 9821       movs     r1, #0x98
+1072: 4846       mov      r0, sb
+1074: d047       blx      sl   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1076: 3368       ldr      r3, [r6]
+1078: c0f88c30   str.w    r3, [r0, #0x8c]
+107c: 7368       ldr      r3, [r6, #4]
+107e: c0f89030   str.w    r3, [r0, #0x90]
+1082: b368       ldr      r3, [r6, #8]
+1084: c0f89430   str.w    r3, [r0, #0x94]
+1088: bde8f087   pop.w    {r4, r5, r6, r7, r8, sb, sl, pc}
+108c: 3626       movs     r6, #0x36
+108e: 0000       movs     r0, r0
+1090: 1400       movs     r4, r2
+1092: 0000       movs     r0, r0
+1094: 6a25       movs     r5, #0x6a
+1096: 0000       movs     r0, r0
+1098: a400       lsls     r4, r4, #2
+109a: 0000       movs     r0, r0
+109c: 3000       movs     r0, r6
+109e: 0000       movs     r0, r0
+10a0: f8b5       push     {r3, r4, r5, r6, r7, lr}
+10a2: 304d       ldr      r5, [pc, #0xc0]   ; lit@1164=0x2580
+10a4: 304e       ldr      r6, [pc, #0xc0]   ; lit@1168=0x24f0
+10a6: 314b       ldr      r3, [pc, #0xc4]   ; lit@116c=0xa4
+10a8: 7d44       add      r5, pc
+10aa: 7e44       add      r6, pc
+10ac: ec58       ldr      r4, [r5, r3]
+10ae: 9821       movs     r1, #0x98
+10b0: 3046       mov      r0, r6
+10b2: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+10b4: c36e       ldr      r3, [r0, #0x6c]
+10b6: 6bb9       cbnz     r3, #0x10d4
+10b8: 9821       movs     r1, #0x98
+10ba: 3046       mov      r0, r6
+10bc: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+10be: 9821       movs     r1, #0x98
+10c0: 476a       ldr      r7, [r0, #0x24]
+10c2: 3046       mov      r0, r6
+10c4: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+10c6: 2a4b       ldr      r3, [pc, #0xa8]   ; lit@1170=0xb4
+10c8: 0646       mov      r6, r0   ; -> 'ex00712'
+10ca: 0221       movs     r1, #2
+10cc: 3846       mov      r0, r7
+10ce: eb58       ldr      r3, [r5, r3]   ; imm=0xb4
+10d0: 9847       blx      r3   ; CALL ('gotentry', 180, 'app_cache_copy_alloc')
+10d2: f066       str      r0, [r6, #0x6c]
+10d4: 274e       ldr      r6, [pc, #0x9c]   ; lit@1174=0x24c2
+10d6: 9821       movs     r1, #0x98
+10d8: 7e44       add      r6, pc
+10da: 3046       mov      r0, r6
+10dc: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+10de: 836e       ldr      r3, [r0, #0x68]
+10e0: 6bb9       cbnz     r3, #0x10fe
+10e2: 9821       movs     r1, #0x98
+10e4: 3046       mov      r0, r6
+10e6: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+10e8: 9821       movs     r1, #0x98
+10ea: 876a       ldr      r7, [r0, #0x28]
+10ec: 3046       mov      r0, r6
+10ee: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+10f0: 1f4b       ldr      r3, [pc, #0x7c]   ; lit@1170=0xb4
+10f2: 0646       mov      r6, r0   ; -> 'ex00712'
+10f4: 0221       movs     r1, #2
+10f6: 3846       mov      r0, r7
+10f8: eb58       ldr      r3, [r5, r3]   ; imm=0xb4
+10fa: 9847       blx      r3   ; CALL ('gotentry', 180, 'app_cache_copy_alloc')
+10fc: b066       str      r0, [r6, #0x68]
+10fe: 1e4e       ldr      r6, [pc, #0x78]   ; lit@1178=0x2498
+1100: 9821       movs     r1, #0x98
+1102: 7e44       add      r6, pc
+1104: 3046       mov      r0, r6
+1106: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1108: 436e       ldr      r3, [r0, #0x64]
+110a: 6bb9       cbnz     r3, #0x1128
+110c: 9821       movs     r1, #0x98
+110e: 3046       mov      r0, r6
+1110: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1112: 9821       movs     r1, #0x98
+1114: c76a       ldr      r7, [r0, #0x2c]
+1116: 3046       mov      r0, r6
+1118: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+111a: 154b       ldr      r3, [pc, #0x54]   ; lit@1170=0xb4
+111c: 0646       mov      r6, r0   ; -> 'ex00712'
+111e: 0221       movs     r1, #2
+1120: 3846       mov      r0, r7
+1122: eb58       ldr      r3, [r5, r3]   ; imm=0xb4
+1124: 9847       blx      r3   ; CALL ('gotentry', 180, 'app_cache_copy_alloc')
+1126: 7066       str      r0, [r6, #0x64]
+1128: 144b       ldr      r3, [pc, #0x50]   ; lit@117c=0xfffffd4d
+112a: 154f       ldr      r7, [pc, #0x54]   ; lit@1180=0x246c
+112c: 7b44       add      r3, pc
+112e: 7f44       add      r7, pc
+1130: 9847       blx      r3   ; CALL sub_0e7d
+1132: 9821       movs     r1, #0x98
+1134: 3846       mov      r0, r7
+1136: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1138: d0f88860   ldr.w    r6, [r0, #0x88]
+113c: 6eb9       cbnz     r6, #0x115a
+113e: 9821       movs     r1, #0x98
+1140: 3846       mov      r0, r7
+1142: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1144: 3346       mov      r3, r6
+1146: 0446       mov      r4, r0
+1148: 0e4e       ldr      r6, [pc, #0x38]   ; lit@1184=0x80
+114a: 0f48       ldr      r0, [pc, #0x3c]   ; lit@1188=0xcfd
+114c: 0322       movs     r2, #3
+114e: 6421       movs     r1, #0x64
+1150: 7844       add      r0, pc
+1152: ad59       ldr      r5, [r5, r6]
+1154: a847       blx      r5   ; CALL ('gotentry', 128, 'lv_task_create')
+1156: c4f88800   str.w    r0, [r4, #0x88]
+115a: 0c4b       ldr      r3, [pc, #0x30]   ; lit@118c=0xfffffe89
+115c: 7b44       add      r3, pc
+115e: 9847       blx      r3   ; CALL sub_0fe9
+1160: 0020       movs     r0, #0
+1162: f8bd       pop      {r3, r4, r5, r6, r7, pc}
+1164: 8025       movs     r5, #0x80
+1166: 0000       movs     r0, r0
+1168: f024       movs     r4, #0xf0
+116a: 0000       movs     r0, r0
+116c: a400       lsls     r4, r4, #2
+116e: 0000       movs     r0, r0
+1170: b400       lsls     r4, r6, #2
+1172: 0000       movs     r0, r0
+1174: c224       movs     r4, #0xc2
+1176: 0000       movs     r0, r0
+1178: 9824       movs     r4, #0x98
+117a: 0000       movs     r0, r0
+117c: 4dfdffff   stc2l    p15, c15, [sp, #-0x3fc]
+1180: 6c24       movs     r4, #0x6c
+1182: 0000       movs     r0, r0
+1184: 8000       lsls     r0, r0, #2
+1186: 0000       movs     r0, r0
+1188: fd0c       lsrs     r5, r7, #0x13
+118a: 0000       movs     r0, r0
+118c: 89feffff   mcr2     p15, #4, pc, c9, c15, #7
+1190: 2de9f843   push.w   {r3, r4, r5, r6, r7, r8, sb, lr}
+1194: 4c4d       ldr      r5, [pc, #0x130]   ; lit@12c8=0x248c
+1196: 4d4e       ldr      r6, [pc, #0x134]   ; lit@12cc=0x2400
+1198: 4d4b       ldr      r3, [pc, #0x134]   ; lit@12d0=0xa4
+119a: 7e44       add      r6, pc
+119c: 7d44       add      r5, pc
+119e: ec58       ldr      r4, [r5, r3]
+11a0: 9821       movs     r1, #0x98
+11a2: 3046       mov      r0, r6
+11a4: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+11a6: 4b4b       ldr      r3, [pc, #0x12c]   ; lit@12d4=0xb8
+11a8: 4b49       ldr      r1, [pc, #0x12c]   ; lit@12d8=0x2339
+11aa: ef58       ldr      r7, [r5, r3]
+11ac: 7944       add      r1, pc
+11ae: 406a       ldr      r0, [r0, #0x24]
+11b0: b847       blx      r7   ; CALL ('gotentry', 184, 'lv_img_set_src')
+11b2: 9821       movs     r1, #0x98
+11b4: 3046       mov      r0, r6
+11b6: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+11b8: 4849       ldr      r1, [pc, #0x120]   ; lit@12dc=0x2366
+11ba: 806a       ldr      r0, [r0, #0x28]
+11bc: 7944       add      r1, pc
+11be: b847       blx      r7   ; CALL ('gotentry', 184, 'lv_img_set_src')
+11c0: 9821       movs     r1, #0x98
+11c2: 3046       mov      r0, r6
+11c4: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+11c6: 4649       ldr      r1, [pc, #0x118]   ; lit@12e0=0x2394
+11c8: c06a       ldr      r0, [r0, #0x2c]
+11ca: 7944       add      r1, pc
+11cc: b847       blx      r7   ; CALL ('gotentry', 184, 'lv_img_set_src')
+11ce: 454b       ldr      r3, [pc, #0x114]   ; lit@12e4=0xfffffca9
+11d0: 7b44       add      r3, pc
+11d2: 9847       blx      r3   ; CALL sub_0e7d
+11d4: 9821       movs     r1, #0x98
+11d6: 3046       mov      r0, r6
+11d8: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+11da: c36e       ldr      r3, [r0, #0x6c]
+11dc: 5bb1       cbz      r3, #0x11f6
+11de: 9821       movs     r1, #0x98
+11e0: 3046       mov      r0, r6
+11e2: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+11e4: 404b       ldr      r3, [pc, #0x100]   ; lit@12e8=0x88
+11e6: c06e       ldr      r0, [r0, #0x6c]
+11e8: eb58       ldr      r3, [r5, r3]   ; imm=0x88
+11ea: 9847       blx      r3   ; CALL ('gotentry', 136, 'app_cache_copy_free')
+11ec: 9821       movs     r1, #0x98
+11ee: 3046       mov      r0, r6
+11f0: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+11f2: 0023       movs     r3, #0
+11f4: c366       str      r3, [r0, #0x6c]
+11f6: 3d4e       ldr      r6, [pc, #0xf4]   ; lit@12ec=0x23a0; -> 359e 'ex00712'
+11f8: 9821       movs     r1, #0x98
+11fa: 7e44       add      r6, pc
+11fc: 3046       mov      r0, r6
+11fe: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1200: 836e       ldr      r3, [r0, #0x68]
+1202: 5bb1       cbz      r3, #0x121c
+1204: 9821       movs     r1, #0x98
+1206: 3046       mov      r0, r6
+1208: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+120a: 374b       ldr      r3, [pc, #0xdc]   ; lit@12e8=0x88
+120c: 806e       ldr      r0, [r0, #0x68]
+120e: eb58       ldr      r3, [r5, r3]   ; imm=0x88
+1210: 9847       blx      r3   ; CALL ('gotentry', 136, 'app_cache_copy_free')
+1212: 9821       movs     r1, #0x98
+1214: 3046       mov      r0, r6
+1216: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1218: 0023       movs     r3, #0
+121a: 8366       str      r3, [r0, #0x68]
+121c: 344e       ldr      r6, [pc, #0xd0]   ; lit@12f0=0x237a; -> 359e 'ex00712'
+121e: 9821       movs     r1, #0x98
+1220: 7e44       add      r6, pc
+1222: 3046       mov      r0, r6
+1224: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1226: 436e       ldr      r3, [r0, #0x64]
+1228: 5bb1       cbz      r3, #0x1242
+122a: 9821       movs     r1, #0x98
+122c: 3046       mov      r0, r6
+122e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1230: 2d4b       ldr      r3, [pc, #0xb4]   ; lit@12e8=0x88
+1232: 406e       ldr      r0, [r0, #0x64]
+1234: eb58       ldr      r3, [r5, r3]   ; imm=0x88
+1236: 9847       blx      r3   ; CALL ('gotentry', 136, 'app_cache_copy_free')
+1238: 9821       movs     r1, #0x98
+123a: 3046       mov      r0, r6
+123c: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+123e: 0023       movs     r3, #0
+1240: 4366       str      r3, [r0, #0x64]
+1242: 2c4e       ldr      r6, [pc, #0xb0]   ; lit@12f4=0x2354; -> 359e 'ex00712'
+1244: 9821       movs     r1, #0x98
+1246: 7e44       add      r6, pc
+1248: 3046       mov      r0, r6
+124a: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+124c: d0f88830   ldr.w    r3, [r0, #0x88]
+1250: 6bb1       cbz      r3, #0x126e
+1252: 9821       movs     r1, #0x98
+1254: 3046       mov      r0, r6
+1256: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1258: 274b       ldr      r3, [pc, #0x9c]   ; lit@12f8=0xd0
+125a: d0f88800   ldr.w    r0, [r0, #0x88]
+125e: eb58       ldr      r3, [r5, r3]   ; imm=0xd0
+1260: 9847       blx      r3   ; CALL ('gotentry', 208, 'lv_task_del')
+1262: 9821       movs     r1, #0x98
+1264: 3046       mov      r0, r6
+1266: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1268: 0023       movs     r3, #0
+126a: c0f88830   str.w    r3, [r0, #0x88]
+126e: dff88c80   ldr.w    r8, [pc, #0x8c]   ; lit@12fc=0x2326
+1272: 0027       movs     r7, #0
+1274: f844       add      r8, pc
+1276: c146       mov      sb, r8
+1278: 9821       movs     r1, #0x98
+127a: 4046       mov      r0, r8
+127c: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+127e: 3e1d       adds     r6, r7, #4   ; -> 359e 'ex00712'
+1280: b600       lsls     r6, r6, #2
+1282: 3044       add      r0, r6
+1284: 4368       ldr      r3, [r0, #4]
+1286: 43b1       cbz      r3, #0x129a
+1288: 9821       movs     r1, #0x98
+128a: 4046       mov      r0, r8
+128c: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+128e: 1c4b       ldr      r3, [pc, #0x70]   ; lit@1300=0x40
+1290: 3044       add      r0, r6
+1292: 0021       movs     r1, #0
+1294: 4068       ldr      r0, [r0, #4]
+1296: eb58       ldr      r3, [r5, r3]   ; imm=0x40
+1298: 9847       blx      r3   ; CALL ('gotentry', 64, 'lv_anim_del')
+129a: 9821       movs     r1, #0x98
+129c: 4846       mov      r0, sb
+129e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+12a0: be00       lsls     r6, r7, #2
+12a2: 3044       add      r0, r6
+12a4: 4368       ldr      r3, [r0, #4]
+12a6: 43b1       cbz      r3, #0x12ba
+12a8: 9821       movs     r1, #0x98
+12aa: 4846       mov      r0, sb
+12ac: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+12ae: 144b       ldr      r3, [pc, #0x50]   ; lit@1300=0x40
+12b0: 3044       add      r0, r6
+12b2: 0021       movs     r1, #0
+12b4: 4068       ldr      r0, [r0, #4]
+12b6: eb58       ldr      r3, [r5, r3]   ; imm=0x40
+12b8: 9847       blx      r3   ; CALL ('gotentry', 64, 'lv_anim_del')
+12ba: 0137       adds     r7, #1
+12bc: 052f       cmp      r7, #5
+12be: dbd1       bne      #0x1278
+12c0: 0020       movs     r0, #0
+12c2: bde8f883   pop.w    {r3, r4, r5, r6, r7, r8, sb, pc}
+12c6: 00bf       nop      
+12c8: 8c24       movs     r4, #0x8c
+12ca: 0000       movs     r0, r0
+12cc: 0024       movs     r4, #0
+12ce: 0000       movs     r0, r0
+12d0: a400       lsls     r4, r4, #2
+12d2: 0000       movs     r0, r0
+12d4: b800       lsls     r0, r7, #2
+12d6: 0000       movs     r0, r0
+12d8: 3923       movs     r3, #0x39
+12da: 0000       movs     r0, r0
+12dc: 6623       movs     r3, #0x66
+12de: 0000       movs     r0, r0
+12e0: 9423       movs     r3, #0x94
+12e2: 0000       movs     r0, r0
+12e4: a9fcffff   stc2     p15, c15, [sb], #0x3fc
+12e8: 8800       lsls     r0, r1, #2
+12ea: 0000       movs     r0, r0
+12ec: a023       movs     r3, #0xa0
+12ee: 0000       movs     r0, r0
+12f0: 7a23       movs     r3, #0x7a
+12f2: 0000       movs     r0, r0
+12f4: 5423       movs     r3, #0x54
+12f6: 0000       movs     r0, r0
+12f8: d000       lsls     r0, r2, #3
+12fa: 0000       movs     r0, r0
+12fc: 2623       movs     r3, #0x26
+12fe: 0000       movs     r0, r0
+1300: 4000       lsls     r0, r0, #1
+1302: 0000       movs     r0, r0
+1304: 70b5       push     {r4, r5, r6, lr}
+1306: 0f4c       ldr      r4, [pc, #0x3c]   ; lit@1344=0x231c
+1308: 0f4e       ldr      r6, [pc, #0x3c]   ; lit@1348=0x228c
+130a: 104b       ldr      r3, [pc, #0x40]   ; lit@134c=0xa4
+130c: 7c44       add      r4, pc
+130e: 7e44       add      r6, pc
+1310: 9821       movs     r1, #0x98
+1312: 3046       mov      r0, r6
+1314: e558       ldr      r5, [r4, r3]
+1316: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1318: 90b1       cbz      r0, #0x1340
+131a: 9821       movs     r1, #0x98
+131c: 3046       mov      r0, r6
+131e: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1320: d0f88830   ldr.w    r3, [r0, #0x88]
+1324: 3bb1       cbz      r3, #0x1336
+1326: 9821       movs     r1, #0x98
+1328: 3046       mov      r0, r6
+132a: a847       blx      r5   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+132c: 084b       ldr      r3, [pc, #0x20]   ; lit@1350=0xd0
+132e: d0f88800   ldr.w    r0, [r0, #0x88]
+1332: e358       ldr      r3, [r4, r3]   ; imm=0xd0
+1334: 9847       blx      r3   ; CALL ('gotentry', 208, 'lv_task_del')
+1336: 0748       ldr      r0, [pc, #0x1c]   ; lit@1354=0x2260
+1338: 074b       ldr      r3, [pc, #0x1c]   ; lit@1358=0x54
+133a: 7844       add      r0, pc
+133c: e358       ldr      r3, [r4, r3]   ; imm=0x54
+133e: 9847       blx      r3   ; CALL ('gotentry', 84, 'dlmodule_free_user_data')
+1340: 0020       movs     r0, #0
+1342: 70bd       pop      {r4, r5, r6, pc}
+1344: 1c23       movs     r3, #0x1c
+1346: 0000       movs     r0, r0
+1348: 8c22       movs     r2, #0x8c
+134a: 0000       movs     r0, r0
+134c: a400       lsls     r4, r4, #2
+134e: 0000       movs     r0, r0
+1350: d000       lsls     r0, r2, #3
+1352: 0000       movs     r0, r0
+1354: 6022       movs     r2, #0x60
+1356: 0000       movs     r0, r0
+1358: 5400       lsls     r4, r2, #1
+135a: 0000       movs     r0, r0
+135c: 2de9f04f   push.w   {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+1360: 514c       ldr      r4, [pc, #0x144]   ; lit@14a8=0x22c4
+1362: 524b       ldr      r3, [pc, #0x148]   ; lit@14ac=0x48
+1364: 7c44       add      r4, pc
+1366: 0e46       mov      r6, r1
+1368: 89b0       sub      sp, #0x24
+136a: 0546       mov      r5, r0
+136c: e358       ldr      r3, [r4, r3]   ; imm=0x48
+136e: 48f21e00   movw     r0, #0x801e
+1372: 9847       blx      r3   ; CALL ('gotentry', 72, 'app_db_get_setting_data')
+1374: 86eae678   eor.w    r8, r6, r6, asr #31
+1378: 8246       mov      sl, r0
+137a: a8ebe678   sub.w    r8, r8, r6, asr #31
+137e: 002e       cmp      r6, #0
+1380: 4ed0       beq      #0x1420
+1382: 0022       movs     r2, #0
+1384: 4346       mov      r3, r8
+1386: 0a21       movs     r1, #0xa
+1388: 0292       str      r2, [sp, #8]
+138a: 029a       ldr      r2, [sp, #8]   ; imm=0x0
+138c: 092b       cmp      r3, #9
+138e: 02f10102   add.w    r2, r2, #1
+1392: 0292       str      r2, [sp, #8]
+1394: b3fbf1f2   udiv     r2, r3, r1
+1398: 40d8       bhi      #0x141c
+139a: 029b       ldr      r3, [sp, #8]
+139c: 1422       movs     r2, #0x14
+139e: c3ebc301   rsb      r1, r3, r3, lsl #3
+13a2: 4900       lsls     r1, r1, #1
+13a4: 424b       ldr      r3, [pc, #0x108]   ; lit@14b0=0x94
+13a6: 1831       adds     r1, #0x18
+13a8: 09b2       sxth     r1, r1
+13aa: 2846       mov      r0, r5
+13ac: 54f80390   ldr.w    sb, [r4, r3]
+13b0: c847       blx      sb   ; CALL ('gotentry', 148, 'lv_obj_set_size')
+13b2: 404b       ldr      r3, [pc, #0x100]   ; lit@14b4=0x34
+13b4: 2846       mov      r0, r5
+13b6: e358       ldr      r3, [r4, r3]   ; imm=0x34
+13b8: 9847       blx      r3   ; CALL ('gotentry', 52, 'lv_obj_clean')
+13ba: 002e       cmp      r6, #0
+13bc: 1dda       bge      #0x13fa
+13be: 029b       ldr      r3, [sp, #8]
+13c0: 1422       movs     r2, #0x14
+13c2: 591c       adds     r1, r3, #1
+13c4: c1ebc101   rsb      r1, r1, r1, lsl #3
+13c8: 4900       lsls     r1, r1, #1
+13ca: 1831       adds     r1, #0x18
+13cc: 09b2       sxth     r1, r1
+13ce: 2846       mov      r0, r5
+13d0: c847       blx      sb   ; CALL ('gotentry', 148, 'lv_obj_set_size')
+13d2: 394b       ldr      r3, [pc, #0xe4]   ; lit@14b8=0xc4
+13d4: 0021       movs     r1, #0
+13d6: e358       ldr      r3, [r4, r3]   ; imm=0xc4
+13d8: 2846       mov      r0, r5
+13da: 9847       blx      r3   ; CALL ('gotentry', 196, 'lv_img_create')
+13dc: 3749       ldr      r1, [pc, #0xdc]   ; lit@14bc=0x101c
+13de: 384b       ldr      r3, [pc, #0xe0]   ; lit@14c0=0xb8
+13e0: 0646       mov      r6, r0
+13e2: 7944       add      r1, pc
+13e4: e358       ldr      r3, [r4, r3]   ; imm=0xb8
+13e6: 9847       blx      r3   ; CALL ('gotentry', 184, 'lv_img_set_src')
+13e8: 0023       movs     r3, #0
+13ea: 3046       mov      r0, r6
+13ec: 354e       ldr      r6, [pc, #0xd4]   ; lit@14c4=0x1c
+13ee: 0093       str      r3, [sp]
+13f0: a659       ldr      r6, [r4, r6]   ; imm=0x1c
+13f2: 0722       movs     r2, #7
+13f4: 2946       mov      r1, r5
+13f6: b047       blx      r6   ; CALL ('gotentry', 28, 'lv_obj_align')
+13f8: 4646       mov      r6, r8
+13fa: 4ff00008   mov.w    r8, #0
+13fe: 324b       ldr      r3, [pc, #0xc8]   ; lit@14c8=0xfffff781
+1400: 7b44       add      r3, pc
+1402: 0593       str      r3, [sp, #0x14]
+1404: 314b       ldr      r3, [pc, #0xc4]   ; lit@14cc=0x1074
+1406: 7b44       add      r3, pc
+1408: 0693       str      r3, [sp, #0x18]
+140a: 314b       ldr      r3, [pc, #0xc4]   ; lit@14d0=0x1030; -> 247e '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_c.bin'
+140c: 7b44       add      r3, pc
+140e: 0793       str      r3, [sp, #0x1c]
+1410: 029b       ldr      r3, [sp, #8]   ; -> 2440 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_b.bin'
+1412: 9845       cmp      r8, r3
+1414: 07d1       bne      #0x1426
+1416: 09b0       add      sp, #0x24
+1418: bde8f08f   pop.w    {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+141c: 1346       mov      r3, r2
+141e: b4e7       b        #0x138a
+1420: 0123       movs     r3, #1
+1422: 0293       str      r3, [sp, #8]
+1424: b9e7       b        #0x139a
+1426: 244b       ldr      r3, [pc, #0x90]   ; lit@14b8=0xc4; imm=0x1
+1428: 0021       movs     r1, #0
+142a: 54f803b0   ldr.w    fp, [r4, r3]
+142e: 2846       mov      r0, r5
+1430: d847       blx      fp   ; CALL ('gotentry', 196, 'lv_img_create')
+1432: 0a23       movs     r3, #0xa
+1434: 8146       mov      sb, r0
+1436: b6fbf3f0   udiv     r0, r6, r3
+143a: 03fb1060   mls      r0, r3, r0, r6
+143e: 059b       ldr      r3, [sp, #0x14]   ; imm=0xa
+1440: 9847       blx      r3
+1442: 1f4b       ldr      r3, [pc, #0x7c]   ; lit@14c0=0xb8
+1444: 0146       mov      r1, r0
+1446: e358       ldr      r3, [r4, r3]   ; imm=0xb8
+1448: 4846       mov      r0, sb
+144a: 0393       str      r3, [sp, #0xc]
+144c: 9847       blx      r3   ; CALL ('gotentry', 184, 'lv_img_set_src')
+144e: 0022       movs     r2, #0
+1450: a8ebc803   sub.w    r3, r8, r8, lsl #3
+1454: dff86cc0   ldr.w    ip, [pc, #0x6c]   ; lit@14c4=0x1c
+1458: 0092       str      r2, [sp]
+145a: 5b00       lsls     r3, r3, #1
+145c: 183b       subs     r3, #0x18
+145e: 54f80c70   ldr.w    r7, [r4, ip]
+1462: 1bb2       sxth     r3, r3
+1464: 0822       movs     r2, #8
+1466: 2946       mov      r1, r5
+1468: 4846       mov      r0, sb
+146a: 0497       str      r7, [sp, #0x10]
+146c: b847       blx      r7   ; CALL ('gotentry', 28, 'lv_obj_align')
+146e: b8f1000f   cmp.w    r8, #0
+1472: 11d1       bne      #0x1498
+1474: 4146       mov      r1, r8
+1476: 2846       mov      r0, r5
+1478: d847       blx      fp   ; CALL ('gotentry', 196, 'lv_img_create')
+147a: 9af80130   ldrb.w   r3, [sl, #1]
+147e: 8346       mov      fp, r0
+1480: 83b9       cbnz     r3, #0x14a4
+1482: 0799       ldr      r1, [sp, #0x1c]
+1484: 039b       ldr      r3, [sp, #0xc]
+1486: 9847       blx      r3
+1488: 0023       movs     r3, #0
+148a: 1322       movs     r2, #0x13
+148c: 0093       str      r3, [sp]
+148e: 4946       mov      r1, sb
+1490: 0223       movs     r3, #2
+1492: 5846       mov      r0, fp
+1494: 049f       ldr      r7, [sp, #0x10]   ; GOT[0x1c]=lv_obj_align
+1496: b847       blx      r7
+1498: 0a23       movs     r3, #0xa
+149a: 08f10108   add.w    r8, r8, #1
+149e: b6fbf3f6   udiv     r6, r6, r3
+14a2: b5e7       b        #0x1410
+14a4: 0699       ldr      r1, [sp, #0x18]
+14a6: ede7       b        #0x1484
+14a8: c422       movs     r2, #0xc4
+14aa: 0000       movs     r0, r0
+14ac: 4800       lsls     r0, r1, #1
+14ae: 0000       movs     r0, r0
+14b0: 9400       lsls     r4, r2, #2
+14b2: 0000       movs     r0, r0
+14b4: 3400       movs     r4, r6
+14b6: 0000       movs     r0, r0
+14b8: c400       lsls     r4, r0, #3
+14ba: 0000       movs     r0, r0
+14bc: 1c10       asrs     r4, r3, #0x20
+14be: 0000       movs     r0, r0
+14c0: b800       lsls     r0, r7, #2
+14c2: 0000       movs     r0, r0
+14c4: 1c00       movs     r4, r3
+14c6: 0000       movs     r0, r0
+14c8: 81f7ffff   bl       #0xfff834ca   ; CALL sub_-7cb36
+14cc: 7410       asrs     r4, r6, #1
+14ce: 0000       movs     r0, r0
+14d0: 3010       asrs     r0, r6, #0x20
+14d2: 0000       movs     r0, r0
+14d4: 2de9f04f   push.w   {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+14d8: 414d       ldr      r5, [pc, #0x104]   ; lit@15e0=0x2148
+14da: 424c       ldr      r4, [pc, #0x108]   ; lit@15e4=0x20b8
+14dc: a7b0       sub      sp, #0x9c
+14de: 424b       ldr      r3, [pc, #0x108]   ; lit@15e8=0xa4
+14e0: 7d44       add      r5, pc
+14e2: 7c44       add      r4, pc
+14e4: 0191       str      r1, [sp, #4]
+14e6: ef58       ldr      r7, [r5, r3]
+14e8: 0646       mov      r6, r0
+14ea: 9821       movs     r1, #0x98
+14ec: 2046       mov      r0, r4
+14ee: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+14f0: 9821       movs     r1, #0x98
+14f2: d0f800a0   ldr.w    sl, [r0]
+14f6: 2046       mov      r0, r4
+14f8: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+14fa: 4fea8608   lsl.w    r8, r6, #2
+14fe: 4044       add      r0, r8
+1500: d0f804b0   ldr.w    fp, [r0, #4]
+1504: 9821       movs     r1, #0x98
+1506: 2046       mov      r0, r4
+1508: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+150a: 384b       ldr      r3, [pc, #0xe0]   ; lit@15ec=0xc4
+150c: 5946       mov      r1, fp
+150e: eb58       ldr      r3, [r5, r3]   ; imm=0xc4
+1510: 8146       mov      sb, r0
+1512: 5046       mov      r0, sl
+1514: 9847       blx      r3   ; CALL ('gotentry', 196, 'lv_img_create')
+1516: 0436       adds     r6, #4
+1518: b600       lsls     r6, r6, #2
+151a: b144       add      sb, r6
+151c: 344b       ldr      r3, [pc, #0xd0]   ; lit@15f0=0x10
+151e: 0df1100b   add.w    fp, sp, #0x10
+1522: c9f80400   str.w    r0, [sb, #4]
+1526: eb58       ldr      r3, [r5, r3]   ; imm=0x10
+1528: 5846       mov      r0, fp
+152a: 9847       blx      r3   ; CALL ('gotentry', 16, 'lv_anim_init')
+152c: 9821       movs     r1, #0x98
+152e: 2046       mov      r0, r4
+1530: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1532: 3044       add      r0, r6
+1534: 4368       ldr      r3, [r0, #4]
+1536: 4ff0000a   mov.w    sl, #0
+153a: 0493       str      r3, [sp, #0x10]
+153c: 4ff41673   mov.w    r3, #0x258
+1540: 0c93       str      r3, [sp, #0x30]
+1542: 2c4b       ldr      r3, [pc, #0xb0]   ; lit@15f4=0x9c; imm=0x258
+1544: 0df15409   add.w    sb, sp, #0x54
+1548: eb58       ldr      r3, [r5, r3]   ; imm=0x9c
+154a: 4422       movs     r2, #0x44
+154c: 0293       str      r3, [sp, #8]
+154e: 02ab       add      r3, sp, #8
+1550: 93e80300   ldm.w    r3, {r0, r1}
+1554: 08ab       add      r3, sp, #0x20
+1556: 83e80300   stm.w    r3, {r0, r1}
+155a: 274b       ldr      r3, [pc, #0x9c]   ; lit@15f8=0xfffff8ff
+155c: 5946       mov      r1, fp
+155e: 7b44       add      r3, pc
+1560: 0793       str      r3, [sp, #0x1c]
+1562: ff23       movs     r3, #0xff
+1564: cde90a3a   strd     r3, sl, [sp, #0x28]
+1568: 244b       ldr      r3, [pc, #0x90]   ; lit@15fc=0x18; imm=0xff
+156a: 4846       mov      r0, sb
+156c: eb58       ldr      r3, [r5, r3]   ; imm=0x18
+156e: 0593       str      r3, [sp, #0x14]
+1570: 234b       ldr      r3, [pc, #0x8c]   ; lit@1600=0x3c; GOT[0x18]=p_clk_00712_set_opa_scale
+1572: eb58       ldr      r3, [r5, r3]   ; imm=0x3c
+1574: 9847       blx      r3   ; CALL ('gotentry', 60, 'memcpy')
+1576: 234b       ldr      r3, [pc, #0x8c]   ; lit@1604=0x24
+1578: 5846       mov      r0, fp
+157a: eb58       ldr      r3, [r5, r3]   ; imm=0x24
+157c: 0093       str      r3, [sp]
+157e: 9847       blx      r3   ; CALL ('gotentry', 36, 'lv_anim_start')
+1580: 9821       movs     r1, #0x98
+1582: 2046       mov      r0, r4
+1584: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1586: 204a       ldr      r2, [pc, #0x80]   ; lit@1608=0xfffff673
+1588: 4044       add      r0, r8
+158a: 7a44       add      r2, pc
+158c: d0f804b0   ldr.w    fp, [r0, #4]
+1590: 0198       ldr      r0, [sp, #4]
+1592: 9047       blx      r2   ; CALL sub_0c01
+1594: 1d4b       ldr      r3, [pc, #0x74]   ; lit@160c=0xb8
+1596: 0146       mov      r1, r0
+1598: eb58       ldr      r3, [r5, r3]   ; imm=0xb8
+159a: 5846       mov      r0, fp
+159c: 9847       blx      r3   ; CALL ('gotentry', 184, 'lv_img_set_src')
+159e: 9821       movs     r1, #0x98
+15a0: 2046       mov      r0, r4
+15a2: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+15a4: 4044       add      r0, r8
+15a6: 4368       ldr      r3, [r0, #4]
+15a8: 4846       mov      r0, sb
+15aa: 1593       str      r3, [sp, #0x54]
+15ac: ff23       movs     r3, #0xff
+15ae: cdf860a0   str.w    sl, [sp, #0x60]
+15b2: 1c93       str      r3, [sp, #0x70]
+15b4: 009b       ldr      r3, [sp]   ; imm=0xff
+15b6: cdf86ca0   str.w    sl, [sp, #0x6c]
+15ba: 9847       blx      r3
+15bc: 9821       movs     r1, #0x98
+15be: 2046       mov      r0, r4
+15c0: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+15c2: 134b       ldr      r3, [pc, #0x4c]   ; lit@1610=0xa0
+15c4: 3044       add      r0, r6
+15c6: ed58       ldr      r5, [r5, r3]
+15c8: 4068       ldr      r0, [r0, #4]
+15ca: a847       blx      r5   ; CALL ('gotentry', 160, 'lv_obj_move_background')
+15cc: 9821       movs     r1, #0x98
+15ce: 2046       mov      r0, r4
+15d0: b847       blx      r7   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+15d2: 4044       add      r0, r8
+15d4: 4068       ldr      r0, [r0, #4]
+15d6: a847       blx      r5   ; CALL ('gotentry', 160, 'lv_obj_move_background')
+15d8: 27b0       add      sp, #0x9c
+15da: bde8f08f   pop.w    {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+15de: 00bf       nop      
+15e0: 4821       movs     r1, #0x48
+15e2: 0000       movs     r0, r0
+15e4: b820       movs     r0, #0xb8
+15e6: 0000       movs     r0, r0
+15e8: a400       lsls     r4, r4, #2
+15ea: 0000       movs     r0, r0
+15ec: c400       lsls     r4, r0, #3
+15ee: 0000       movs     r0, r0
+15f0: 1000       movs     r0, r2
+15f2: 0000       movs     r0, r0
+15f4: 9c00       lsls     r4, r3, #2
+15f6: 0000       movs     r0, r0
+15fa: ffff1800   vshr.u32 d16, d8, #1
+15fe: 0000       movs     r0, r0
+1600: 3c00       movs     r4, r7
+1602: 0000       movs     r0, r0
+1604: 2400       movs     r4, r4
+1606: 0000       movs     r0, r0
+1608: 73f6ffff   bl       #0xffe7560a   ; CALL sub_-18a9f6
+160c: b800       lsls     r0, r7, #2
+160e: 0000       movs     r0, r0
+1610: a000       lsls     r0, r4, #2
+1612: 0000       movs     r0, r0
+1614: 2de9f04f   push.w   {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+1618: 254e       ldr      r6, [pc, #0x94]   ; lit@16b0=0x200c
+161a: 85b0       sub      sp, #0x14
+161c: 7e44       add      r6, pc
+161e: 8046       mov      r8, r0
+1620: 8b46       mov      fp, r1
+1622: 19b3       cbz      r1, #0x166c
+1624: 0a46       mov      r2, r1
+1626: 0024       movs     r4, #0
+1628: 0a20       movs     r0, #0xa
+162a: 092a       cmp      r2, #9
+162c: 04f10104   add.w    r4, r4, #1
+1630: b2fbf0f1   udiv     r1, r2, r0
+1634: 18d8       bhi      #0x1668
+1636: c4ebc401   rsb      r1, r4, r4, lsl #3
+163a: 4900       lsls     r1, r1, #1
+163c: 1d4d       ldr      r5, [pc, #0x74]   ; lit@16b4=0x94
+163e: 0239       subs     r1, #2
+1640: 1422       movs     r2, #0x14
+1642: 09b2       sxth     r1, r1
+1644: 4046       mov      r0, r8
+1646: 7559       ldr      r5, [r6, r5]   ; imm=0x94
+1648: a847       blx      r5   ; CALL ('gotentry', 148, 'lv_obj_set_size')
+164a: 4ff00a09   mov.w    sb, #0xa
+164e: 0025       movs     r5, #0
+1650: 194a       ldr      r2, [pc, #0x64]   ; lit@16b8=0x34
+1652: 4046       mov      r0, r8
+1654: b258       ldr      r2, [r6, r2]   ; imm=0x34
+1656: 9047       blx      r2   ; CALL ('gotentry', 52, 'lv_obj_clean')
+1658: 184b       ldr      r3, [pc, #0x60]   ; lit@16bc=0xfffff527
+165a: 7b44       add      r3, pc
+165c: 0393       str      r3, [sp, #0xc]
+165e: a542       cmp      r5, r4
+1660: 06d1       bne      #0x1670
+1662: 05b0       add      sp, #0x14
+1664: bde8f08f   pop.w    {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+1668: 0a46       mov      r2, r1
+166a: dee7       b        #0x162a
+166c: 0124       movs     r4, #1
+166e: e2e7       b        #0x1636
+1670: 134a       ldr      r2, [pc, #0x4c]   ; lit@16c0=0xc4
+1672: 0021       movs     r1, #0
+1674: b258       ldr      r2, [r6, r2]   ; imm=0xc4
+1676: 4046       mov      r0, r8
+1678: 9047       blx      r2   ; CALL ('gotentry', 196, 'lv_img_create')
+167a: bbfbf9fa   udiv     sl, fp, sb
+167e: 0746       mov      r7, r0
+1680: 039b       ldr      r3, [sp, #0xc]
+1682: 09fb1ab0   mls      r0, sb, sl, fp
+1686: 9847       blx      r3
+1688: 0e4b       ldr      r3, [pc, #0x38]   ; lit@16c4=0xb8
+168a: 0146       mov      r1, r0
+168c: f358       ldr      r3, [r6, r3]   ; imm=0xb8
+168e: 3846       mov      r0, r7
+1690: 9847       blx      r3   ; CALL ('gotentry', 184, 'lv_img_set_src')
+1692: 0022       movs     r2, #0
+1694: a5ebc503   sub.w    r3, r5, r5, lsl #3
+1698: 3846       mov      r0, r7
+169a: 0b4f       ldr      r7, [pc, #0x2c]   ; lit@16c8=0x1c
+169c: 0092       str      r2, [sp]
+169e: 5b00       lsls     r3, r3, #1
+16a0: 1bb2       sxth     r3, r3
+16a2: 0822       movs     r2, #8
+16a4: 4146       mov      r1, r8
+16a6: f759       ldr      r7, [r6, r7]   ; imm=0x1c
+16a8: b847       blx      r7   ; CALL ('gotentry', 28, 'lv_obj_align')
+16aa: d346       mov      fp, sl
+16ac: 0135       adds     r5, #1
+16ae: d6e7       b        #0x165e
+16b0: 0c20       movs     r0, #0xc
+16b2: 0000       movs     r0, r0
+16b4: 9400       lsls     r4, r2, #2
+16b6: 0000       movs     r0, r0
+16b8: 3400       movs     r4, r6
+16ba: 0000       movs     r0, r0
+16bc: 27f5ffff   bl       #0xffd296be   ; CALL sub_-2d6942
+16c0: c400       lsls     r4, r0, #3
+16c2: 0000       movs     r0, r0
+16c4: b800       lsls     r0, r7, #2
+16c6: 0000       movs     r0, r0
+16c8: 1c00       movs     r4, r3
+16ca: 0000       movs     r0, r0
+16cc: 2de9f04f   push.w   {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+16d0: 0746       mov      r7, r0
+16d2: dff85c65   ldr.w    r6, [pc, #0x55c]   ; lit@1c30=0x1f4a
+16d6: dff85c55   ldr.w    r5, [pc, #0x55c]   ; lit@1c34=0x1eba
+16da: dff85c35   ldr.w    r3, [pc, #0x55c]   ; lit@1c38=0xa4
+16de: 7e44       add      r6, pc
+16e0: 7d44       add      r5, pc
+16e2: 8bb0       sub      sp, #0x2c
+16e4: f458       ldr      r4, [r6, r3]
+16e6: 9821       movs     r1, #0x98
+16e8: 2846       mov      r0, r5
+16ea: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+16ec: 9821       movs     r1, #0x98
+16ee: 2846       mov      r0, r5
+16f0: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+16f2: dff84835   ldr.w    r3, [pc, #0x548]   ; lit@1c3c=0x84
+16f6: 9822       movs     r2, #0x98
+16f8: f358       ldr      r3, [r6, r3]   ; imm=0x84
+16fa: 0021       movs     r1, #0
+16fc: 9847       blx      r3   ; CALL ('gotentry', 132, 'memset')
+16fe: 9821       movs     r1, #0x98
+1700: 2846       mov      r0, r5
+1702: d7f80080   ldr.w    r8, [r7]
+1706: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1708: dff83435   ldr.w    r3, [pc, #0x534]   ; lit@1c40=0xc4
+170c: 0746       mov      r7, r0
+170e: f358       ldr      r3, [r6, r3]   ; imm=0xc4
+1710: 0021       movs     r1, #0
+1712: 4046       mov      r0, r8
+1714: 0493       str      r3, [sp, #0x10]
+1716: 9847       blx      r3   ; CALL ('gotentry', 196, 'lv_img_create')
+1718: 9821       movs     r1, #0x98
+171a: 3860       str      r0, [r7]
+171c: 2846       mov      r0, r5
+171e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1720: dff82035   ldr.w    r3, [pc, #0x520]   ; lit@1c44=0xb8
+1724: dff82015   ldr.w    r1, [pc, #0x520]   ; lit@1c48=0x1d49
+1728: f358       ldr      r3, [r6, r3]   ; imm=0xb8
+172a: 7944       add      r1, pc
+172c: 0068       ldr      r0, [r0]
+172e: 0027       movs     r7, #0
+1730: 0393       str      r3, [sp, #0xc]
+1732: 9847       blx      r3   ; CALL ('gotentry', 184, 'lv_img_set_src')
+1734: 9821       movs     r1, #0x98
+1736: 2846       mov      r0, r5
+1738: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+173a: dff810c5   ldr.w    ip, [pc, #0x510]   ; lit@1c4c=0x1c
+173e: 0097       str      r7, [sp]
+1740: 3a46       mov      r2, r7
+1742: 56f80cb0   ldr.w    fp, [r6, ip]
+1746: 3b46       mov      r3, r7
+1748: 3946       mov      r1, r7
+174a: 0068       ldr      r0, [r0]
+174c: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+174e: 9821       movs     r1, #0x98
+1750: 2846       mov      r0, r5
+1752: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1754: dff8f834   ldr.w    r3, [pc, #0x4f8]   ; lit@1c50=0xa8
+1758: 0121       movs     r1, #1
+175a: f358       ldr      r3, [r6, r3]   ; imm=0xa8
+175c: 0068       ldr      r0, [r0]
+175e: 9847       blx      r3   ; CALL ('gotentry', 168, 'lv_page_glue_obj')
+1760: 9821       movs     r1, #0x98
+1762: 2846       mov      r0, r5
+1764: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1766: dff8ec34   ldr.w    r3, [pc, #0x4ec]   ; lit@1c54=0x90
+176a: 0121       movs     r1, #1
+176c: f358       ldr      r3, [r6, r3]   ; imm=0x90
+176e: 0068       ldr      r0, [r0]
+1770: 9847       blx      r3   ; CALL ('gotentry', 144, 'lv_obj_set_parent_event')
+1772: 9821       movs     r1, #0x98
+1774: 2846       mov      r0, r5
+1776: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1778: dff8dc34   ldr.w    r3, [pc, #0x4dc]   ; lit@1c58=0x14
+177c: d0f80090   ldr.w    sb, [r0]
+1780: f358       ldr      r3, [r6, r3]   ; imm=0x14
+1782: 3846       mov      r0, r7
+1784: 0693       str      r3, [sp, #0x18]
+1786: 9847       blx      r3   ; CALL ('gotentry', 20, 'service_get_current_time')
+1788: 0746       mov      r7, r0
+178a: 9821       movs     r1, #0x98
+178c: 2846       mov      r0, r5
+178e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1790: 3b68       ldr      r3, [r7]
+1792: c0f88c30   str.w    r3, [r0, #0x8c]
+1796: 7b68       ldr      r3, [r7, #4]
+1798: c0f89030   str.w    r3, [r0, #0x90]
+179c: bb68       ldr      r3, [r7, #8]
+179e: c0f89430   str.w    r3, [r0, #0x94]
+17a2: dff8b834   ldr.w    r3, [pc, #0x4b8]   ; lit@1c5c=0x70
+17a6: f358       ldr      r3, [r6, r3]   ; imm=0x70
+17a8: 0593       str      r3, [sp, #0x14]
+17aa: 9847       blx      r3   ; CALL ('gotentry', 112, 'app_get_time_mode')
+17ac: 58b9       cbnz     r0, #0x17c6
+17ae: 97f80480   ldrb.w   r8, [r7, #4]
+17b2: b8f1000f   cmp.w    r8, #0
+17b6: 40f08f82   bne.w    #0x1cd8
+17ba: 9821       movs     r1, #0x98
+17bc: 2846       mov      r0, r5
+17be: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+17c0: 0c23       movs     r3, #0xc
+17c2: 80f89030   strb.w   r3, [r0, #0x90]
+17c6: 4ff0000a   mov.w    sl, #0
+17ca: dff89434   ldr.w    r3, [pc, #0x494]   ; lit@1c60=0xfffff42b; imm=0xc
+17ce: dff89454   ldr.w    r5, [pc, #0x494]   ; lit@1c64=0x1dc0; -> 359e 'ex00712'
+17d2: 7b44       add      r3, pc
+17d4: 0793       str      r3, [sp, #0x1c]
+17d6: dff89034   ldr.w    r3, [pc, #0x490]   ; lit@1c68=0xfffff421
+17da: 7d44       add      r5, pc
+17dc: 7b44       add      r3, pc
+17de: 0893       str      r3, [sp, #0x20]
+17e0: 9821       movs     r1, #0x98
+17e2: 2846       mov      r0, r5
+17e4: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+17e6: 049b       ldr      r3, [sp, #0x10]
+17e8: 0990       str      r0, [sp, #0x24]
+17ea: 0021       movs     r1, #0
+17ec: 4846       mov      r0, sb
+17ee: 9847       blx      r3
+17f0: 099b       ldr      r3, [sp, #0x24]
+17f2: 5ffa8af8   uxtb.w   r8, sl
+17f6: 03eb8a03   add.w    r3, r3, sl, lsl #2
+17fa: b8f1020f   cmp.w    r8, #2
+17fe: 5860       str      r0, [r3, #4]
+1800: 00f0c282   beq.w    #0x1d88
+1804: b8f1030f   cmp.w    r8, #3
+1808: 00f0d882   beq.w    #0x1dbc
+180c: b8f1010f   cmp.w    r8, #1
+1810: 059b       ldr      r3, [sp, #0x14]
+1812: 00f08382   beq.w    #0x1d1c
+1816: 9847       blx      r3
+1818: 9821       movs     r1, #0x98
+181a: 0028       cmp      r0, #0
+181c: 00f06c82   beq.w    #0x1cf8
+1820: 2846       mov      r0, r5
+1822: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1824: 0a23       movs     r3, #0xa
+1826: 8046       mov      r8, r0
+1828: 3879       ldrb     r0, [r7, #4]
+182a: b0fbf3f0   udiv     r0, r0, r3
+182e: dff83c34   ldr.w    r3, [pc, #0x43c]   ; lit@1c6c=0xfffff3cb; imm=0xa
+1832: 7b44       add      r3, pc
+1834: 9847       blx      r3   ; CALL sub_0c01
+1836: 0146       mov      r1, r0
+1838: d8f80400   ldr.w    r0, [r8, #4]
+183c: 039b       ldr      r3, [sp, #0xc]
+183e: 9847       blx      r3
+1840: 9821       movs     r1, #0x98
+1842: 2846       mov      r0, r5
+1844: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1846: da23       movs     r3, #0xda
+1848: 0122       movs     r2, #1
+184a: 0093       str      r3, [sp]
+184c: 4946       mov      r1, sb
+184e: 4ff48f73   mov.w    r3, #0x11e
+1852: 4068       ldr      r0, [r0, #4]
+1854: 0af1010a   add.w    sl, sl, #1
+1858: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+185a: baf1040f   cmp.w    sl, #4
+185e: bfd1       bne      #0x17e0
+1860: dff80c74   ldr.w    r7, [pc, #0x40c]   ; lit@1c70=0x1d34
+1864: 9821       movs     r1, #0x98
+1866: 7f44       add      r7, pc
+1868: 3846       mov      r0, r7
+186a: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+186c: 069b       ldr      r3, [sp, #0x18]
+186e: 0568       ldr      r5, [r0]   ; -> 359e 'ex00712'
+1870: 0020       movs     r0, #0
+1872: 9847       blx      r3
+1874: 0021       movs     r1, #0
+1876: 0590       str      r0, [sp, #0x14]
+1878: 049b       ldr      r3, [sp, #0x10]
+187a: 2846       mov      r0, r5
+187c: 9847       blx      r3
+187e: 4ff00a09   mov.w    sb, #0xa
+1882: 059b       ldr      r3, [sp, #0x14]
+1884: 8046       mov      r8, r0
+1886: d878       ldrb     r0, [r3, #3]
+1888: fa4b       ldr      r3, [pc, #0x3e8]   ; lit@1c74=0xfffff277
+188a: b0fbf9f0   udiv     r0, r0, sb
+188e: 7b44       add      r3, pc
+1890: 0693       str      r3, [sp, #0x18]
+1892: 9847       blx      r3   ; CALL sub_0b09
+1894: 4ff0e00a   mov.w    sl, #0xe0
+1898: 0146       mov      r1, r0
+189a: 039b       ldr      r3, [sp, #0xc]
+189c: 4046       mov      r0, r8
+189e: 9847       blx      r3
+18a0: 0122       movs     r2, #1
+18a2: 7123       movs     r3, #0x71
+18a4: 4046       mov      r0, r8
+18a6: cdf800a0   str.w    sl, [sp]
+18aa: 2946       mov      r1, r5
+18ac: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+18ae: 9821       movs     r1, #0x98
+18b0: 3846       mov      r0, r7
+18b2: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+18b4: 0021       movs     r1, #0
+18b6: c0f83880   str.w    r8, [r0, #0x38]
+18ba: 049b       ldr      r3, [sp, #0x10]
+18bc: 2846       mov      r0, r5
+18be: 9847       blx      r3
+18c0: 059b       ldr      r3, [sp, #0x14]
+18c2: 8046       mov      r8, r0
+18c4: db78       ldrb     r3, [r3, #3]
+18c6: b3fbf9f0   udiv     r0, r3, sb
+18ca: 09fb1030   mls      r0, sb, r0, r3
+18ce: 069b       ldr      r3, [sp, #0x18]
+18d0: c0b2       uxtb     r0, r0
+18d2: 9847       blx      r3
+18d4: 039b       ldr      r3, [sp, #0xc]
+18d6: 0146       mov      r1, r0
+18d8: 4046       mov      r0, r8
+18da: 9847       blx      r3
+18dc: 0122       movs     r2, #1
+18de: 8223       movs     r3, #0x82
+18e0: 4046       mov      r0, r8
+18e2: cdf800a0   str.w    sl, [sp]
+18e6: 2946       mov      r1, r5
+18e8: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+18ea: 9821       movs     r1, #0x98
+18ec: 3846       mov      r0, r7
+18ee: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+18f0: 0021       movs     r1, #0
+18f2: c0f83c80   str.w    r8, [r0, #0x3c]
+18f6: 049b       ldr      r3, [sp, #0x10]
+18f8: 2846       mov      r0, r5
+18fa: 9847       blx      r3
+18fc: 059b       ldr      r3, [sp, #0x14]
+18fe: 8046       mov      r8, r0
+1900: 987a       ldrb     r0, [r3, #0xa]
+1902: dd4b       ldr      r3, [pc, #0x374]   ; lit@1c78=0xfffff42d
+1904: 7b44       add      r3, pc
+1906: 9847       blx      r3   ; CALL sub_0d35
+1908: 039b       ldr      r3, [sp, #0xc]
+190a: 0146       mov      r1, r0
+190c: 4046       mov      r0, r8
+190e: 9847       blx      r3
+1910: 40f28313   movw     r3, #0x183
+1914: 0122       movs     r2, #1
+1916: 4046       mov      r0, r8
+1918: 0093       str      r3, [sp]
+191a: 2946       mov      r1, r5
+191c: c623       movs     r3, #0xc6
+191e: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1920: 9821       movs     r1, #0x98
+1922: 3846       mov      r0, r7
+1924: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1926: 0021       movs     r1, #0
+1928: c0f83080   str.w    r8, [r0, #0x30]
+192c: 049b       ldr      r3, [sp, #0x10]
+192e: 2846       mov      r0, r5
+1930: 9847       blx      r3
+1932: 059b       ldr      r3, [sp, #0x14]
+1934: 8046       mov      r8, r0
+1936: 987a       ldrb     r0, [r3, #0xa]
+1938: d04b       ldr      r3, [pc, #0x340]   ; lit@1c7c=0xfffff453
+193a: 7b44       add      r3, pc
+193c: 9847       blx      r3   ; CALL sub_0d91
+193e: 039b       ldr      r3, [sp, #0xc]
+1940: 0146       mov      r1, r0
+1942: 4046       mov      r0, r8
+1944: 9847       blx      r3
+1946: ac23       movs     r3, #0xac
+1948: 0122       movs     r2, #1
+194a: 4046       mov      r0, r8
+194c: 0093       str      r3, [sp]
+194e: 2946       mov      r1, r5
+1950: 3f23       movs     r3, #0x3f
+1952: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1954: 9821       movs     r1, #0x98
+1956: 3846       mov      r0, r7
+1958: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+195a: c94b       ldr      r3, [pc, #0x324]   ; lit@1c80=0xbc
+195c: c0f83480   str.w    r8, [r0, #0x34]
+1960: f358       ldr      r3, [r6, r3]   ; imm=0xbc
+1962: 9847       blx      r3   ; CALL ('gotentry', 188, 'app_get_today_sport')
+1964: c74b       ldr      r3, [pc, #0x31c]   ; lit@1c84=0x50
+1966: d0f80090   ldr.w    sb, [r0]   ; imm=0xa
+196a: f358       ldr      r3, [r6, r3]   ; imm=0x50
+196c: 0021       movs     r1, #0
+196e: 2846       mov      r0, r5
+1970: 0693       str      r3, [sp, #0x18]
+1972: 9847       blx      r3   ; CALL ('gotentry', 80, 'lv_cont_create')
+1974: ad49       ldr      r1, [pc, #0x2b4]   ; lit@1c2c=0x1869f
+1976: 8046       mov      r8, r0
+1978: 4945       cmp      r1, sb
+197a: 28bf       it       hs
+197c: 4946       movhs    r1, sb
+197e: dff80893   ldr.w    sb, [pc, #0x308]   ; lit@1c88=0xfffffc8f
+1982: f944       add      sb, pc
+1984: c847       blx      sb   ; CALL sub_1615
+1986: 40f22713   movw     r3, #0x127
+198a: 0122       movs     r2, #1
+198c: 4046       mov      r0, r8
+198e: 0093       str      r3, [sp]
+1990: 2946       mov      r1, r5
+1992: 40f21713   movw     r3, #0x117
+1996: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1998: 9821       movs     r1, #0x98
+199a: 3846       mov      r0, r7
+199c: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+199e: bb4b       ldr      r3, [pc, #0x2ec]   ; lit@1c8c=0xc
+19a0: c0f84480   str.w    r8, [r0, #0x44]
+19a4: f358       ldr      r3, [r6, r3]   ; imm=0xc
+19a6: 0320       movs     r0, #3
+19a8: 9847       blx      r3   ; CALL ('gotentry', 12, 'app_db_get_rt_data')
+19aa: b94b       ldr      r3, [pc, #0x2e4]   ; lit@1c90=0x48
+19ac: 8046       mov      r8, r0
+19ae: f358       ldr      r3, [r6, r3]   ; imm=0x48
+19b0: 48f21500   movw     r0, #0x8015
+19b4: 0793       str      r3, [sp, #0x1c]
+19b6: 9847       blx      r3   ; CALL ('gotentry', 72, 'app_db_get_setting_data')
+19b8: 0021       movs     r1, #0
+19ba: 0890       str      r0, [sp, #0x20]
+19bc: 069b       ldr      r3, [sp, #0x18]
+19be: 2846       mov      r0, r5
+19c0: 98f80280   ldrb.w   r8, [r8, #2]
+19c4: 9847       blx      r3
+19c6: 089b       ldr      r3, [sp, #0x20]
+19c8: 8246       mov      sl, r0
+19ca: 9979       ldrb     r1, [r3, #6]
+19cc: 4145       cmp      r1, r8
+19ce: 28bf       it       hs
+19d0: 4146       movhs    r1, r8
+19d2: c847       blx      sb   ; CALL sub_1615
+19d4: 4ff09809   mov.w    sb, #0x98
+19d8: 0222       movs     r2, #2
+19da: 3623       movs     r3, #0x36
+19dc: 5046       mov      r0, sl
+19de: 2946       mov      r1, r5
+19e0: cdf80090   str.w    sb, [sp]
+19e4: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+19e6: 4946       mov      r1, sb
+19e8: 3846       mov      r0, r7
+19ea: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+19ec: 0021       movs     r1, #0
+19ee: c0f848a0   str.w    sl, [r0, #0x48]
+19f2: 049b       ldr      r3, [sp, #0x10]
+19f4: 2846       mov      r0, r5
+19f6: 9847       blx      r3
+19f8: 089b       ldr      r3, [sp, #0x20]
+19fa: 8246       mov      sl, r0
+19fc: 9879       ldrb     r0, [r3, #6]
+19fe: 08eb8808   add.w    r8, r8, r8, lsl #2
+1a02: b8fbf0f0   udiv     r0, r8, r0
+1a06: a34b       ldr      r3, [pc, #0x28c]   ; lit@1c94=0xfffff26b
+1a08: 0528       cmp      r0, #5
+1a0a: a8bf       it       ge
+1a0c: 0520       movge    r0, #5
+1a0e: 7b44       add      r3, pc
+1a10: 9847       blx      r3   ; CALL sub_0c7d
+1a12: 039b       ldr      r3, [sp, #0xc]
+1a14: 0146       mov      r1, r0
+1a16: 5046       mov      r0, sl
+1a18: 9847       blx      r3
+1a1a: 4e23       movs     r3, #0x4e
+1a1c: 0122       movs     r2, #1
+1a1e: 0093       str      r3, [sp]
+1a20: 2946       mov      r1, r5
+1a22: e823       movs     r3, #0xe8
+1a24: 5046       mov      r0, sl
+1a26: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1a28: 4946       mov      r1, sb
+1a2a: 3846       mov      r0, r7
+1a2c: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1a2e: 0021       movs     r1, #0
+1a30: c0f84ca0   str.w    sl, [r0, #0x4c]
+1a34: 049b       ldr      r3, [sp, #0x10]
+1a36: 2846       mov      r0, r5
+1a38: 9847       blx      r3
+1a3a: 974b       ldr      r3, [pc, #0x25c]   ; lit@1c98=0x8c
+1a3c: 8046       mov      r8, r0
+1a3e: f358       ldr      r3, [r6, r3]   ; imm=0x8c
+1a40: 9847       blx      r3   ; CALL ('gotentry', 140, 'app_get_battery')
+1a42: 1423       movs     r3, #0x14
+1a44: b0fbf3f0   udiv     r0, r0, r3
+1a48: 944b       ldr      r3, [pc, #0x250]   ; lit@1c9c=0xfffff39d; imm=0x14
+1a4a: c0b2       uxtb     r0, r0
+1a4c: 7b44       add      r3, pc
+1a4e: 9847       blx      r3   ; CALL sub_0ded
+1a50: 039b       ldr      r3, [sp, #0xc]
+1a52: 0146       mov      r1, r0
+1a54: 4046       mov      r0, r8
+1a56: 9847       blx      r3
+1a58: 4423       movs     r3, #0x44
+1a5a: 0122       movs     r2, #1
+1a5c: 4046       mov      r0, r8
+1a5e: 0093       str      r3, [sp]
+1a60: 2946       mov      r1, r5
+1a62: 8a23       movs     r3, #0x8a
+1a64: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1a66: 4946       mov      r1, sb
+1a68: 3846       mov      r0, r7
+1a6a: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1a6c: 079b       ldr      r3, [sp, #0x1c]
+1a6e: c0f84080   str.w    r8, [r0, #0x40]
+1a72: 48f21600   movw     r0, #0x8016
+1a76: 9847       blx      r3
+1a78: 0021       movs     r1, #0
+1a7a: 049b       ldr      r3, [sp, #0x10]
+1a7c: 8046       mov      r8, r0
+1a7e: 2846       mov      r0, r5
+1a80: 9847       blx      r3
+1a82: 874b       ldr      r3, [pc, #0x21c]   ; lit@1ca0=0xcc
+1a84: 0746       mov      r7, r0   ; -> 'ex00712'
+1a86: f358       ldr      r3, [r6, r3]   ; imm=0xcc
+1a88: 9847       blx      r3   ; CALL ('gotentry', 204, 'app_get_weather')
+1a8a: 90f91530   ldrsb.w  r3, [r0, #0x15]
+1a8e: 002b       cmp      r3, #0
+1a90: 00f3b181   bgt.w    #0x1df6
+1a94: 8349       ldr      r1, [pc, #0x20c]   ; lit@1ca4=0x1424
+1a96: 7944       add      r1, pc
+1a98: 3846       mov      r0, r7
+1a9a: 039b       ldr      r3, [sp, #0xc]
+1a9c: 9847       blx      r3
+1a9e: 40f25913   movw     r3, #0x159
+1aa2: dff80492   ldr.w    sb, [pc, #0x204]   ; lit@1ca8=0x1af2; imm=0x98
+1aa6: 0122       movs     r2, #1
+1aa8: f944       add      sb, pc
+1aaa: 3846       mov      r0, r7
+1aac: 0093       str      r3, [sp]
+1aae: 2946       mov      r1, r5
+1ab0: fb23       movs     r3, #0xfb
+1ab2: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1ab4: 9821       movs     r1, #0x98
+1ab6: 4846       mov      r0, sb
+1ab8: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1aba: 079b       ldr      r3, [sp, #0x1c]
+1abc: 0765       str      r7, [r0, #0x50]
+1abe: 48f21600   movw     r0, #0x8016
+1ac2: 9847       blx      r3
+1ac4: 0021       movs     r1, #0
+1ac6: 0890       str      r0, [sp, #0x20]
+1ac8: 069b       ldr      r3, [sp, #0x18]
+1aca: 2846       mov      r0, r5
+1acc: 9847       blx      r3
+1ace: 0021       movs     r1, #0
+1ad0: 049b       ldr      r3, [sp, #0x10]
+1ad2: 0746       mov      r7, r0
+1ad4: 2846       mov      r0, r5
+1ad6: 9847       blx      r3
+1ad8: 744b       ldr      r3, [pc, #0x1d0]   ; lit@1cac=0x922
+1ada: 8046       mov      r8, r0
+1adc: 7b44       add      r3, pc
+1ade: 1946       mov      r1, r3
+1ae0: 0793       str      r3, [sp, #0x1c]
+1ae2: 039b       ldr      r3, [sp, #0xc]   ; -> 2402 '/dynamic_app/watchface/ex00712/ezip/ex00712_c7_num12x20_a.bin'
+1ae4: 9847       blx      r3
+1ae6: 40f25913   movw     r3, #0x159
+1aea: 0122       movs     r2, #1
+1aec: 0093       str      r3, [sp]
+1aee: 2946       mov      r1, r5
+1af0: 4ff49173   mov.w    r3, #0x122
+1af4: 4046       mov      r0, r8
+1af6: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1af8: 0021       movs     r1, #0
+1afa: 049b       ldr      r3, [sp, #0x10]
+1afc: 2846       mov      r0, r5
+1afe: 9847       blx      r3
+1b00: 0799       ldr      r1, [sp, #0x1c]
+1b02: 039b       ldr      r3, [sp, #0xc]
+1b04: 8246       mov      sl, r0
+1b06: 9847       blx      r3
+1b08: 0023       movs     r3, #0
+1b0a: 1322       movs     r2, #0x13
+1b0c: 0093       str      r3, [sp]
+1b0e: 4146       mov      r1, r8
+1b10: 0223       movs     r3, #2
+1b12: 5046       mov      r0, sl
+1b14: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1b16: 9821       movs     r1, #0x98
+1b18: 4846       mov      r0, sb
+1b1a: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b1c: 9821       movs     r1, #0x98
+1b1e: c0f85880   str.w    r8, [r0, #0x58]
+1b22: 4846       mov      r0, sb
+1b24: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b26: 624b       ldr      r3, [pc, #0x188]   ; lit@1cb0=0x64
+1b28: c0f85ca0   str.w    sl, [r0, #0x5c]
+1b2c: f358       ldr      r3, [r6, r3]   ; imm=0x64
+1b2e: 1120       movs     r0, #0x11
+1b30: 9847       blx      r3   ; CALL ('gotentry', 100, 'app_db_get_device_status')
+1b32: 604b       ldr      r3, [pc, #0x180]   ; lit@1cb4=0xc8
+1b34: 8146       mov      sb, r0   ; -> 'ex00712'
+1b36: f658       ldr      r6, [r6, r3]
+1b38: 0028       cmp      r0, #0
+1b3a: 40f06381   bne.w    #0x1e04
+1b3e: 0146       mov      r1, r0
+1b40: 4046       mov      r0, r8
+1b42: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+1b44: 4946       mov      r1, sb
+1b46: 5046       mov      r0, sl
+1b48: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+1b4a: 0121       movs     r1, #1
+1b4c: 3846       mov      r0, r7
+1b4e: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+1b50: 594e       ldr      r6, [pc, #0x164]   ; lit@1cb8=0x1a46; GOT[0xc8]=lv_obj_set_hidden
+1b52: 9821       movs     r1, #0x98
+1b54: 7e44       add      r6, pc
+1b56: 3046       mov      r0, r6
+1b58: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b5a: 069b       ldr      r3, [sp, #0x18]
+1b5c: 4765       str      r7, [r0, #0x54]
+1b5e: 0021       movs     r1, #0
+1b60: 2846       mov      r0, r5
+1b62: 9847       blx      r3
+1b64: 059b       ldr      r3, [sp, #0x14]
+1b66: 0746       mov      r7, r0
+1b68: 1988       ldrh     r1, [r3]
+1b6a: 544b       ldr      r3, [pc, #0x150]   ; lit@1cbc=0xfffffaa5
+1b6c: 7b44       add      r3, pc
+1b6e: 9847       blx      r3   ; CALL sub_1615
+1b70: 40f25913   movw     r3, #0x159
+1b74: 0122       movs     r2, #1
+1b76: 0093       str      r3, [sp]
+1b78: 2946       mov      r1, r5
+1b7a: 8123       movs     r3, #0x81
+1b7c: 3846       mov      r0, r7
+1b7e: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1b80: 9821       movs     r1, #0x98
+1b82: 3046       mov      r0, r6
+1b84: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b86: 9821       movs     r1, #0x98
+1b88: c0f88470   str.w    r7, [r0, #0x84]
+1b8c: 3046       mov      r0, r6
+1b8e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b90: 9821       movs     r1, #0x98
+1b92: 0568       ldr      r5, [r0]
+1b94: 3046       mov      r0, r6
+1b96: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1b98: 049b       ldr      r3, [sp, #0x10]
+1b9a: 0746       mov      r7, r0
+1b9c: 0021       movs     r1, #0
+1b9e: 2846       mov      r0, r5
+1ba0: 9847       blx      r3
+1ba2: 9821       movs     r1, #0x98
+1ba4: 7862       str      r0, [r7, #0x24]
+1ba6: 3046       mov      r0, r6
+1ba8: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1baa: 049b       ldr      r3, [sp, #0x10]
+1bac: 0746       mov      r7, r0
+1bae: 0021       movs     r1, #0
+1bb0: 2846       mov      r0, r5
+1bb2: 9847       blx      r3
+1bb4: 9821       movs     r1, #0x98
+1bb6: b862       str      r0, [r7, #0x28]
+1bb8: 3046       mov      r0, r6
+1bba: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bbc: 049b       ldr      r3, [sp, #0x10]
+1bbe: 0746       mov      r7, r0
+1bc0: 0021       movs     r1, #0
+1bc2: 2846       mov      r0, r5
+1bc4: 9847       blx      r3
+1bc6: 9821       movs     r1, #0x98
+1bc8: f862       str      r0, [r7, #0x2c]
+1bca: 3046       mov      r0, r6
+1bcc: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bce: 3c49       ldr      r1, [pc, #0xf0]   ; lit@1cc0=0x1913
+1bd0: 039b       ldr      r3, [sp, #0xc]
+1bd2: 7944       add      r1, pc
+1bd4: 406a       ldr      r0, [r0, #0x24]
+1bd6: 9847       blx      r3
+1bd8: 9821       movs     r1, #0x98
+1bda: 3046       mov      r0, r6
+1bdc: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bde: 3949       ldr      r1, [pc, #0xe4]   ; lit@1cc4=0x1940
+1be0: 039b       ldr      r3, [sp, #0xc]
+1be2: 7944       add      r1, pc
+1be4: 806a       ldr      r0, [r0, #0x28]
+1be6: 9847       blx      r3
+1be8: 9821       movs     r1, #0x98
+1bea: 3046       mov      r0, r6
+1bec: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1bee: 3649       ldr      r1, [pc, #0xd8]   ; lit@1cc8=0x196c
+1bf0: 039b       ldr      r3, [sp, #0xc]
+1bf2: 7944       add      r1, pc
+1bf4: c06a       ldr      r0, [r0, #0x2c]
+1bf6: 9847       blx      r3
+1bf8: 049b       ldr      r3, [sp, #0x10]
+1bfa: 0021       movs     r1, #0
+1bfc: 2846       mov      r0, r5
+1bfe: 9847       blx      r3
+1c00: 0024       movs     r4, #0
+1c02: 0646       mov      r6, r0   ; -> 'ex00712'
+1c04: 3149       ldr      r1, [pc, #0xc4]   ; lit@1ccc=0x18a1
+1c06: 039b       ldr      r3, [sp, #0xc]
+1c08: 7944       add      r1, pc
+1c0a: 9847       blx      r3
+1c0c: 3046       mov      r0, r6
+1c0e: 2246       mov      r2, r4
+1c10: 2946       mov      r1, r5
+1c12: 2346       mov      r3, r4
+1c14: 0094       str      r4, [sp]
+1c16: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1c18: 2d4b       ldr      r3, [pc, #0xb4]   ; lit@1cd0=0xfffff3cb
+1c1a: 7b44       add      r3, pc
+1c1c: 9847       blx      r3   ; CALL sub_0fe9
+1c1e: 2d4b       ldr      r3, [pc, #0xb4]   ; lit@1cd4=0xfffff259
+1c20: 7b44       add      r3, pc
+1c22: 9847       blx      r3   ; CALL sub_0e7d
+1c24: 2046       mov      r0, r4
+1c26: 0bb0       add      sp, #0x2c
+1c28: bde8f08f   pop.w    {r4, r5, r6, r7, r8, sb, sl, fp, pc}
+1c2c: 9f86       strh     r7, [r3, #0x34]
+1c2e: 0100       movs     r1, r0
+1c30: 4a1f       subs     r2, r1, #5
+1c32: 0000       movs     r0, r0
+1c34: ba1e       subs     r2, r7, #2
+1c36: 0000       movs     r0, r0
+1c38: a400       lsls     r4, r4, #2
+1c3a: 0000       movs     r0, r0
+1c3c: 8400       lsls     r4, r0, #2
+1c3e: 0000       movs     r0, r0
+1c40: c400       lsls     r4, r0, #3
+1c42: 0000       movs     r0, r0
+1c44: b800       lsls     r0, r7, #2
+1c46: 0000       movs     r0, r0
+1c48: 491d       adds     r1, r1, #5
+1c4a: 0000       movs     r0, r0
+1c4c: 1c00       movs     r4, r3
+1c4e: 0000       movs     r0, r0
+1c50: a800       lsls     r0, r5, #2
+1c52: 0000       movs     r0, r0
+1c54: 9000       lsls     r0, r2, #2
+1c56: 0000       movs     r0, r0
+1c58: 1400       movs     r4, r2
+1c5a: 0000       movs     r0, r0
+1c5c: 7000       lsls     r0, r6, #1
+1c5e: 0000       movs     r0, r0
+1c60: 2bf4ffff   bl       #0xffc2dc62   ; CALL sub_-3d239e
+1c64: c01d       adds     r0, r0, #7
+1c66: 0000       movs     r0, r0
+1c68: 21f4ffff   bl       #0xffc23c6a   ; CALL sub_-3dc396
+1c6c: cbf3ffff   bl       #0x3cdc6e   ; CALL sub_3cdc6e
+1c70: 341d       adds     r4, r6, #4
+1c72: 0000       movs     r0, r0
+1c74: 77f2ffff   bl       #0x279c76   ; CALL sub_279c76
+1c78: 2df4ffff   bl       #0xffc2fc7a   ; CALL sub_-3d0386
+1c7c: 53f4ffff   bl       #0xffc55c7e   ; CALL sub_-3aa382
+1c80: bc00       lsls     r4, r7, #2
+1c82: 0000       movs     r0, r0
+1c84: 5000       lsls     r0, r2, #1
+1c86: 0000       movs     r0, r0
+1c88: 8ffcffff   stc2     p15, c15, [pc], {0xff}
+1c8c: 0c00       movs     r4, r1
+1c8e: 0000       movs     r0, r0
+1c90: 4800       lsls     r0, r1, #1
+1c92: 0000       movs     r0, r0
+1c94: 6bf2ffff   bl       #0x26dc96   ; CALL sub_26dc96
+1c98: 8c00       lsls     r4, r1, #2
+1c9a: 0000       movs     r0, r0
+1c9c: 9df3ffff   bl       #0x39fc9e   ; CALL sub_39fc9e
+1ca0: cc00       lsls     r4, r1, #3
+1ca2: 0000       movs     r0, r0
+1ca4: 2414       asrs     r4, r4, #0x10
+1ca6: 0000       movs     r0, r0
+1ca8: f21a       subs     r2, r6, r3
+1caa: 0000       movs     r0, r0
+1cac: 2209       lsrs     r2, r4, #4
+1cae: 0000       movs     r0, r0
+1cb0: 6400       lsls     r4, r4, #1
+1cb2: 0000       movs     r0, r0
+1cb4: c800       lsls     r0, r1, #3
+1cb6: 0000       movs     r0, r0
+1cb8: 461a       subs     r6, r0, r1
+1cba: 0000       movs     r0, r0
+1cc0: 1319       adds     r3, r2, r4
+1cc2: 0000       movs     r0, r0
+1cc4: 4019       adds     r0, r0, r5
+1cc6: 0000       movs     r0, r0
+1cc8: 6c19       adds     r4, r5, r5
+1cca: 0000       movs     r0, r0
+1ccc: a118       adds     r1, r4, r2
+1cce: 0000       movs     r0, r0
+1cd0: cbf3ffff   bl       #0x3cdcd2   ; CALL sub_3cdcd2
+1cd4: 59f2ffff   bl       #0x25bcd6   ; CALL sub_25bcd6
+1cd8: 5748       ldr      r0, [pc, #0x15c]   ; lit@1e38=0x18b2
+1cda: b8f10c0f   cmp.w    r8, #0xc
+1cde: 88bf       it       hi
+1ce0: a8f10c08   subhi.w  r8, r8, #0xc
+1ce4: 4ff09801   mov.w    r1, #0x98
+1ce8: 7844       add      r0, pc
+1cea: 88bf       it       hi
+1cec: 5ffa88f8   uxtbhi.w r8, r8
+1cf0: a047       blx      r4
+1cf2: 80f89080   strb.w   r8, [r0, #0x90]
+1cf6: 66e5       b        #0x17c6
+1cf8: 2846       mov      r0, r5
+1cfa: a047       blx      r4
+1cfc: 9821       movs     r1, #0x98
+1cfe: d0f80480   ldr.w    r8, [r0, #4]
+1d02: 2846       mov      r0, r5
+1d04: a047       blx      r4
+1d06: 0a23       movs     r3, #0xa
+1d08: 90f89000   ldrb.w   r0, [r0, #0x90]
+1d0c: b0fbf3f0   udiv     r0, r0, r3
+1d10: 4a4b       ldr      r3, [pc, #0x128]   ; lit@1e3c=0xffffeeeb; imm=0xa
+1d12: 7b44       add      r3, pc
+1d14: 9847       blx      r3   ; CALL sub_0c01
+1d16: 0146       mov      r1, r0
+1d18: 4046       mov      r0, r8
+1d1a: 8fe5       b        #0x183c
+1d1c: 9847       blx      r3
+1d1e: 9821       movs     r1, #0x98
+1d20: e0b1       cbz      r0, #0x1d5c
+1d22: 2846       mov      r0, r5
+1d24: a047       blx      r4
+1d26: 0a22       movs     r2, #0xa
+1d28: 3979       ldrb     r1, [r7, #4]
+1d2a: 0990       str      r0, [sp, #0x24]
+1d2c: b1fbf2f0   udiv     r0, r1, r2
+1d30: 02fb1010   mls      r0, r2, r0, r1
+1d34: 424a       ldr      r2, [pc, #0x108]   ; lit@1e40=0xffffeec5; imm=0xa
+1d36: c0b2       uxtb     r0, r0
+1d38: 7a44       add      r2, pc
+1d3a: 9047       blx      r2   ; CALL sub_0c01
+1d3c: 099b       ldr      r3, [sp, #0x24]
+1d3e: 0146       mov      r1, r0
+1d40: 9868       ldr      r0, [r3, #8]
+1d42: 039b       ldr      r3, [sp, #0xc]
+1d44: 9847       blx      r3
+1d46: 9821       movs     r1, #0x98
+1d48: 2846       mov      r0, r5
+1d4a: a047       blx      r4
+1d4c: da23       movs     r3, #0xda
+1d4e: 0093       str      r3, [sp]
+1d50: 4246       mov      r2, r8
+1d52: 40f23513   movw     r3, #0x135
+1d56: 4946       mov      r1, sb
+1d58: 8068       ldr      r0, [r0, #8]
+1d5a: 7be5       b        #0x1854
+1d5c: 2846       mov      r0, r5
+1d5e: a047       blx      r4
+1d60: 8368       ldr      r3, [r0, #8]
+1d62: 9821       movs     r1, #0x98
+1d64: 2846       mov      r0, r5
+1d66: 0993       str      r3, [sp, #0x24]
+1d68: a047       blx      r4
+1d6a: 0a22       movs     r2, #0xa
+1d6c: 90f89010   ldrb.w   r1, [r0, #0x90]
+1d70: b1fbf2f0   udiv     r0, r1, r2
+1d74: 02fb1010   mls      r0, r2, r0, r1
+1d78: 324a       ldr      r2, [pc, #0xc8]   ; lit@1e44=0xffffee81; imm=0xa
+1d7a: c0b2       uxtb     r0, r0
+1d7c: 7a44       add      r2, pc
+1d7e: 9047       blx      r2   ; CALL sub_0c01
+1d80: 099b       ldr      r3, [sp, #0x24]
+1d82: 0146       mov      r1, r0
+1d84: 1846       mov      r0, r3
+1d86: dce7       b        #0x1d42
+1d88: 9821       movs     r1, #0x98
+1d8a: 2846       mov      r0, r5
+1d8c: a047       blx      r4
+1d8e: 0a23       movs     r3, #0xa
+1d90: 8046       mov      r8, r0
+1d92: 7879       ldrb     r0, [r7, #5]
+1d94: b0fbf3f0   udiv     r0, r0, r3
+1d98: 079b       ldr      r3, [sp, #0x1c]   ; imm=0xa
+1d9a: 9847       blx      r3
+1d9c: 039b       ldr      r3, [sp, #0xc]
+1d9e: 0146       mov      r1, r0
+1da0: d8f80c00   ldr.w    r0, [r8, #0xc]
+1da4: 9847       blx      r3
+1da6: 9821       movs     r1, #0x98
+1da8: 2846       mov      r0, r5
+1daa: a047       blx      r4
+1dac: da23       movs     r3, #0xda
+1dae: 0093       str      r3, [sp]
+1db0: 0122       movs     r2, #1
+1db2: 4ff4af73   mov.w    r3, #0x15e
+1db6: 4946       mov      r1, sb
+1db8: c068       ldr      r0, [r0, #0xc]
+1dba: 4be5       b        #0x1854
+1dbc: 9821       movs     r1, #0x98
+1dbe: 2846       mov      r0, r5
+1dc0: a047       blx      r4
+1dc2: 0a23       movs     r3, #0xa
+1dc4: 7a79       ldrb     r2, [r7, #5]
+1dc6: 8046       mov      r8, r0
+1dc8: b2fbf3f0   udiv     r0, r2, r3
+1dcc: 03fb1020   mls      r0, r3, r0, r2
+1dd0: 089b       ldr      r3, [sp, #0x20]   ; imm=0xa
+1dd2: c0b2       uxtb     r0, r0
+1dd4: 9847       blx      r3
+1dd6: 039b       ldr      r3, [sp, #0xc]
+1dd8: 0146       mov      r1, r0
+1dda: d8f81000   ldr.w    r0, [r8, #0x10]
+1dde: 9847       blx      r3
+1de0: 9821       movs     r1, #0x98
+1de2: 2846       mov      r0, r5
+1de4: a047       blx      r4
+1de6: da23       movs     r3, #0xda
+1de8: 0093       str      r3, [sp]
+1dea: 0122       movs     r2, #1
+1dec: 40f27513   movw     r3, #0x175
+1df0: 4946       mov      r1, sb
+1df2: 0069       ldr      r0, [r0, #0x10]
+1df4: 2ee5       b        #0x1854
+1df6: 144b       ldr      r3, [pc, #0x50]   ; lit@1e48=0xffffeec9; imm=0x175
+1df8: 98f80000   ldrb.w   r0, [r8]
+1dfc: 7b44       add      r3, pc
+1dfe: 9847       blx      r3   ; CALL sub_0cc9
+1e00: 0146       mov      r1, r0
+1e02: 49e6       b        #0x1a98
+1e04: 4046       mov      r0, r8
+1e06: 0121       movs     r1, #1
+1e08: b047       blx      r6
+1e0a: 5046       mov      r0, sl
+1e0c: 0121       movs     r1, #1
+1e0e: b047       blx      r6
+1e10: 3846       mov      r0, r7
+1e12: 0021       movs     r1, #0
+1e14: b047       blx      r6
+1e16: 089b       ldr      r3, [sp, #0x20]
+1e18: 3846       mov      r0, r7
+1e1a: 93f91710   ldrsb.w  r1, [r3, #0x17]
+1e1e: 0b4b       ldr      r3, [pc, #0x2c]   ; lit@1e4c=0xfffff539
+1e20: 7b44       add      r3, pc
+1e22: 9847       blx      r3   ; CALL sub_135d
+1e24: 40f25913   movw     r3, #0x159
+1e28: 0122       movs     r2, #1
+1e2a: 0093       str      r3, [sp]
+1e2c: 2946       mov      r1, r5
+1e2e: 4ff49173   mov.w    r3, #0x122
+1e32: 3846       mov      r0, r7
+1e34: d847       blx      fp   ; CALL ('gotentry', 28, 'lv_obj_align')
+1e36: 8be6       b        #0x1b50
+1e38: b218       adds     r2, r6, r2
+1e3a: 0000       movs     r0, r0
+1e3c: ebeeffff   mcr      p15, #7, pc, c11, c15, #7
+1e40: c5eeffff   mcr      p15, #6, pc, c5, c15, #7
+1e44: 81eeffff   mcr      p15, #4, pc, c1, c15, #7
+1e48: c9eeffff   mcr      p15, #6, pc, c9, c15, #7
+1e4c: 39f5ffff   bl       #0xffd3be4e   ; CALL sub_-2c41b2
+1e50: 2de9f04f   push.w   {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+1e54: fe4e       ldr      r6, [pc, #0x3f8]   ; lit@2250=0x17d0
+1e56: ff4b       ldr      r3, [pc, #0x3fc]   ; lit@2254=0x14
+1e58: 7e44       add      r6, pc
+1e5a: 87b0       sub      sp, #0x1c
+1e5c: 56f80380   ldr.w    r8, [r6, r3]
+1e60: 0020       movs     r0, #0
+1e62: c047       blx      r8   ; CALL ('gotentry', 20, 'service_get_current_time')
+1e64: fc4b       ldr      r3, [pc, #0x3f0]   ; lit@2258=0x70
+1e66: 0746       mov      r7, r0
+1e68: 56f80390   ldr.w    sb, [r6, r3]
+1e6c: c847       blx      sb   ; CALL ('gotentry', 112, 'app_get_time_mode')
+1e6e: 3d79       ldrb     r5, [r7, #4]
+1e70: 30b9       cbnz     r0, #0x1e80
+1e72: 002d       cmp      r5, #0
+1e74: 00f0ae81   beq.w    #0x21d4
+1e78: 0c2d       cmp      r5, #0xc
+1e7a: 01d9       bls      #0x1e80   ; CALL sub_1e80
+1e7c: 0c3d       subs     r5, #0xc
+1e7e: edb2       uxtb     r5, r5
+1e80: dff8d8a3   ldr.w    sl, [pc, #0x3d8]   ; lit@225c=0x1714
+1e84: f64b       ldr      r3, [pc, #0x3d8]   ; lit@2260=0xa4
+1e86: fa44       add      sl, pc
+1e88: 9821       movs     r1, #0x98
+1e8a: 5046       mov      r0, sl
+1e8c: f458       ldr      r4, [r6, r3]
+1e8e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1e90: 0028       cmp      r0, #0
+1e92: 77d0       beq      #0x1f84
+1e94: 9821       movs     r1, #0x98
+1e96: 5046       mov      r0, sl
+1e98: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1e9a: 90f89030   ldrb.w   r3, [r0, #0x90]
+1e9e: ab42       cmp      r3, r5
+1ea0: 26d0       beq      #0x1ef0
+1ea2: 9821       movs     r1, #0x98
+1ea4: 5046       mov      r0, sl
+1ea6: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1ea8: 0a22       movs     r2, #0xa
+1eaa: 90f89030   ldrb.w   r3, [r0, #0x90]
+1eae: b5fbf2f1   udiv     r1, r5, r2
+1eb2: b3fbf2f3   udiv     r3, r3, r2
+1eb6: 8b42       cmp      r3, r1
+1eb8: 03d0       beq      #0x1ec2
+1eba: ea4b       ldr      r3, [pc, #0x3a8]   ; lit@2264=0xfffff613
+1ebc: 0020       movs     r0, #0
+1ebe: 7b44       add      r3, pc
+1ec0: 9847       blx      r3   ; CALL sub_14d5
+1ec2: e948       ldr      r0, [pc, #0x3a4]   ; lit@2268=0x16d4
+1ec4: 9821       movs     r1, #0x98
+1ec6: 7844       add      r0, pc
+1ec8: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1eca: 0a22       movs     r2, #0xa
+1ecc: 90f89000   ldrb.w   r0, [r0, #0x90]
+1ed0: b5fbf2f1   udiv     r1, r5, r2
+1ed4: b0fbf2f3   udiv     r3, r0, r2
+1ed8: 02fb1151   mls      r1, r2, r1, r5
+1edc: 02fb1303   mls      r3, r2, r3, r0
+1ee0: c9b2       uxtb     r1, r1
+1ee2: dbb2       uxtb     r3, r3
+1ee4: 8b42       cmp      r3, r1
+1ee6: 03d0       beq      #0x1ef0
+1ee8: e04b       ldr      r3, [pc, #0x380]   ; lit@226c=0xfffff5e5
+1eea: 0120       movs     r0, #1
+1eec: 7b44       add      r3, pc
+1eee: 9847       blx      r3   ; CALL sub_14d5
+1ef0: dff87ca3   ldr.w    sl, [pc, #0x37c]   ; lit@2270=0x16a4; -> 359e 'ex00712'
+1ef4: 9821       movs     r1, #0x98
+1ef6: fa44       add      sl, pc
+1ef8: 5046       mov      r0, sl
+1efa: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1efc: 7b79       ldrb     r3, [r7, #5]
+1efe: 90f89120   ldrb.w   r2, [r0, #0x91]
+1f02: 9a42       cmp      r2, r3
+1f04: 28d0       beq      #0x1f58
+1f06: 9821       movs     r1, #0x98
+1f08: 5046       mov      r0, sl
+1f0a: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1f0c: 0a22       movs     r2, #0xa
+1f0e: 7979       ldrb     r1, [r7, #5]
+1f10: 90f89130   ldrb.w   r3, [r0, #0x91]
+1f14: b1fbf2f1   udiv     r1, r1, r2
+1f18: b3fbf2f3   udiv     r3, r3, r2
+1f1c: 8b42       cmp      r3, r1
+1f1e: 03d0       beq      #0x1f28
+1f20: d44b       ldr      r3, [pc, #0x350]   ; lit@2274=0xfffff5ad
+1f22: 0220       movs     r0, #2
+1f24: 7b44       add      r3, pc
+1f26: 9847       blx      r3   ; CALL sub_14d5
+1f28: d348       ldr      r0, [pc, #0x34c]   ; lit@2278=0x166e
+1f2a: 9821       movs     r1, #0x98
+1f2c: 7844       add      r0, pc
+1f2e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1f30: 0a22       movs     r2, #0xa
+1f32: 7b79       ldrb     r3, [r7, #5]
+1f34: 90f89100   ldrb.w   r0, [r0, #0x91]
+1f38: b3fbf2f1   udiv     r1, r3, r2
+1f3c: 02fb1131   mls      r1, r2, r1, r3
+1f40: b0fbf2f3   udiv     r3, r0, r2
+1f44: 02fb1303   mls      r3, r2, r3, r0
+1f48: c9b2       uxtb     r1, r1
+1f4a: dbb2       uxtb     r3, r3
+1f4c: 8b42       cmp      r3, r1
+1f4e: 03d0       beq      #0x1f58
+1f50: ca4b       ldr      r3, [pc, #0x328]   ; lit@227c=0xfffff57d
+1f52: 0320       movs     r0, #3
+1f54: 7b44       add      r3, pc
+1f56: 9847       blx      r3   ; CALL sub_14d5
+1f58: dff824a3   ldr.w    sl, [pc, #0x324]   ; lit@2280=0x163c; -> 359e 'ex00712'
+1f5c: 9821       movs     r1, #0x98
+1f5e: fa44       add      sl, pc
+1f60: 5046       mov      r0, sl
+1f62: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1f64: 3b68       ldr      r3, [r7]
+1f66: c0f88c30   str.w    r3, [r0, #0x8c]
+1f6a: 7b68       ldr      r3, [r7, #4]
+1f6c: c0f89030   str.w    r3, [r0, #0x90]
+1f70: bb68       ldr      r3, [r7, #8]
+1f72: c0f89430   str.w    r3, [r0, #0x94]
+1f76: c847       blx      sb   ; CALL ('gotentry', 112, 'app_get_time_mode')
+1f78: 20b9       cbnz     r0, #0x1f84
+1f7a: 9821       movs     r1, #0x98
+1f7c: 5046       mov      r0, sl
+1f7e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1f80: 80f89050   strb.w   r5, [r0, #0x90]
+1f84: 0020       movs     r0, #0
+1f86: c047       blx      r8   ; CALL ('gotentry', 20, 'service_get_current_time')
+1f88: be4d       ldr      r5, [pc, #0x2f8]   ; lit@2284=0x160e
+1f8a: 8246       mov      sl, r0   ; -> 'ex00712'
+1f8c: 7d44       add      r5, pc
+1f8e: 9821       movs     r1, #0x98
+1f90: 2846       mov      r0, r5
+1f92: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1f94: 4ff00a08   mov.w    r8, #0xa
+1f98: 0746       mov      r7, r0
+1f9a: dff8ec92   ldr.w    sb, [pc, #0x2ec]   ; lit@2288=0xffffeb63; GOT[0x70]=app_get_time_mode
+1f9e: 9af80300   ldrb.w   r0, [sl, #3]
+1fa2: f944       add      sb, pc
+1fa4: b0fbf8f0   udiv     r0, r0, r8
+1fa8: c847       blx      sb   ; CALL sub_0b09
+1faa: b84b       ldr      r3, [pc, #0x2e0]   ; lit@228c=0xb8
+1fac: 0146       mov      r1, r0
+1fae: f358       ldr      r3, [r6, r3]   ; imm=0xb8
+1fb0: b86b       ldr      r0, [r7, #0x38]
+1fb2: 0293       str      r3, [sp, #8]
+1fb4: 9847       blx      r3   ; CALL ('gotentry', 184, 'lv_img_set_src')
+1fb6: 9821       movs     r1, #0x98
+1fb8: 2846       mov      r0, r5
+1fba: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1fbc: 9af80330   ldrb.w   r3, [sl, #3]
+1fc0: 8346       mov      fp, r0
+1fc2: b3fbf8f0   udiv     r0, r3, r8
+1fc6: 08fb1030   mls      r0, r8, r0, r3
+1fca: c0b2       uxtb     r0, r0
+1fcc: c847       blx      sb   ; CALL sub_0b09
+1fce: 029b       ldr      r3, [sp, #8]
+1fd0: 0146       mov      r1, r0
+1fd2: dbf83c00   ldr.w    r0, [fp, #0x3c]
+1fd6: 9847       blx      r3
+1fd8: 9821       movs     r1, #0x98
+1fda: 2846       mov      r0, r5
+1fdc: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1fde: ac4b       ldr      r3, [pc, #0x2b0]   ; lit@2290=0xffffedab
+1fe0: 8046       mov      r8, r0
+1fe2: 7b44       add      r3, pc
+1fe4: 9af80a00   ldrb.w   r0, [sl, #0xa]
+1fe8: 9847       blx      r3   ; CALL sub_0d91
+1fea: 029b       ldr      r3, [sp, #8]
+1fec: 0146       mov      r1, r0
+1fee: d8f83400   ldr.w    r0, [r8, #0x34]
+1ff2: 9847       blx      r3
+1ff4: 9821       movs     r1, #0x98
+1ff6: 2846       mov      r0, r5
+1ff8: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+1ffa: a64b       ldr      r3, [pc, #0x298]   ; lit@2294=0xffffed33
+1ffc: 8046       mov      r8, r0
+1ffe: 7b44       add      r3, pc
+2000: 9af80a00   ldrb.w   r0, [sl, #0xa]
+2004: 9847       blx      r3   ; CALL sub_0d35
+2006: 029b       ldr      r3, [sp, #8]
+2008: 0146       mov      r1, r0
+200a: d8f83000   ldr.w    r0, [r8, #0x30]
+200e: 9847       blx      r3
+2010: a14b       ldr      r3, [pc, #0x284]   ; lit@2298=0xbc
+2012: f358       ldr      r3, [r6, r3]   ; imm=0xbc
+2014: 9847       blx      r3   ; CALL ('gotentry', 188, 'app_get_today_sport')
+2016: 9821       movs     r1, #0x98
+2018: d0f80080   ldr.w    r8, [r0]
+201c: 2846       mov      r0, r5
+201e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2020: 8a49       ldr      r1, [pc, #0x228]   ; lit@224c=0x1869f
+2022: 406c       ldr      r0, [r0, #0x44]
+2024: 4145       cmp      r1, r8
+2026: 28bf       it       hs
+2028: 4146       movhs    r1, r8
+202a: dff87082   ldr.w    r8, [pc, #0x270]   ; lit@229c=0xfffff5e3
+202e: f844       add      r8, pc
+2030: c047       blx      r8   ; CALL sub_1615
+2032: 9821       movs     r1, #0x98
+2034: 2846       mov      r0, r5
+2036: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2038: 9821       movs     r1, #0x98
+203a: d0f84490   ldr.w    sb, [r0, #0x44]
+203e: 2846       mov      r0, r5
+2040: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2042: 40f22713   movw     r3, #0x127
+2046: dff858c2   ldr.w    ip, [pc, #0x258]   ; lit@22a0=0x1c
+204a: 0093       str      r3, [sp]
+204c: 56f80c70   ldr.w    r7, [r6, ip]
+2050: 0122       movs     r2, #1
+2052: 0168       ldr      r1, [r0]
+2054: 40f21713   movw     r3, #0x117
+2058: 4846       mov      r0, sb
+205a: 0397       str      r7, [sp, #0xc]
+205c: b847       blx      r7   ; CALL ('gotentry', 28, 'lv_obj_align')
+205e: 914b       ldr      r3, [pc, #0x244]   ; lit@22a4=0xc
+2060: 0320       movs     r0, #3
+2062: f358       ldr      r3, [r6, r3]   ; imm=0xc
+2064: 9847       blx      r3   ; CALL ('gotentry', 12, 'app_db_get_rt_data')
+2066: 904b       ldr      r3, [pc, #0x240]   ; lit@22a8=0x48
+2068: 8146       mov      sb, r0
+206a: f358       ldr      r3, [r6, r3]   ; imm=0x48
+206c: 48f21500   movw     r0, #0x8015
+2070: 0493       str      r3, [sp, #0x10]
+2072: 9847       blx      r3   ; CALL ('gotentry', 72, 'app_db_get_setting_data')
+2074: 9821       movs     r1, #0x98
+2076: 0590       str      r0, [sp, #0x14]
+2078: 2846       mov      r0, r5
+207a: 99f80290   ldrb.w   sb, [sb, #2]
+207e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2080: 059b       ldr      r3, [sp, #0x14]
+2082: 806c       ldr      r0, [r0, #0x48]
+2084: 9979       ldrb     r1, [r3, #6]
+2086: 4945       cmp      r1, sb
+2088: 28bf       it       hs
+208a: 4946       movhs    r1, sb
+208c: c047       blx      r8   ; CALL sub_1615
+208e: 9821       movs     r1, #0x98
+2090: 2846       mov      r0, r5
+2092: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2094: 4ff09808   mov.w    r8, #0x98
+2098: d0f848b0   ldr.w    fp, [r0, #0x48]
+209c: 9821       movs     r1, #0x98
+209e: 2846       mov      r0, r5
+20a0: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+20a2: cdf80080   str.w    r8, [sp]
+20a6: 0222       movs     r2, #2
+20a8: 3623       movs     r3, #0x36
+20aa: 0168       ldr      r1, [r0]
+20ac: 039f       ldr      r7, [sp, #0xc]   ; GOT[0x1c]=lv_obj_align
+20ae: 5846       mov      r0, fp
+20b0: b847       blx      r7
+20b2: 4146       mov      r1, r8
+20b4: 2846       mov      r0, r5
+20b6: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+20b8: 059b       ldr      r3, [sp, #0x14]
+20ba: 8346       mov      fp, r0
+20bc: 9879       ldrb     r0, [r3, #6]
+20be: 09eb8909   add.w    sb, sb, sb, lsl #2
+20c2: b9fbf0f0   udiv     r0, sb, r0
+20c6: 794b       ldr      r3, [pc, #0x1e4]   ; lit@22ac=0xffffebab
+20c8: 0528       cmp      r0, #5
+20ca: a8bf       it       ge
+20cc: 0520       movge    r0, #5
+20ce: 7b44       add      r3, pc
+20d0: 9847       blx      r3   ; CALL sub_0c7d
+20d2: 029b       ldr      r3, [sp, #8]
+20d4: 0146       mov      r1, r0
+20d6: dbf84c00   ldr.w    r0, [fp, #0x4c]
+20da: 9847       blx      r3
+20dc: 4146       mov      r1, r8
+20de: 2846       mov      r0, r5
+20e0: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+20e2: 4146       mov      r1, r8
+20e4: d0f84c90   ldr.w    sb, [r0, #0x4c]
+20e8: 2846       mov      r0, r5
+20ea: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+20ec: 4e23       movs     r3, #0x4e
+20ee: 0093       str      r3, [sp]
+20f0: 0122       movs     r2, #1
+20f2: e823       movs     r3, #0xe8
+20f4: 0168       ldr      r1, [r0]
+20f6: 039f       ldr      r7, [sp, #0xc]
+20f8: 4846       mov      r0, sb
+20fa: b847       blx      r7
+20fc: 4146       mov      r1, r8
+20fe: 2846       mov      r0, r5
+2100: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2102: 6b4b       ldr      r3, [pc, #0x1ac]   ; lit@22b0=0x8c
+2104: d0f84090   ldr.w    sb, [r0, #0x40]
+2108: f358       ldr      r3, [r6, r3]   ; imm=0x8c
+210a: 9847       blx      r3   ; CALL ('gotentry', 140, 'app_get_battery')
+210c: 1423       movs     r3, #0x14
+210e: b0fbf3f0   udiv     r0, r0, r3
+2112: 684b       ldr      r3, [pc, #0x1a0]   ; lit@22b4=0xffffecd3; imm=0x14
+2114: c0b2       uxtb     r0, r0
+2116: 7b44       add      r3, pc
+2118: 9847       blx      r3   ; CALL sub_0ded
+211a: 029b       ldr      r3, [sp, #8]
+211c: 0146       mov      r1, r0
+211e: 4846       mov      r0, sb
+2120: 9847       blx      r3
+2122: 049b       ldr      r3, [sp, #0x10]
+2124: 48f21600   movw     r0, #0x8016
+2128: 9847       blx      r3
+212a: 634b       ldr      r3, [pc, #0x18c]   ; lit@22b8=0xcc
+212c: 8146       mov      sb, r0
+212e: f358       ldr      r3, [r6, r3]   ; imm=0xcc
+2130: 9847       blx      r3   ; CALL ('gotentry', 204, 'app_get_weather')
+2132: 90f91530   ldrsb.w  r3, [r0, #0x15]
+2136: 4146       mov      r1, r8
+2138: 002b       cmp      r3, #0
+213a: 2846       mov      r0, r5
+213c: 4cdc       bgt      #0x21d8
+213e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2140: 5e49       ldr      r1, [pc, #0x178]   ; lit@22bc=0xd76
+2142: 006d       ldr      r0, [r0, #0x50]
+2144: 7944       add      r1, pc
+2146: 029b       ldr      r3, [sp, #8]
+2148: 9847       blx      r3
+214a: 049b       ldr      r3, [sp, #0x10]
+214c: 48f21600   movw     r0, #0x8016
+2150: 9847       blx      r3
+2152: 5b4b       ldr      r3, [pc, #0x16c]   ; lit@22c0=0x64
+2154: 8046       mov      r8, r0
+2156: f358       ldr      r3, [r6, r3]   ; imm=0x64
+2158: 1120       movs     r0, #0x11
+215a: 9847       blx      r3   ; CALL ('gotentry', 100, 'app_db_get_device_status')
+215c: 594b       ldr      r3, [pc, #0x164]   ; lit@22c4=0xc8
+215e: 0746       mov      r7, r0
+2160: f658       ldr      r6, [r6, r3]
+2162: 0028       cmp      r0, #0
+2164: 42d1       bne      #0x21ec
+2166: 584d       ldr      r5, [pc, #0x160]   ; lit@22c8=0x1430; -> 359e 'ex00712'
+2168: 9821       movs     r1, #0x98
+216a: 7d44       add      r5, pc
+216c: 2846       mov      r0, r5
+216e: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2170: 3946       mov      r1, r7
+2172: 806d       ldr      r0, [r0, #0x58]
+2174: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+2176: 9821       movs     r1, #0x98
+2178: 2846       mov      r0, r5
+217a: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+217c: 3946       mov      r1, r7
+217e: c06d       ldr      r0, [r0, #0x5c]
+2180: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+2182: 9821       movs     r1, #0x98
+2184: 2846       mov      r0, r5
+2186: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2188: 0121       movs     r1, #1
+218a: 406d       ldr      r0, [r0, #0x54]
+218c: b047       blx      r6   ; CALL ('gotentry', 200, 'lv_obj_set_hidden')
+218e: 4f4d       ldr      r5, [pc, #0x13c]   ; lit@22cc=0x1408; -> 359e 'ex00712'
+2190: 9821       movs     r1, #0x98
+2192: 7d44       add      r5, pc
+2194: 2846       mov      r0, r5
+2196: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+2198: 4d4b       ldr      r3, [pc, #0x134]   ; lit@22d0=0xfffff473
+219a: baf80010   ldrh.w   r1, [sl]
+219e: 7b44       add      r3, pc
+21a0: d0f88400   ldr.w    r0, [r0, #0x84]
+21a4: 9847       blx      r3   ; CALL sub_1615
+21a6: 9821       movs     r1, #0x98
+21a8: 2846       mov      r0, r5
+21aa: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+21ac: 9821       movs     r1, #0x98
+21ae: d0f88460   ldr.w    r6, [r0, #0x84]   ; GOT[0xc8]=lv_obj_set_hidden
+21b2: 2846       mov      r0, r5
+21b4: a047       blx      r4   ; CALL ('gotentry', 164, 'dlmodule_get_user_data')
+21b6: 40f25913   movw     r3, #0x159
+21ba: 0093       str      r3, [sp]
+21bc: 0168       ldr      r1, [r0]
+21be: 8123       movs     r3, #0x81
+21c0: 0122       movs     r2, #1
+21c2: 3046       mov      r0, r6
+21c4: 039c       ldr      r4, [sp, #0xc]   ; GOT[0xa4]=dlmodule_get_user_data
+21c6: a047       blx      r4
+21c8: 424b       ldr      r3, [pc, #0x108]   ; lit@22d4=0xffffee1b
+21ca: 7b44       add      r3, pc
+21cc: 07b0       add      sp, #0x1c
+21ce: bde8f04f   pop.w    {r4, r5, r6, r7, r8, sb, sl, fp, lr}
+21d2: 1847       bx       r3
+21d4: 0c25       movs     r5, #0xc
+21d6: 53e6       b        #0x1e80
+21d8: a047       blx      r4
+21da: 3f4b       ldr      r3, [pc, #0xfc]   ; lit@22d8=0xffffeae7
+21dc: 0546       mov      r5, r0
+21de: 7b44       add      r3, pc
+21e0: 99f80000   ldrb.w   r0, [sb]
+21e4: 9847       blx      r3   ; CALL sub_0cc9
+21e6: 0146       mov      r1, r0
+21e8: 286d       ldr      r0, [r5, #0x50]
+21ea: ace7       b        #0x2146
+21ec: 3b4d       ldr      r5, [pc, #0xec]   ; lit@22dc=0x13aa
+21ee: 9821       movs     r1, #0x98
+21f0: 7d44       add      r5, pc
+21f2: 2846       mov      r0, r5
+21f4: a047       blx      r4
+21f6: 0121       movs     r1, #1
+21f8: 806d       ldr      r0, [r0, #0x58]
+21fa: b047       blx      r6
+21fc: 9821       movs     r1, #0x98
+21fe: 2846       mov      r0, r5
+2200: a047       blx      r4
+2202: 0121       movs     r1, #1
+2204: c06d       ldr      r0, [r0, #0x5c]
+2206: b047       blx      r6
+2208: 9821       movs     r1, #0x98
+220a: 2846       mov      r0, r5
+220c: a047       blx      r4
+220e: 0021       movs     r1, #0
+2210: 406d       ldr      r0, [r0, #0x54]
+2212: b047       blx      r6
+2214: 9821       movs     r1, #0x98
+2216: 2846       mov      r0, r5
+2218: 98f91760   ldrsb.w  r6, [r8, #0x17]
+221c: a047       blx      r4
+221e: 304b       ldr      r3, [pc, #0xc0]   ; lit@22e0=0xfffff137
+2220: 3146       mov      r1, r6
+2222: 7b44       add      r3, pc
+2224: 406d       ldr      r0, [r0, #0x54]
+2226: 9847       blx      r3   ; CALL sub_135d
+2228: 9821       movs     r1, #0x98
+222a: 2846       mov      r0, r5
+222c: a047       blx      r4
+222e: 9821       movs     r1, #0x98
+2230: 466d       ldr      r6, [r0, #0x54]
+2232: 2846       mov      r0, r5
+2234: a047       blx      r4
+2236: 40f25913   movw     r3, #0x159
+223a: 0093       str      r3, [sp]
+223c: 0168       ldr      r1, [r0]
+223e: 4ff49173   mov.w    r3, #0x122
+2242: 0122       movs     r2, #1
+2244: 3046       mov      r0, r6
+2246: 039d       ldr      r5, [sp, #0xc]   ; -> 359e 'ex00712'
+2248: a847       blx      r5
+224a: a0e7       b        #0x218e
+224c: 9f86       strh     r7, [r3, #0x34]
+224e: 0100       movs     r1, r0
+2250: d017       asrs     r0, r2, #0x1f
+2252: 0000       movs     r0, r0
+2254: 1400       movs     r4, r2
+2256: 0000       movs     r0, r0
+2258: 7000       lsls     r0, r6, #1
+225a: 0000       movs     r0, r0
+225c: 1417       asrs     r4, r2, #0x1c
+225e: 0000       movs     r0, r0
+2260: a400       lsls     r4, r4, #2
+2262: 0000       movs     r0, r0
+2264: 13f6ffff   bl       #0xffe16266   ; CALL sub_-1e9d9a
+2268: d416       asrs     r4, r2, #0x1b
+226a: 0000       movs     r0, r0
+226c: e5f5ffff   bl       #0xffde826e   ; CALL sub_-217d92
+2270: a416       asrs     r4, r4, #0x1a
+2272: 0000       movs     r0, r0
+2274: adf5ffff   bl       #0xffdb0276   ; CALL sub_-24fd8a
+2278: 6e16       asrs     r6, r5, #0x19
+227a: 0000       movs     r0, r0
+227c: 7df5ffff   bl       #0xffd8027e   ; CALL sub_-27fd82
+2280: 3c16       asrs     r4, r7, #0x18
+2282: 0000       movs     r0, r0
+2284: 0e16       asrs     r6, r1, #0x18
+2286: 0000       movs     r0, r0
+2288: 63ebffff   sbc.w    pc, r3, pc, ror #31
+228c: b800       lsls     r0, r7, #2
+228e: 0000       movs     r0, r0
+2290: abedffff   stc      p15, c15, [fp, #0x3fc]!
+2294: 33edffff   ldc      p15, c15, [r3, #-0x3fc]!
+2298: bc00       lsls     r4, r7, #2
+229a: 0000       movs     r0, r0
+229c: e3f5ffff   bl       #0xffde629e   ; CALL sub_-219d62
+22a0: 1c00       movs     r4, r3
+22a2: 0000       movs     r0, r0
+22a4: 0c00       movs     r4, r1
+22a6: 0000       movs     r0, r0
+22a8: 4800       lsls     r0, r1, #1
+22aa: 0000       movs     r0, r0
+22ac: abebffff   sub.w    pc, fp, pc, ror #31
+22b0: 8c00       lsls     r4, r1, #2
+22b2: 0000       movs     r0, r0
+22b4: d3ecffff   ldcl     p15, c15, [r3], {0xff}
+22b8: cc00       lsls     r4, r1, #3
+22ba: 0000       movs     r0, r0
+22bc: 760d       lsrs     r6, r6, #0x15
+22be: 0000       movs     r0, r0
+22c0: 6400       lsls     r4, r4, #1
+22c2: 0000       movs     r0, r0
+22c4: c800       lsls     r0, r1, #3
+22c6: 0000       movs     r0, r0
+22c8: 3014       asrs     r0, r6, #0x10
+22ca: 0000       movs     r0, r0
+22cc: 0814       asrs     r0, r1, #0x10
+22ce: 0000       movs     r0, r0
+22d0: 73f4ffff   bl       #0xffc762d2   ; CALL sub_-389d2e
+22d4: 1beeffff   mrc      p15, #0, apsr_nzcv, c11, c15, #7
+22dc: aa13       asrs     r2, r5, #0xe
+22de: 0000       movs     r0, r0
+22e0: 37f1ffff   bl       #0x13a2e2   ; CALL sub_13a2e2
+22e4: 37b5       push     {r0, r1, r2, r4, r5, lr}
+22e6: 0f4c       ldr      r4, [pc, #0x3c]   ; lit@2324=0x133c
+22e8: 0f48       ldr      r0, [pc, #0x3c]   ; lit@2328=0x12aa
+22ea: 104b       ldr      r3, [pc, #0x40]   ; lit@232c=0x2c
+22ec: 7c44       add      r4, pc
+22ee: e358       ldr      r3, [r4, r3]   ; imm=0x2c
+22f0: 7844       add      r0, pc
+22f2: 9847       blx      r3   ; CALL ('gotentry', 44, 'dlmodule_find')
+22f4: 0e4b       ldr      r3, [pc, #0x38]   ; lit@2330=0xc0
+22f6: 0f4d       ldr      r5, [pc, #0x3c]   ; lit@2334=0x20
+22f8: e358       ldr      r3, [r4, r3]   ; imm=0xc0
+22fa: 9847       blx      r3   ; CALL ('gotentry', 192, 'dlmodule_get_res_mng')
+22fc: 0e4a       ldr      r2, [pc, #0x38]   ; lit@2338=0xec
+22fe: 0f4b       ldr      r3, [pc, #0x3c]   ; lit@233c=0x7c
+2300: 7a44       add      r2, pc
+2302: e358       ldr      r3, [r4, r3]   ; imm=0x7c
+2304: 0021       movs     r1, #0
+2306: 9847       blx      r3   ; CALL ('gotentry', 124, 'lv_ext_str_get')
+2308: 6459       ldr      r4, [r4, r5]
+230a: 0146       mov      r1, r0
+230c: 0023       movs     r3, #0
+230e: a446       mov      ip, r4
+2310: 0b4a       ldr      r2, [pc, #0x2c]   ; lit@2340=0x1294
+2312: 0c48       ldr      r0, [pc, #0x30]   ; lit@2344=0x1286
+2314: 7a44       add      r2, pc
+2316: 7844       add      r0, pc
+2318: 0194       str      r4, [sp, #4]
+231a: 03b0       add      sp, #0xc
+231c: bde83040   pop.w    {r4, r5, lr}
+2320: 6047       bx       ip
+2322: 00bf       nop      
+2324: 3c13       asrs     r4, r7, #0xc
+2326: 0000       movs     r0, r0   ; -> '00712'
+2328: aa12       asrs     r2, r5, #0xa
+232a: 0000       movs     r0, r0   ; -> '00712'
+232c: 2c00       movs     r4, r5
+232e: 0000       movs     r0, r0   ; -> '00712'
+2330: c000       lsls     r0, r0, #3
+2332: 0000       movs     r0, r0
+2334: 2000       movs     r0, r4
+2336: 0000       movs     r0, r0
+2338: ec00       lsls     r4, r5, #3
+233a: 0000       movs     r0, r0
+233c: 7c00       lsls     r4, r7, #1
+233e: 0000       movs     r0, r0
+2340: 9412       asrs     r4, r2, #0xa
+2342: 0000       movs     r0, r0
+2344: 8612       asrs     r6, r0, #0xa
+2346: 0000       movs     r0, r0
+2348: 73b5       push     {r0, r1, r4, r5, r6, lr}
+234a: 124c       ldr      r4, [pc, #0x48]   ; lit@2394=0x12da
+234c: 124b       ldr      r3, [pc, #0x48]   ; lit@2398=0x58
+234e: 7c44       add      r4, pc
+2350: 0646       mov      r6, r0
+2352: e358       ldr      r3, [r4, r3]   ; imm=0x58
+2354: 2c20       movs     r0, #0x2c
+2356: 9847       blx      r3   ; CALL ('gotentry', 88, 'rt_malloc')
+2358: 0546       mov      r5, r0
+235a: 104b       ldr      r3, [pc, #0x40]   ; lit@239c=0x5c
+235c: 0146       mov      r1, r0
+235e: e358       ldr      r3, [r4, r3]   ; imm=0x5c
+2360: 3046       mov      r0, r6
+2362: 9847       blx      r3   ; CALL ('gotentry', 92, 'dlmodule_set_res_mng')
+2364: 0e4b       ldr      r3, [pc, #0x38]   ; lit@23a0=0xac
+2366: 2846       mov      r0, r5
+2368: e358       ldr      r3, [r4, r3]   ; imm=0xac
+236a: 0193       str      r3, [sp, #4]
+236c: 1946       mov      r1, r3
+236e: 0d4b       ldr      r3, [pc, #0x34]   ; lit@23a4=0x68; GOT[0xac]=lv_i18n_lang_pack
+2370: e358       ldr      r3, [r4, r3]   ; imm=0x68
+2372: 9847       blx      r3   ; CALL ('gotentry', 104, 'lv_ext_res_mng_builtin_init')
+2374: 0c4b       ldr      r3, [pc, #0x30]   ; lit@23a8=0x74
+2376: e358       ldr      r3, [r4, r3]   ; imm=0x74
+2378: 9847       blx      r3   ; CALL ('gotentry', 116, 'lv_ext_get_locale')
+237a: 0c4b       ldr      r3, [pc, #0x30]   ; lit@23ac=0xb0
+237c: 0146       mov      r1, r0
+237e: e358       ldr      r3, [r4, r3]   ; imm=0xb0
+2380: 2846       mov      r0, r5
+2382: 9847       blx      r3   ; CALL ('gotentry', 176, 'lv_ext_set_locale')
+2384: 0a4b       ldr      r3, [pc, #0x28]   ; lit@23b0=0x44
+2386: e358       ldr      r3, [r4, r3]   ; imm=0x44
+2388: 0193       str      r3, [sp, #4]
+238a: 02b0       add      sp, #8
+238c: bde87040   pop.w    {r4, r5, r6, lr}
+2390: 1847       bx       r3
+2392: 00bf       nop      
+2394: da12       asrs     r2, r3, #0xb
+2396: 0000       movs     r0, r0
+2398: 5800       lsls     r0, r3, #1
+239a: 0000       movs     r0, r0
+239c: 5c00       lsls     r4, r3, #1
+239e: 0000       movs     r0, r0
+23a0: ac00       lsls     r4, r5, #2
+23a2: 0000       movs     r0, r0
+23a4: 6800       lsls     r0, r5, #1
+23a6: 0000       movs     r0, r0
+23a8: 7400       lsls     r4, r6, #1
+23aa: 0000       movs     r0, r0
+23ac: b000       lsls     r0, r6, #2
+23ae: 0000       movs     r0, r0
+23b0: 4400       lsls     r4, r0, #1
+23b2: 0000       movs     r0, r0
+23b4: 37b5       push     {r0, r1, r2, r4, r5, lr}
+23b6: 0a4c       ldr      r4, [pc, #0x28]   ; lit@23e0=0x126e
+23b8: 0a4b       ldr      r3, [pc, #0x28]   ; lit@23e4=0xc0
+23ba: 7c44       add      r4, pc
+23bc: e358       ldr      r3, [r4, r3]   ; imm=0xc0
+23be: 9847       blx      r3   ; CALL ('gotentry', 192, 'dlmodule_get_res_mng')
+23c0: 0546       mov      r5, r0
+23c2: 50b1       cbz      r0, #0x23da
+23c4: 084b       ldr      r3, [pc, #0x20]   ; lit@23e8=0x60
+23c6: e358       ldr      r3, [r4, r3]   ; imm=0x60
+23c8: 9847       blx      r3   ; CALL ('gotentry', 96, 'lv_ext_res_mng_builtin_destroy')
+23ca: 2846       mov      r0, r5
+23cc: 074b       ldr      r3, [pc, #0x1c]   ; lit@23ec=0x28
+23ce: e358       ldr      r3, [r4, r3]   ; imm=0x28
+23d0: 0193       str      r3, [sp, #4]
+23d2: 03b0       add      sp, #0xc
+23d4: bde83040   pop.w    {r4, r5, lr}
+23d8: 1847       bx       r3
+23da: 03b0       add      sp, #0xc
+23dc: 30bd       pop      {r4, r5, pc}
+23de: 00bf       nop      
+23e0: 6e12       asrs     r6, r5, #9
+23e2: 0000       movs     r0, r0
+23e4: c000       lsls     r0, r0, #3
+23e6: 0000       movs     r0, r0
+23e8: 6000       lsls     r0, r4, #1
+23ea: 0000       movs     r0, r0
+23ec: 2800       movs     r0, r5
+23ee: 0000       movs     r0, r0
